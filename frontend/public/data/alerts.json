@@ -13,7 +13,7 @@
       "coupon_code": null,
       "price": 4099.0,
       "store_name": "Carrefour",
-      "created_at": "2026-12-01T11:43:06.562481-03:00",
+      "created_at": "2026-12-01T11:46:36.299294-03:00",
       "is_read": false,
       "is_archived": false
     },
@@ -28,7 +28,7 @@
       "coupon_code": "BLACK800",
       "price": 4253.76,
       "store_name": "AliExpress Brasil (Parceiro Magalu)",
-      "created_at": "2026-12-01T11:43:06.562481-03:00",
+      "created_at": "2026-12-01T11:46:36.299294-03:00",
       "is_read": false,
       "is_archived": false
     },
@@ -36,14 +36,14 @@
       "id": 3,
       "type": "NEW_LOWEST_PRICE",
       "severity": "HIGH",
-      "title": "🎮 Menor DualSense Oficial: R$ 239.17 na Amazon Brasil",
-      "message": "Ｂｅｓａｖｉｏｒ Besavior PS5 DualSense Edge Stick Module TMR Anti-Drift na Amazon Brasil por R$ 239.17.",
-      "url": "https://www.amazon.com.br/dp/B0GYH9T6YR",
-      "offer_url": "https://www.amazon.com.br/dp/B0GYH9T6YR",
-      "coupon_code": null,
-      "price": 239.17,
-      "store_name": "Amazon Brasil",
-      "created_at": "2026-12-01T11:43:06.562481-03:00",
+      "title": "🎮 Menor DualSense Oficial: R$ 303.24 na Shopee (Loja Oficial)",
+      "message": "Controle PS5 Sony Dualsense sem fio JoyStick - Midnight Black na Shopee (Loja Oficial) por R$ 303.24.",
+      "url": "https://www.promobit.com.br/oferta/controle-ps5-sony-dualsense-sem-fio-joystick-midnight-black-3278349",
+      "offer_url": "https://www.promobit.com.br/oferta/controle-ps5-sony-dualsense-sem-fio-joystick-midnight-black-3278349",
+      "coupon_code": "RESGATENAABACUPONSSHOPEE",
+      "price": 303.24,
+      "store_name": "Shopee (Loja Oficial)",
+      "created_at": "2026-12-01T11:46:36.299294-03:00",
       "is_read": false,
       "is_archived": false
     },
@@ -58,7 +58,7 @@
       "coupon_code": "BLACK800",
       "price": 4253.76,
       "store_name": "AliExpress Brasil (Parceiro Magalu)",
-      "created_at": "2026-12-01T11:43:06.562481-03:00",
+      "created_at": "2026-12-01T11:46:36.299294-03:00",
       "is_read": false,
       "is_archived": false
     },
@@ -73,7 +73,7 @@
       "coupon_code": "BLACKAE9",
       "price": 4303.0,
       "store_name": "AliExpress Brasil (Parceiro Magalu)",
-      "created_at": "2026-12-01T11:43:06.562481-03:00",
+      "created_at": "2026-12-01T11:46:36.299294-03:00",
       "is_read": false,
       "is_archived": false
     },
@@ -88,7 +88,7 @@
       "coupon_code": "DISCONELES",
       "price": 4499.0,
       "store_name": "KaBuM!",
-      "created_at": "2026-12-01T11:43:06.562481-03:00",
+      "created_at": "2026-12-01T11:46:36.299294-03:00",
       "is_read": false,
       "is_archived": false
     },
@@ -103,7 +103,7 @@
       "coupon_code": "RESGATENAABACUPONSSHOPEE",
       "price": 303.24,
       "store_name": "Shopee (Loja Oficial)",
-      "created_at": "2026-12-01T11:43:06.562481-03:00",
+      "created_at": "2026-12-01T11:46:36.299294-03:00",
       "is_read": false,
       "is_archived": false
     },
@@ -118,7 +118,7 @@
       "coupon_code": "RESGATENAABACUPONSSHOPEE",
       "price": 346.22,
       "store_name": "Shopee (Loja Oficial)",
-      "created_at": "2026-12-01T11:43:06.562481-03:00",
+      "created_at": "2026-12-01T11:46:36.299294-03:00",
       "is_read": false,
       "is_archived": false
     }
