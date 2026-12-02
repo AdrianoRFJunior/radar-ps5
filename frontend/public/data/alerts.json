@@ -1,6 +1,6 @@
 {
-  "unread_count": 4,
-  "total_active": 4,
+  "unread_count": 6,
+  "total_active": 6,
   "alerts": [
     {
       "id": 1,
@@ -13,7 +13,7 @@
       "coupon_code": null,
       "price": 4099.0,
       "store_name": "Carrefour",
-      "created_at": "2026-12-02T13:12:38.899333-03:00",
+      "created_at": "2026-12-02T13:16:05.955676-03:00",
       "is_read": false,
       "is_archived": false
     },
@@ -28,7 +28,7 @@
       "coupon_code": null,
       "price": 4679.0,
       "store_name": "KaBuM!",
-      "created_at": "2026-12-02T13:12:38.899333-03:00",
+      "created_at": "2026-12-02T13:16:05.955676-03:00",
       "is_read": false,
       "is_archived": false
     },
@@ -43,12 +43,42 @@
       "coupon_code": null,
       "price": 239.17,
       "store_name": "Amazon Brasil",
-      "created_at": "2026-12-02T13:12:38.899333-03:00",
+      "created_at": "2026-12-02T13:16:05.955676-03:00",
       "is_read": false,
       "is_archived": false
     },
     {
       "id": 4,
+      "type": "COUPON_AVAILABLE",
+      "severity": "HIGH",
+      "title": "🎟️ Cupom Black Friday 70D3D3SC0NT0 na Shopee (Loja Oficial) — R$ 330.00",
+      "message": "Controle Sem Fio Sony DualSense Hyperpop PS5 Remix Green Verde - 1000048534 saindo por R$ 330.00 usando o cupom 70D3D3SC0NT0.",
+      "url": "https://www.promobit.com.br/oferta/controle-sem-fio-sony-dualsense-hyperpop-ps5-remix-green-verde-1000048534-3287947",
+      "offer_url": "https://www.promobit.com.br/oferta/controle-sem-fio-sony-dualsense-hyperpop-ps5-remix-green-verde-1000048534-3287947",
+      "coupon_code": "70D3D3SC0NT0",
+      "price": 330.0,
+      "store_name": "Shopee (Loja Oficial)",
+      "created_at": "2026-12-02T13:16:05.955676-03:00",
+      "is_read": false,
+      "is_archived": false
+    },
+    {
+      "id": 5,
+      "type": "COUPON_AVAILABLE",
+      "severity": "HIGH",
+      "title": "🎟️ Cupom Black Friday 70D3D3SC0NT0 na Shopee (Loja Oficial) — R$ 330.20",
+      "message": "Controle Sem Fio Sony DualSense Hyperpop, Ps5, Remix Green, Verde saindo por R$ 330.20 usando o cupom 70D3D3SC0NT0.",
+      "url": "https://www.promobit.com.br/oferta/controle-sem-fio-sony-dualsense-hyperpop-ps5-remix-green-verde-3287955",
+      "offer_url": "https://www.promobit.com.br/oferta/controle-sem-fio-sony-dualsense-hyperpop-ps5-remix-green-verde-3287955",
+      "coupon_code": "70D3D3SC0NT0",
+      "price": 330.2,
+      "store_name": "Shopee (Loja Oficial)",
+      "created_at": "2026-12-02T13:16:05.955676-03:00",
+      "is_read": false,
+      "is_archived": false
+    },
+    {
+      "id": 6,
       "type": "COUPON_AVAILABLE",
       "severity": "HIGH",
       "title": "🎟️ Cupom Black Friday RESGATENAABACUPONSSHOPEE na Shopee (Loja Oficial) — R$ 346.22",
@@ -58,7 +88,7 @@
       "coupon_code": "RESGATENAABACUPONSSHOPEE",
       "price": 346.22,
       "store_name": "Shopee (Loja Oficial)",
-      "created_at": "2026-12-02T13:12:38.899333-03:00",
+      "created_at": "2026-12-02T13:16:05.955676-03:00",
       "is_read": false,
       "is_archived": false
     }
