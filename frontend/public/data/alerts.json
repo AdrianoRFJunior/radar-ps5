@@ -1,6 +1,6 @@
 {
-  "unread_count": 13,
-  "total_active": 13,
+  "unread_count": 14,
+  "total_active": 14,
   "alerts": [
     {
       "id": 1,
@@ -13,7 +13,7 @@
       "coupon_code": "AFFBF08",
       "price": 3773.0,
       "store_name": "AliExpress Brasil (Parceiro Magalu)",
-      "created_at": "2026-12-02T15:49:04.509475-03:00",
+      "created_at": "2026-12-02T15:52:34.881106-03:00",
       "is_read": false,
       "is_archived": false
     },
@@ -28,7 +28,7 @@
       "coupon_code": null,
       "price": 4679.0,
       "store_name": "Amazon Brasil",
-      "created_at": "2026-12-02T15:49:04.509475-03:00",
+      "created_at": "2026-12-02T15:52:34.881106-03:00",
       "is_read": false,
       "is_archived": false
     },
@@ -36,14 +36,14 @@
       "id": 3,
       "type": "NEW_LOWEST_PRICE",
       "severity": "HIGH",
-      "title": "🎮 Menor DualSense Oficial: R$ 312.00 na Shopee (Loja Oficial)",
-      "message": "Controle Sem Fio Sony DualSense PlayStation 5 Bluetooth Branco na Shopee (Loja Oficial) por R$ 312.00.",
-      "url": "https://www.promobit.com.br/oferta/controle-sem-fio-sony-dualsense-playstation-5-bluetooth-branco-3288027",
-      "offer_url": "https://www.promobit.com.br/oferta/controle-sem-fio-sony-dualsense-playstation-5-bluetooth-branco-3288027",
-      "coupon_code": "70D3D3SC0NT0",
-      "price": 312.0,
-      "store_name": "Shopee (Loja Oficial)",
-      "created_at": "2026-12-02T15:49:04.509475-03:00",
+      "title": "🎮 Menor DualSense Oficial: R$ 208.90 na Amazon Brasil",
+      "message": "Estação de Carregamento DualSense - PlayStation 5 na Amazon Brasil por R$ 208.90.",
+      "url": "https://www.amazon.com.br/dp/B08CWG52SV",
+      "offer_url": "https://www.amazon.com.br/dp/B08CWG52SV",
+      "coupon_code": null,
+      "price": 208.9,
+      "store_name": "Amazon Brasil",
+      "created_at": "2026-12-02T15:52:34.881106-03:00",
       "is_read": false,
       "is_archived": false
     },
@@ -58,12 +58,27 @@
       "coupon_code": "AFFBF08",
       "price": 3773.0,
       "store_name": "AliExpress Brasil (Parceiro Magalu)",
-      "created_at": "2026-12-02T15:49:04.509475-03:00",
+      "created_at": "2026-12-02T15:52:34.881106-03:00",
       "is_read": false,
       "is_archived": false
     },
     {
       "id": 5,
+      "type": "COUPON_AVAILABLE",
+      "severity": "HIGH",
+      "title": "🎟️ Cupom Black Friday FFBF08 na AliExpress Brasil (Parceiro Magalu) — R$ 3810.00",
+      "message": "Console PlayStation 5 Slim Edição Digital saindo por R$ 3810.00 usando o cupom FFBF08.",
+      "url": "https://www.promobit.com.br/oferta/console-playstation-5-slim-edicao-digital-3288595",
+      "offer_url": "https://www.promobit.com.br/oferta/console-playstation-5-slim-edicao-digital-3288595",
+      "coupon_code": "FFBF08",
+      "price": 3810.0,
+      "store_name": "AliExpress Brasil (Parceiro Magalu)",
+      "created_at": "2026-12-02T15:52:34.881106-03:00",
+      "is_read": false,
+      "is_archived": false
+    },
+    {
+      "id": 6,
       "type": "COUPON_AVAILABLE",
       "severity": "HIGH",
       "title": "🎟️ Cupom Black Friday PLAY100 na KaBuM! — R$ 4364.03",
@@ -73,12 +88,12 @@
       "coupon_code": "PLAY100",
       "price": 4364.03,
       "store_name": "KaBuM!",
-      "created_at": "2026-12-02T15:49:04.509475-03:00",
+      "created_at": "2026-12-02T15:52:34.881106-03:00",
       "is_read": false,
       "is_archived": false
     },
     {
-      "id": 6,
+      "id": 7,
       "type": "COUPON_AVAILABLE",
       "severity": "HIGH",
       "title": "🎟️ Cupom Black Friday 70D3D3SC0NT0 na Shopee (Loja Oficial) — R$ 312.00",
@@ -88,12 +103,12 @@
       "coupon_code": "70D3D3SC0NT0",
       "price": 312.0,
       "store_name": "Shopee (Loja Oficial)",
-      "created_at": "2026-12-02T15:49:04.509475-03:00",
+      "created_at": "2026-12-02T15:52:34.881106-03:00",
       "is_read": false,
       "is_archived": false
     },
     {
-      "id": 7,
+      "id": 8,
       "type": "COUPON_AVAILABLE",
       "severity": "HIGH",
       "title": "🎟️ Cupom Black Friday 70D3D3SC0NT0 na Shopee (Loja Oficial) — R$ 312.55",
@@ -103,12 +118,12 @@
       "coupon_code": "70D3D3SC0NT0",
       "price": 312.55,
       "store_name": "Shopee (Loja Oficial)",
-      "created_at": "2026-12-02T15:49:04.509475-03:00",
+      "created_at": "2026-12-02T15:52:34.881106-03:00",
       "is_read": false,
       "is_archived": false
     },
     {
-      "id": 8,
+      "id": 9,
       "type": "COUPON_AVAILABLE",
       "severity": "HIGH",
       "title": "🎟️ Cupom Black Friday 70D3D3SC0NT0 na Shopee (Loja Oficial) — R$ 330.00",
@@ -118,12 +133,12 @@
       "coupon_code": "70D3D3SC0NT0",
       "price": 330.0,
       "store_name": "Shopee (Loja Oficial)",
-      "created_at": "2026-12-02T15:49:04.509475-03:00",
+      "created_at": "2026-12-02T15:52:34.881106-03:00",
       "is_read": false,
       "is_archived": false
     },
     {
-      "id": 9,
+      "id": 10,
       "type": "COUPON_AVAILABLE",
       "severity": "HIGH",
       "title": "🎟️ Cupom Black Friday 70D3D3SC0NT0 na Shopee (Loja Oficial) — R$ 330.00",
@@ -133,12 +148,12 @@
       "coupon_code": "70D3D3SC0NT0",
       "price": 330.0,
       "store_name": "Shopee (Loja Oficial)",
-      "created_at": "2026-12-02T15:49:04.509475-03:00",
+      "created_at": "2026-12-02T15:52:34.881106-03:00",
       "is_read": false,
       "is_archived": false
     },
     {
-      "id": 10,
+      "id": 11,
       "type": "COUPON_AVAILABLE",
       "severity": "HIGH",
       "title": "🎟️ Cupom Black Friday 70D3D3SC0NT0 na Shopee (Loja Oficial) — R$ 330.20",
@@ -148,12 +163,12 @@
       "coupon_code": "70D3D3SC0NT0",
       "price": 330.2,
       "store_name": "Shopee (Loja Oficial)",
-      "created_at": "2026-12-02T15:49:04.509475-03:00",
+      "created_at": "2026-12-02T15:52:34.881106-03:00",
       "is_read": false,
       "is_archived": false
     },
     {
-      "id": 11,
+      "id": 12,
       "type": "COUPON_AVAILABLE",
       "severity": "HIGH",
       "title": "🎟️ Cupom Black Friday 70D3D3SC0NT0 na Shopee (Loja Oficial) — R$ 351.00",
@@ -163,12 +178,12 @@
       "coupon_code": "70D3D3SC0NT0",
       "price": 351.0,
       "store_name": "Shopee (Loja Oficial)",
-      "created_at": "2026-12-02T15:49:04.509475-03:00",
+      "created_at": "2026-12-02T15:52:34.881106-03:00",
       "is_read": false,
       "is_archived": false
     },
     {
-      "id": 12,
+      "id": 13,
       "type": "COUPON_AVAILABLE",
       "severity": "HIGH",
       "title": "🎟️ Cupom Black Friday 70D3D3SC0NT0 na Shopee (Loja Oficial) — R$ 407.00",
@@ -178,12 +193,12 @@
       "coupon_code": "70D3D3SC0NT0",
       "price": 407.0,
       "store_name": "Shopee (Loja Oficial)",
-      "created_at": "2026-12-02T15:49:04.509475-03:00",
+      "created_at": "2026-12-02T15:52:34.881106-03:00",
       "is_read": false,
       "is_archived": false
     },
     {
-      "id": 13,
+      "id": 14,
       "type": "COUPON_AVAILABLE",
       "severity": "HIGH",
       "title": "🎟️ Cupom Black Friday 70D3D3SC0NT0 na Shopee (Loja Oficial) — R$ 407.00",
@@ -193,7 +208,7 @@
       "coupon_code": "70D3D3SC0NT0",
       "price": 407.0,
       "store_name": "Shopee (Loja Oficial)",
-      "created_at": "2026-12-02T15:49:04.509475-03:00",
+      "created_at": "2026-12-02T15:52:34.881106-03:00",
       "is_read": false,
       "is_archived": false
     }
