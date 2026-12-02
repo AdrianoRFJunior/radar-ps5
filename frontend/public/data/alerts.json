@@ -13,7 +13,7 @@
       "coupon_code": null,
       "price": 4099.0,
       "store_name": "Carrefour",
-      "created_at": "2026-12-02T11:02:41.461321-03:00",
+      "created_at": "2026-12-02T11:06:10.330635-03:00",
       "is_read": false,
       "is_archived": false
     },
@@ -28,7 +28,7 @@
       "coupon_code": null,
       "price": 4679.0,
       "store_name": "KaBuM!",
-      "created_at": "2026-12-02T11:02:41.461321-03:00",
+      "created_at": "2026-12-02T11:06:10.330635-03:00",
       "is_read": false,
       "is_archived": false
     },
@@ -36,14 +36,14 @@
       "id": 3,
       "type": "NEW_LOWEST_PRICE",
       "severity": "HIGH",
-      "title": "🎮 Menor DualSense Oficial: R$ 208.90 na Amazon Brasil",
-      "message": "Estação de Carregamento DualSense - PlayStation 5 na Amazon Brasil por R$ 208.90.",
-      "url": "https://www.amazon.com.br/dp/B08CWG52SV",
-      "offer_url": "https://www.amazon.com.br/dp/B08CWG52SV",
+      "title": "🎮 Menor DualSense Oficial: R$ 312.00 na Shopee (Loja Oficial)",
+      "message": "Controle JoyStick Sony Dualsense sem fio Ps5 White na Shopee (Loja Oficial) por R$ 312.00.",
+      "url": "https://www.promobit.com.br/oferta/controle-joystick-sony-dualsense-sem-fio-ps5-white-3282546",
+      "offer_url": "https://www.promobit.com.br/oferta/controle-joystick-sony-dualsense-sem-fio-ps5-white-3282546",
       "coupon_code": null,
-      "price": 208.9,
-      "store_name": "Amazon Brasil",
-      "created_at": "2026-12-02T11:02:41.461321-03:00",
+      "price": 312.0,
+      "store_name": "Shopee (Loja Oficial)",
+      "created_at": "2026-12-02T11:06:10.330635-03:00",
       "is_read": false,
       "is_archived": false
     },
@@ -58,7 +58,7 @@
       "coupon_code": "RESGATENAABACUPONSSHOPEE",
       "price": 346.22,
       "store_name": "Shopee (Loja Oficial)",
-      "created_at": "2026-12-02T11:02:41.461321-03:00",
+      "created_at": "2026-12-02T11:06:10.330635-03:00",
       "is_read": false,
       "is_archived": false
     }
