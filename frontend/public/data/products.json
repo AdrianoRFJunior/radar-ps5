@@ -15,7 +15,7 @@
       "color": "Branco",
       "is_priority": true,
       "is_official": true,
-      "store_id": 762,
+      "store_id": 188,
       "store_slug": "carrefour",
       "store_name": "Carrefour",
       "store_reputation": 92.0,
@@ -59,8 +59,8 @@
       "is_stale": false,
       "is_sudden_drop": false,
       "is_temporary_offer": false,
-      "last_checked_at": "2026-12-03T11:09:24.760548-03:00",
-      "first_seen_at": "2026-12-03T11:09:24.760548-03:00"
+      "last_checked_at": "2026-12-03T11:12:53.388682-03:00",
+      "first_seen_at": "2026-12-03T11:12:53.388682-03:00"
     },
     {
       "id": 87,
@@ -76,12 +76,12 @@
       "color": "Branco",
       "is_priority": true,
       "is_official": true,
-      "store_id": 804,
+      "store_id": 478,
       "store_slug": "magazine-luiza",
       "store_name": "Magazine Luiza",
       "store_reputation": 95.0,
       "title": "Console Sony PlayStation 5, SSD 825GB, Controle Sem Fio DualSense + 2 Jogos Digitais, Edição Digital",
-      "url": "https://www.magazineluiza.com.br/console-sony-playstation-5-ssd-825gb-controle-sem-fio-dualsense-2-jogos-digitais-edicao-digital/p/aebh5a7a94/ga/gap5/?utm_source=zoom&utm_medium=cpa&partner_id=77341&utm_content=none_roa_amp_4p_cpa_none_tod_none&seller_id=kabum&utm_term=12ff727754434852a2ed5069f63dcfa1&utm_campaign=12ff727754434852a2ed5069f63dcfa1",
+      "url": "https://www.magazineluiza.com.br/console-sony-playstation-5-ssd-825gb-controle-sem-fio-dualsense-2-jogos-digitais-edicao-digital/p/aebh5a7a94/ga/gap5/?utm_source=zoom&utm_medium=cpa&partner_id=77341&utm_content=none_roa_amp_4p_cpa_none_tod_none&seller_id=kabum&utm_term=777ab6367db343e2ad91b81a85942e32&utm_campaign=777ab6367db343e2ad91b81a85942e32",
       "image_url": "https://i.promobit.com.br/268/463074127117943185515811839945.png",
       "price_cash": 4355.02,
       "price_card": 4616.32,
@@ -120,8 +120,8 @@
       "is_stale": false,
       "is_sudden_drop": false,
       "is_temporary_offer": false,
-      "last_checked_at": "2026-12-03T11:09:24.760548-03:00",
-      "first_seen_at": "2026-12-03T11:09:24.760548-03:00"
+      "last_checked_at": "2026-12-03T11:12:53.388682-03:00",
+      "first_seen_at": "2026-12-03T11:12:53.388682-03:00"
     },
     {
       "id": 88,
@@ -137,7 +137,7 @@
       "color": "Branco",
       "is_priority": true,
       "is_official": true,
-      "store_id": 524,
+      "store_id": 533,
       "store_slug": "amazon-br",
       "store_name": "Amazon Brasil",
       "store_reputation": 98.0,
@@ -181,8 +181,8 @@
       "is_stale": false,
       "is_sudden_drop": false,
       "is_temporary_offer": false,
-      "last_checked_at": "2026-12-03T11:09:24.760548-03:00",
-      "first_seen_at": "2026-12-03T11:09:24.760548-03:00"
+      "last_checked_at": "2026-12-03T11:12:53.388682-03:00",
+      "first_seen_at": "2026-12-03T11:12:53.388682-03:00"
     },
     {
       "id": 89,
@@ -198,7 +198,7 @@
       "color": "Branco",
       "is_priority": true,
       "is_official": true,
-      "store_id": 657,
+      "store_id": 29,
       "store_slug": "kabum",
       "store_name": "KaBuM!",
       "store_reputation": 96.0,
@@ -242,8 +242,8 @@
       "is_stale": false,
       "is_sudden_drop": false,
       "is_temporary_offer": false,
-      "last_checked_at": "2026-12-03T11:09:24.760548-03:00",
-      "first_seen_at": "2026-12-03T11:09:24.760548-03:00"
+      "last_checked_at": "2026-12-03T11:12:53.388682-03:00",
+      "first_seen_at": "2026-12-03T11:12:53.388682-03:00"
     },
     {
       "id": 90,
@@ -259,7 +259,7 @@
       "color": "Branco",
       "is_priority": true,
       "is_official": true,
-      "store_id": 657,
+      "store_id": 29,
       "store_slug": "kabum",
       "store_name": "KaBuM!",
       "store_reputation": 96.0,
@@ -303,8 +303,8 @@
       "is_stale": false,
       "is_sudden_drop": false,
       "is_temporary_offer": false,
-      "last_checked_at": "2026-12-03T11:09:24.760548-03:00",
-      "first_seen_at": "2026-12-03T11:09:24.760548-03:00"
+      "last_checked_at": "2026-12-03T11:12:53.388682-03:00",
+      "first_seen_at": "2026-12-03T11:12:53.388682-03:00"
     },
     {
       "id": 91,
@@ -320,7 +320,7 @@
       "color": "Branco",
       "is_priority": true,
       "is_official": true,
-      "store_id": 657,
+      "store_id": 29,
       "store_slug": "kabum",
       "store_name": "KaBuM!",
       "store_reputation": 96.0,
@@ -364,8 +364,8 @@
       "is_stale": false,
       "is_sudden_drop": false,
       "is_temporary_offer": false,
-      "last_checked_at": "2026-12-03T11:09:24.760548-03:00",
-      "first_seen_at": "2026-12-03T11:09:24.760548-03:00"
+      "last_checked_at": "2026-12-03T11:12:53.388682-03:00",
+      "first_seen_at": "2026-12-03T11:12:53.388682-03:00"
     },
     {
       "id": 92,
@@ -381,12 +381,12 @@
       "color": "Branco",
       "is_priority": true,
       "is_official": true,
-      "store_id": 804,
+      "store_id": 478,
       "store_slug": "magazine-luiza",
       "store_name": "Magazine Luiza",
       "store_reputation": 95.0,
       "title": "PlayStation 5 Edição Digital 825GB 1 Controle Branco Sony, Branco",
-      "url": "https://www.magazineluiza.com.br/playstation-5-edicao-digital-825gb-1-controle-branco-sony/p/240604800/ga/gap5/?utm_source=zoom&utm_medium=cpa&partner_id=77341&utm_content=none_roa_amp_4p_cpa_none_tod_none&seller_id=magazineluiza&utm_campaign=d187af57b8c3485d9ca024d5c66dc8af&utm_term=d187af57b8c3485d9ca024d5c66dc8af",
+      "url": "https://www.magazineluiza.com.br/playstation-5-edicao-digital-825gb-1-controle-branco-sony/p/240604800/ga/gap5/?utm_source=zoom&utm_medium=cpa&partner_id=77341&utm_content=none_roa_amp_4p_cpa_none_tod_none&seller_id=magazineluiza&utm_term=67096d06e1624743829a87d244f280e4&utm_campaign=67096d06e1624743829a87d244f280e4",
       "image_url": "https://i.promobit.com.br/268/463074127117943185515811839945.png",
       "price_cash": 4596.83,
       "price_card": 4872.64,
@@ -425,8 +425,8 @@
       "is_stale": false,
       "is_sudden_drop": false,
       "is_temporary_offer": false,
-      "last_checked_at": "2026-12-03T11:09:24.760548-03:00",
-      "first_seen_at": "2026-12-03T11:09:24.760548-03:00"
+      "last_checked_at": "2026-12-03T11:12:53.388682-03:00",
+      "first_seen_at": "2026-12-03T11:12:53.388682-03:00"
     },
     {
       "id": 93,
@@ -442,7 +442,7 @@
       "color": "Branco",
       "is_priority": true,
       "is_official": true,
-      "store_id": 524,
+      "store_id": 533,
       "store_slug": "amazon-br",
       "store_name": "Amazon Brasil",
       "store_reputation": 98.0,
@@ -486,8 +486,8 @@
       "is_stale": false,
       "is_sudden_drop": false,
       "is_temporary_offer": false,
-      "last_checked_at": "2026-12-03T11:09:24.760548-03:00",
-      "first_seen_at": "2026-12-03T11:09:24.760548-03:00"
+      "last_checked_at": "2026-12-03T11:12:53.388682-03:00",
+      "first_seen_at": "2026-12-03T11:12:53.388682-03:00"
     },
     {
       "id": 94,
@@ -503,7 +503,7 @@
       "color": "Branco",
       "is_priority": true,
       "is_official": true,
-      "store_id": 657,
+      "store_id": 29,
       "store_slug": "kabum",
       "store_name": "KaBuM!",
       "store_reputation": 96.0,
@@ -547,8 +547,8 @@
       "is_stale": false,
       "is_sudden_drop": false,
       "is_temporary_offer": false,
-      "last_checked_at": "2026-12-03T11:09:24.760548-03:00",
-      "first_seen_at": "2026-12-03T11:09:24.760548-03:00"
+      "last_checked_at": "2026-12-03T11:12:53.388682-03:00",
+      "first_seen_at": "2026-12-03T11:12:53.388682-03:00"
     },
     {
       "id": 95,
@@ -564,7 +564,7 @@
       "color": "Branco",
       "is_priority": true,
       "is_official": true,
-      "store_id": 923,
+      "store_id": 376,
       "store_slug": "webcontinental",
       "store_name": "Webcontinental",
       "store_reputation": 91.0,
@@ -608,12 +608,12 @@
       "is_stale": false,
       "is_sudden_drop": false,
       "is_temporary_offer": false,
-      "last_checked_at": "2026-12-03T11:09:24.760548-03:00",
-      "first_seen_at": "2026-12-03T11:09:24.760548-03:00"
+      "last_checked_at": "2026-12-03T11:12:53.388682-03:00",
+      "first_seen_at": "2026-12-03T11:12:53.388682-03:00"
     },
     {
       "id": 96,
-      "external_id": "HAVAN-6294845",
+      "external_id": "HAVAN-5101174",
       "product_id": 1,
       "product_slug": "ps5-slim-digital-bundle-games",
       "product_name": "PS5 Slim Digital (Sem Leitor) + 2 Jogos",
@@ -625,7 +625,7 @@
       "color": "Branco",
       "is_priority": true,
       "is_official": true,
-      "store_id": 965,
+      "store_id": 993,
       "store_slug": "havan",
       "store_name": "Havan",
       "store_reputation": 93.0,
@@ -669,8 +669,8 @@
       "is_stale": false,
       "is_sudden_drop": false,
       "is_temporary_offer": false,
-      "last_checked_at": "2026-12-03T11:09:24.760548-03:00",
-      "first_seen_at": "2026-12-03T11:09:24.760548-03:00"
+      "last_checked_at": "2026-12-03T11:12:53.388682-03:00",
+      "first_seen_at": "2026-12-03T11:12:53.388682-03:00"
     },
     {
       "id": 97,
@@ -686,7 +686,7 @@
       "color": "Branco",
       "is_priority": true,
       "is_official": true,
-      "store_id": 524,
+      "store_id": 533,
       "store_slug": "amazon-br",
       "store_name": "Amazon Brasil",
       "store_reputation": 98.0,
@@ -730,8 +730,8 @@
       "is_stale": false,
       "is_sudden_drop": false,
       "is_temporary_offer": false,
-      "last_checked_at": "2026-12-03T11:09:24.760548-03:00",
-      "first_seen_at": "2026-12-03T11:09:24.760548-03:00"
+      "last_checked_at": "2026-12-03T11:12:53.388682-03:00",
+      "first_seen_at": "2026-12-03T11:12:53.388682-03:00"
     },
     {
       "id": 98,
@@ -747,7 +747,7 @@
       "color": "Branco",
       "is_priority": true,
       "is_official": true,
-      "store_id": 657,
+      "store_id": 29,
       "store_slug": "kabum",
       "store_name": "KaBuM!",
       "store_reputation": 96.0,
@@ -791,8 +791,8 @@
       "is_stale": false,
       "is_sudden_drop": false,
       "is_temporary_offer": false,
-      "last_checked_at": "2026-12-03T11:09:24.760548-03:00",
-      "first_seen_at": "2026-12-03T11:09:24.760548-03:00"
+      "last_checked_at": "2026-12-03T11:12:53.388682-03:00",
+      "first_seen_at": "2026-12-03T11:12:53.388682-03:00"
     },
     {
       "id": 99,
@@ -808,7 +808,7 @@
       "color": "Branco",
       "is_priority": true,
       "is_official": true,
-      "store_id": 524,
+      "store_id": 533,
       "store_slug": "amazon-br",
       "store_name": "Amazon Brasil",
       "store_reputation": 98.0,
@@ -852,8 +852,8 @@
       "is_stale": false,
       "is_sudden_drop": false,
       "is_temporary_offer": false,
-      "last_checked_at": "2026-12-03T11:09:24.760548-03:00",
-      "first_seen_at": "2026-12-03T11:09:24.760548-03:00"
+      "last_checked_at": "2026-12-03T11:12:53.388682-03:00",
+      "first_seen_at": "2026-12-03T11:12:53.388682-03:00"
     },
     {
       "id": 100,
@@ -869,7 +869,7 @@
       "color": "Branco",
       "is_priority": true,
       "is_official": true,
-      "store_id": 524,
+      "store_id": 533,
       "store_slug": "amazon-br",
       "store_name": "Amazon Brasil",
       "store_reputation": 98.0,
@@ -913,8 +913,8 @@
       "is_stale": false,
       "is_sudden_drop": false,
       "is_temporary_offer": false,
-      "last_checked_at": "2026-12-03T11:09:24.760548-03:00",
-      "first_seen_at": "2026-12-03T11:09:24.760548-03:00"
+      "last_checked_at": "2026-12-03T11:12:53.388682-03:00",
+      "first_seen_at": "2026-12-03T11:12:53.388682-03:00"
     },
     {
       "id": 101,
@@ -930,7 +930,7 @@
       "color": "Branco",
       "is_priority": true,
       "is_official": true,
-      "store_id": 762,
+      "store_id": 188,
       "store_slug": "carrefour",
       "store_name": "Carrefour",
       "store_reputation": 92.0,
@@ -974,8 +974,8 @@
       "is_stale": false,
       "is_sudden_drop": false,
       "is_temporary_offer": false,
-      "last_checked_at": "2026-12-03T11:09:24.760548-03:00",
-      "first_seen_at": "2026-12-03T11:09:24.760548-03:00"
+      "last_checked_at": "2026-12-03T11:12:53.388682-03:00",
+      "first_seen_at": "2026-12-03T11:12:53.388682-03:00"
     },
     {
       "id": 102,
@@ -991,7 +991,7 @@
       "color": "Branco",
       "is_priority": true,
       "is_official": true,
-      "store_id": 524,
+      "store_id": 533,
       "store_slug": "amazon-br",
       "store_name": "Amazon Brasil",
       "store_reputation": 98.0,
@@ -1005,7 +1005,7 @@
       "coupon_code": null,
       "coupon_discount": 0.0,
       "final_price": 5499.9,
-      "previous_price": 5499.9,
+      "previous_price": 5224.9,
       "payment_condition": "PIX / À vista com desconto",
       "installments_text": "ou até 10x de R$ 582.99",
       "seller_name": "Amazon Brasil (Marketplace)",
@@ -1035,8 +1035,8 @@
       "is_stale": false,
       "is_sudden_drop": false,
       "is_temporary_offer": false,
-      "last_checked_at": "2026-12-03T11:09:24.760548-03:00",
-      "first_seen_at": "2026-12-03T11:09:24.760548-03:00"
+      "last_checked_at": "2026-12-03T11:12:53.388682-03:00",
+      "first_seen_at": "2026-12-03T11:12:53.388682-03:00"
     },
     {
       "id": 103,
@@ -1052,7 +1052,7 @@
       "color": "Branco",
       "is_priority": true,
       "is_official": true,
-      "store_id": 524,
+      "store_id": 533,
       "store_slug": "amazon-br",
       "store_name": "Amazon Brasil",
       "store_reputation": 98.0,
@@ -1096,8 +1096,8 @@
       "is_stale": false,
       "is_sudden_drop": false,
       "is_temporary_offer": false,
-      "last_checked_at": "2026-12-03T11:09:24.760548-03:00",
-      "first_seen_at": "2026-12-03T11:09:24.760548-03:00"
+      "last_checked_at": "2026-12-03T11:12:53.388682-03:00",
+      "first_seen_at": "2026-12-03T11:12:53.388682-03:00"
     },
     {
       "id": 104,
@@ -1113,7 +1113,7 @@
       "color": "Branco",
       "is_priority": true,
       "is_official": true,
-      "store_id": 54,
+      "store_id": 403,
       "store_slug": "benoit",
       "store_name": "Lojas Benoit",
       "store_reputation": 92.0,
@@ -1157,8 +1157,8 @@
       "is_stale": false,
       "is_sudden_drop": false,
       "is_temporary_offer": false,
-      "last_checked_at": "2026-12-03T11:09:24.760548-03:00",
-      "first_seen_at": "2026-12-03T11:09:24.760548-03:00"
+      "last_checked_at": "2026-12-03T11:12:53.388682-03:00",
+      "first_seen_at": "2026-12-03T11:12:53.388682-03:00"
     },
     {
       "id": 105,
@@ -1174,12 +1174,12 @@
       "color": "Branco",
       "is_priority": true,
       "is_official": true,
-      "store_id": 804,
+      "store_id": 478,
       "store_slug": "magazine-luiza",
       "store_name": "Magazine Luiza",
       "store_reputation": 95.0,
       "title": "Console Sony PlayStation 5, Com Leitor de Discos, SSD 1TB, Controle Se",
-      "url": "https://www.magazineluiza.com.br/console-sony-playstation-5-com-leitor-de-discos-ssd-1tb-controle-sem-fio-dualsense-2-jogos/p/bja6dfc54b/ga/gap5/?utm_source=zoom&utm_medium=cpa&partner_id=77341&utm_content=none_roa_amp_4p_cpa_none_tod_none&seller_id=kabum&utm_term=889f892a8900419b891ebcee95b7e317&utm_campaign=889f892a8900419b891ebcee95b7e317",
+      "url": "https://www.magazineluiza.com.br/console-sony-playstation-5-com-leitor-de-discos-ssd-1tb-controle-sem-fio-dualsense-2-jogos/p/bja6dfc54b/ga/gap5/?utm_source=zoom&utm_medium=cpa&partner_id=77341&utm_content=none_roa_amp_4p_cpa_none_tod_none&seller_id=kabum&utm_campaign=6a3f5adf03d244f8a4ebb99df5a4aa65&utm_term=6a3f5adf03d244f8a4ebb99df5a4aa65",
       "image_url": "https://i.promobit.com.br/268/236904141917943282752181033813.png",
       "price_cash": 5748.85,
       "price_card": 6093.78,
@@ -1218,8 +1218,8 @@
       "is_stale": false,
       "is_sudden_drop": false,
       "is_temporary_offer": false,
-      "last_checked_at": "2026-12-03T11:09:24.760548-03:00",
-      "first_seen_at": "2026-12-03T11:09:24.760548-03:00"
+      "last_checked_at": "2026-12-03T11:12:53.388682-03:00",
+      "first_seen_at": "2026-12-03T11:12:53.388682-03:00"
     },
     {
       "id": 106,
@@ -1235,7 +1235,7 @@
       "color": "Branco",
       "is_priority": true,
       "is_official": true,
-      "store_id": 524,
+      "store_id": 533,
       "store_slug": "amazon-br",
       "store_name": "Amazon Brasil",
       "store_reputation": 98.0,
@@ -1279,8 +1279,8 @@
       "is_stale": false,
       "is_sudden_drop": false,
       "is_temporary_offer": false,
-      "last_checked_at": "2026-12-03T11:09:24.760548-03:00",
-      "first_seen_at": "2026-12-03T11:09:24.760548-03:00"
+      "last_checked_at": "2026-12-03T11:12:53.388682-03:00",
+      "first_seen_at": "2026-12-03T11:12:53.388682-03:00"
     }
   ],
   "dualsense_priority_offers": [
@@ -1298,7 +1298,7 @@
       "color": "Branco (Standard)",
       "is_priority": true,
       "is_official": true,
-      "store_id": 193,
+      "store_id": 483,
       "store_slug": "shopee",
       "store_name": "Shopee (Loja Oficial)",
       "store_reputation": 92.0,
@@ -1342,8 +1342,8 @@
       "is_stale": false,
       "is_sudden_drop": false,
       "is_temporary_offer": true,
-      "last_checked_at": "2026-12-03T11:09:24.760548-03:00",
-      "first_seen_at": "2026-12-03T11:09:24.760548-03:00"
+      "last_checked_at": "2026-12-03T11:12:53.388682-03:00",
+      "first_seen_at": "2026-12-03T11:12:53.388682-03:00"
     },
     {
       "id": 2,
@@ -1359,7 +1359,7 @@
       "color": "Midnight Black (Preto)",
       "is_priority": true,
       "is_official": true,
-      "store_id": 193,
+      "store_id": 483,
       "store_slug": "shopee",
       "store_name": "Shopee (Loja Oficial)",
       "store_reputation": 92.0,
@@ -1403,8 +1403,8 @@
       "is_stale": false,
       "is_sudden_drop": false,
       "is_temporary_offer": true,
-      "last_checked_at": "2026-12-03T11:09:24.760548-03:00",
-      "first_seen_at": "2026-12-03T11:09:24.760548-03:00"
+      "last_checked_at": "2026-12-03T11:12:53.388682-03:00",
+      "first_seen_at": "2026-12-03T11:12:53.388682-03:00"
     },
     {
       "id": 3,
@@ -1420,7 +1420,7 @@
       "color": "Branco (Standard)",
       "is_priority": true,
       "is_official": true,
-      "store_id": 193,
+      "store_id": 483,
       "store_slug": "shopee",
       "store_name": "Shopee (Loja Oficial)",
       "store_reputation": 92.0,
@@ -1464,8 +1464,8 @@
       "is_stale": false,
       "is_sudden_drop": false,
       "is_temporary_offer": true,
-      "last_checked_at": "2026-12-03T11:09:24.760548-03:00",
-      "first_seen_at": "2026-12-03T11:09:24.760548-03:00"
+      "last_checked_at": "2026-12-03T11:12:53.388682-03:00",
+      "first_seen_at": "2026-12-03T11:12:53.388682-03:00"
     },
     {
       "id": 4,
@@ -1481,7 +1481,7 @@
       "color": "Branco (Standard)",
       "is_priority": true,
       "is_official": true,
-      "store_id": 193,
+      "store_id": 483,
       "store_slug": "shopee",
       "store_name": "Shopee (Loja Oficial)",
       "store_reputation": 92.0,
@@ -1525,8 +1525,8 @@
       "is_stale": false,
       "is_sudden_drop": false,
       "is_temporary_offer": true,
-      "last_checked_at": "2026-12-03T11:09:24.760548-03:00",
-      "first_seen_at": "2026-12-03T11:09:24.760548-03:00"
+      "last_checked_at": "2026-12-03T11:12:53.388682-03:00",
+      "first_seen_at": "2026-12-03T11:12:53.388682-03:00"
     },
     {
       "id": 5,
@@ -1542,7 +1542,7 @@
       "color": "Branco (Standard)",
       "is_priority": true,
       "is_official": true,
-      "store_id": 193,
+      "store_id": 483,
       "store_slug": "shopee",
       "store_name": "Shopee (Loja Oficial)",
       "store_reputation": 92.0,
@@ -1586,8 +1586,8 @@
       "is_stale": false,
       "is_sudden_drop": false,
       "is_temporary_offer": true,
-      "last_checked_at": "2026-12-03T11:09:24.760548-03:00",
-      "first_seen_at": "2026-12-03T11:09:24.760548-03:00"
+      "last_checked_at": "2026-12-03T11:12:53.388682-03:00",
+      "first_seen_at": "2026-12-03T11:12:53.388682-03:00"
     },
     {
       "id": 6,
@@ -1603,7 +1603,7 @@
       "color": "Midnight Black (Preto)",
       "is_priority": true,
       "is_official": true,
-      "store_id": 657,
+      "store_id": 29,
       "store_slug": "kabum",
       "store_name": "KaBuM!",
       "store_reputation": 96.0,
@@ -1647,8 +1647,8 @@
       "is_stale": false,
       "is_sudden_drop": false,
       "is_temporary_offer": true,
-      "last_checked_at": "2026-12-03T11:09:24.760548-03:00",
-      "first_seen_at": "2026-12-03T11:09:24.760548-03:00"
+      "last_checked_at": "2026-12-03T11:12:53.388682-03:00",
+      "first_seen_at": "2026-12-03T11:12:53.388682-03:00"
     },
     {
       "id": 7,
@@ -1664,7 +1664,7 @@
       "color": "Chroma Teal",
       "is_priority": true,
       "is_official": true,
-      "store_id": 193,
+      "store_id": 483,
       "store_slug": "shopee",
       "store_name": "Shopee (Loja Oficial)",
       "store_reputation": 92.0,
@@ -1708,8 +1708,8 @@
       "is_stale": false,
       "is_sudden_drop": false,
       "is_temporary_offer": true,
-      "last_checked_at": "2026-12-03T11:09:24.760548-03:00",
-      "first_seen_at": "2026-12-03T11:09:24.760548-03:00"
+      "last_checked_at": "2026-12-03T11:12:53.388682-03:00",
+      "first_seen_at": "2026-12-03T11:12:53.388682-03:00"
     },
     {
       "id": 8,
@@ -1725,7 +1725,7 @@
       "color": "Branco (Standard)",
       "is_priority": true,
       "is_official": true,
-      "store_id": 193,
+      "store_id": 483,
       "store_slug": "shopee",
       "store_name": "Shopee (Loja Oficial)",
       "store_reputation": 92.0,
@@ -1769,8 +1769,8 @@
       "is_stale": false,
       "is_sudden_drop": false,
       "is_temporary_offer": false,
-      "last_checked_at": "2026-12-03T11:09:24.760548-03:00",
-      "first_seen_at": "2026-12-03T11:09:24.760548-03:00"
+      "last_checked_at": "2026-12-03T11:12:53.388682-03:00",
+      "first_seen_at": "2026-12-03T11:12:53.388682-03:00"
     },
     {
       "id": 9,
@@ -1786,7 +1786,7 @@
       "color": "Midnight Black (Preto)",
       "is_priority": true,
       "is_official": true,
-      "store_id": 657,
+      "store_id": 29,
       "store_slug": "kabum",
       "store_name": "KaBuM!",
       "store_reputation": 96.0,
@@ -1830,8 +1830,8 @@
       "is_stale": false,
       "is_sudden_drop": false,
       "is_temporary_offer": false,
-      "last_checked_at": "2026-12-03T11:09:24.760548-03:00",
-      "first_seen_at": "2026-12-03T11:09:24.760548-03:00"
+      "last_checked_at": "2026-12-03T11:12:53.388682-03:00",
+      "first_seen_at": "2026-12-03T11:12:53.388682-03:00"
     },
     {
       "id": 10,
@@ -1847,7 +1847,7 @@
       "color": "Branco (Standard)",
       "is_priority": true,
       "is_official": true,
-      "store_id": 657,
+      "store_id": 29,
       "store_slug": "kabum",
       "store_name": "KaBuM!",
       "store_reputation": 96.0,
@@ -1891,8 +1891,8 @@
       "is_stale": false,
       "is_sudden_drop": false,
       "is_temporary_offer": false,
-      "last_checked_at": "2026-12-03T11:09:24.760548-03:00",
-      "first_seen_at": "2026-12-03T11:09:24.760548-03:00"
+      "last_checked_at": "2026-12-03T11:12:53.388682-03:00",
+      "first_seen_at": "2026-12-03T11:12:53.388682-03:00"
     },
     {
       "id": 11,
@@ -1908,7 +1908,7 @@
       "color": "Branco (Standard)",
       "is_priority": true,
       "is_official": true,
-      "store_id": 208,
+      "store_id": 132,
       "store_slug": "mercado-livre",
       "store_name": "Mercado Livre",
       "store_reputation": 95.0,
@@ -1952,8 +1952,8 @@
       "is_stale": false,
       "is_sudden_drop": false,
       "is_temporary_offer": false,
-      "last_checked_at": "2026-12-03T11:09:24.760548-03:00",
-      "first_seen_at": "2026-12-03T11:09:24.760548-03:00"
+      "last_checked_at": "2026-12-03T11:12:53.388682-03:00",
+      "first_seen_at": "2026-12-03T11:12:53.388682-03:00"
     },
     {
       "id": 12,
@@ -1969,7 +1969,7 @@
       "color": "Midnight Black (Preto)",
       "is_priority": true,
       "is_official": true,
-      "store_id": 498,
+      "store_id": 992,
       "store_slug": "americanas",
       "store_name": "Americanas",
       "store_reputation": 90.0,
@@ -2013,8 +2013,8 @@
       "is_stale": false,
       "is_sudden_drop": false,
       "is_temporary_offer": false,
-      "last_checked_at": "2026-12-03T11:09:24.760548-03:00",
-      "first_seen_at": "2026-12-03T11:09:24.760548-03:00"
+      "last_checked_at": "2026-12-03T11:12:53.388682-03:00",
+      "first_seen_at": "2026-12-03T11:12:53.388682-03:00"
     },
     {
       "id": 13,
@@ -2030,7 +2030,7 @@
       "color": "Branco (Standard)",
       "is_priority": true,
       "is_official": true,
-      "store_id": 498,
+      "store_id": 992,
       "store_slug": "americanas",
       "store_name": "Americanas",
       "store_reputation": 90.0,
@@ -2074,8 +2074,8 @@
       "is_stale": false,
       "is_sudden_drop": false,
       "is_temporary_offer": false,
-      "last_checked_at": "2026-12-03T11:09:24.760548-03:00",
-      "first_seen_at": "2026-12-03T11:09:24.760548-03:00"
+      "last_checked_at": "2026-12-03T11:12:53.388682-03:00",
+      "first_seen_at": "2026-12-03T11:12:53.388682-03:00"
     },
     {
       "id": 14,
@@ -2091,7 +2091,7 @@
       "color": "Grey Camouflage (Camuflado)",
       "is_priority": true,
       "is_official": true,
-      "store_id": 498,
+      "store_id": 992,
       "store_slug": "americanas",
       "store_name": "Americanas",
       "store_reputation": 90.0,
@@ -2135,8 +2135,8 @@
       "is_stale": false,
       "is_sudden_drop": false,
       "is_temporary_offer": false,
-      "last_checked_at": "2026-12-03T11:09:24.760548-03:00",
-      "first_seen_at": "2026-12-03T11:09:24.760548-03:00"
+      "last_checked_at": "2026-12-03T11:12:53.388682-03:00",
+      "first_seen_at": "2026-12-03T11:12:53.388682-03:00"
     },
     {
       "id": 15,
@@ -2152,7 +2152,7 @@
       "color": "Galactic Purple (Roxo)",
       "is_priority": true,
       "is_official": true,
-      "store_id": 498,
+      "store_id": 992,
       "store_slug": "americanas",
       "store_name": "Americanas",
       "store_reputation": 90.0,
@@ -2196,8 +2196,8 @@
       "is_stale": false,
       "is_sudden_drop": false,
       "is_temporary_offer": false,
-      "last_checked_at": "2026-12-03T11:09:24.760548-03:00",
-      "first_seen_at": "2026-12-03T11:09:24.760548-03:00"
+      "last_checked_at": "2026-12-03T11:12:53.388682-03:00",
+      "first_seen_at": "2026-12-03T11:12:53.388682-03:00"
     },
     {
       "id": 16,
@@ -2213,7 +2213,7 @@
       "color": "Midnight Black (Preto)",
       "is_priority": true,
       "is_official": true,
-      "store_id": 657,
+      "store_id": 29,
       "store_slug": "kabum",
       "store_name": "KaBuM!",
       "store_reputation": 96.0,
@@ -2257,8 +2257,8 @@
       "is_stale": false,
       "is_sudden_drop": false,
       "is_temporary_offer": false,
-      "last_checked_at": "2026-12-03T11:09:24.760548-03:00",
-      "first_seen_at": "2026-12-03T11:09:24.760548-03:00"
+      "last_checked_at": "2026-12-03T11:12:53.388682-03:00",
+      "first_seen_at": "2026-12-03T11:12:53.388682-03:00"
     },
     {
       "id": 17,
@@ -2274,7 +2274,7 @@
       "color": "Branco (Standard)",
       "is_priority": true,
       "is_official": true,
-      "store_id": 884,
+      "store_id": 737,
       "store_slug": "fast-shop",
       "store_name": "Fast Shop",
       "store_reputation": 96.0,
@@ -2318,12 +2318,12 @@
       "is_stale": false,
       "is_sudden_drop": false,
       "is_temporary_offer": false,
-      "last_checked_at": "2026-12-03T11:09:24.760548-03:00",
-      "first_seen_at": "2026-12-03T11:09:24.760548-03:00"
+      "last_checked_at": "2026-12-03T11:12:53.388682-03:00",
+      "first_seen_at": "2026-12-03T11:12:53.388682-03:00"
     },
     {
       "id": 18,
-      "external_id": "HAVAN-8574651",
+      "external_id": "HAVAN-7300655",
       "product_id": 2,
       "product_slug": "sony-dualsense-branco",
       "product_name": "DualSense Oficial Sony",
@@ -2335,7 +2335,7 @@
       "color": "Branco (Standard)",
       "is_priority": true,
       "is_official": true,
-      "store_id": 965,
+      "store_id": 993,
       "store_slug": "havan",
       "store_name": "Havan",
       "store_reputation": 93.0,
@@ -2379,12 +2379,12 @@
       "is_stale": false,
       "is_sudden_drop": false,
       "is_temporary_offer": false,
-      "last_checked_at": "2026-12-03T11:09:24.760548-03:00",
-      "first_seen_at": "2026-12-03T11:09:24.760548-03:00"
+      "last_checked_at": "2026-12-03T11:12:53.388682-03:00",
+      "first_seen_at": "2026-12-03T11:12:53.388682-03:00"
     },
     {
       "id": 19,
-      "external_id": "HAVAN-4514881",
+      "external_id": "HAVAN-1423435",
       "product_id": 2,
       "product_slug": "sony-dualsense-preto",
       "product_name": "DualSense Oficial Sony",
@@ -2396,7 +2396,7 @@
       "color": "Midnight Black (Preto)",
       "is_priority": true,
       "is_official": true,
-      "store_id": 965,
+      "store_id": 993,
       "store_slug": "havan",
       "store_name": "Havan",
       "store_reputation": 93.0,
@@ -2440,8 +2440,8 @@
       "is_stale": false,
       "is_sudden_drop": false,
       "is_temporary_offer": false,
-      "last_checked_at": "2026-12-03T11:09:24.760548-03:00",
-      "first_seen_at": "2026-12-03T11:09:24.760548-03:00"
+      "last_checked_at": "2026-12-03T11:12:53.388682-03:00",
+      "first_seen_at": "2026-12-03T11:12:53.388682-03:00"
     },
     {
       "id": 20,
@@ -2457,7 +2457,7 @@
       "color": "Branco (Standard)",
       "is_priority": true,
       "is_official": true,
-      "store_id": 193,
+      "store_id": 483,
       "store_slug": "shopee",
       "store_name": "Shopee (Loja Oficial)",
       "store_reputation": 92.0,
@@ -2501,8 +2501,8 @@
       "is_stale": false,
       "is_sudden_drop": false,
       "is_temporary_offer": true,
-      "last_checked_at": "2026-12-03T11:09:24.760548-03:00",
-      "first_seen_at": "2026-12-03T11:09:24.760548-03:00"
+      "last_checked_at": "2026-12-03T11:12:53.388682-03:00",
+      "first_seen_at": "2026-12-03T11:12:53.388682-03:00"
     },
     {
       "id": 21,
@@ -2518,7 +2518,7 @@
       "color": "Branco (Standard)",
       "is_priority": true,
       "is_official": true,
-      "store_id": 193,
+      "store_id": 483,
       "store_slug": "shopee",
       "store_name": "Shopee (Loja Oficial)",
       "store_reputation": 92.0,
@@ -2562,8 +2562,8 @@
       "is_stale": false,
       "is_sudden_drop": false,
       "is_temporary_offer": true,
-      "last_checked_at": "2026-12-03T11:09:24.760548-03:00",
-      "first_seen_at": "2026-12-03T11:09:24.760548-03:00"
+      "last_checked_at": "2026-12-03T11:12:53.388682-03:00",
+      "first_seen_at": "2026-12-03T11:12:53.388682-03:00"
     },
     {
       "id": 22,
@@ -2579,7 +2579,7 @@
       "color": "Branco (Standard)",
       "is_priority": true,
       "is_official": true,
-      "store_id": 657,
+      "store_id": 29,
       "store_slug": "kabum",
       "store_name": "KaBuM!",
       "store_reputation": 96.0,
@@ -2623,8 +2623,8 @@
       "is_stale": false,
       "is_sudden_drop": false,
       "is_temporary_offer": false,
-      "last_checked_at": "2026-12-03T11:09:24.760548-03:00",
-      "first_seen_at": "2026-12-03T11:09:24.760548-03:00"
+      "last_checked_at": "2026-12-03T11:12:53.388682-03:00",
+      "first_seen_at": "2026-12-03T11:12:53.388682-03:00"
     },
     {
       "id": 23,
@@ -2640,7 +2640,7 @@
       "color": "Chroma Teal",
       "is_priority": true,
       "is_official": true,
-      "store_id": 657,
+      "store_id": 29,
       "store_slug": "kabum",
       "store_name": "KaBuM!",
       "store_reputation": 96.0,
@@ -2684,8 +2684,8 @@
       "is_stale": false,
       "is_sudden_drop": false,
       "is_temporary_offer": false,
-      "last_checked_at": "2026-12-03T11:09:24.760548-03:00",
-      "first_seen_at": "2026-12-03T11:09:24.760548-03:00"
+      "last_checked_at": "2026-12-03T11:12:53.388682-03:00",
+      "first_seen_at": "2026-12-03T11:12:53.388682-03:00"
     },
     {
       "id": 24,
@@ -2701,12 +2701,12 @@
       "color": "Chroma Teal",
       "is_priority": true,
       "is_official": true,
-      "store_id": 804,
+      "store_id": 478,
       "store_slug": "magazine-luiza",
       "store_name": "Magazine Luiza",
       "store_reputation": 95.0,
       "title": "Controle Sony DualSense PS5, Sem Fio, Chroma Teal - 1000044151",
-      "url": "https://www.magazineluiza.com.br/controle-sony-dualsense-ps5-sem-fio-chroma-teal-1000044151/p/bfdc883gj0/ga/ctpn/?utm_source=zoom&utm_medium=cpa&partner_id=77341&utm_content=none_roa_amp_4p_cpa_none_tod_none&seller_id=kabum&utm_term=9e36536481774a919303b9571521b45d&utm_campaign=9e36536481774a919303b9571521b45d",
+      "url": "https://www.magazineluiza.com.br/controle-sony-dualsense-ps5-sem-fio-chroma-teal-1000044151/p/bfdc883gj0/ga/ctpn/?utm_source=zoom&utm_medium=cpa&partner_id=77341&utm_content=none_roa_amp_4p_cpa_none_tod_none&seller_id=kabum&utm_term=32146d2025b24a0c92c9af1ecb1e9684&utm_campaign=32146d2025b24a0c92c9af1ecb1e9684",
       "image_url": "https://i.promobit.com.br/268/754642127917943186785675922228.png",
       "price_cash": 417.57,
       "price_card": 442.62,
@@ -2745,8 +2745,8 @@
       "is_stale": false,
       "is_sudden_drop": false,
       "is_temporary_offer": false,
-      "last_checked_at": "2026-12-03T11:09:24.760548-03:00",
-      "first_seen_at": "2026-12-03T11:09:24.760548-03:00"
+      "last_checked_at": "2026-12-03T11:12:53.388682-03:00",
+      "first_seen_at": "2026-12-03T11:12:53.388682-03:00"
     },
     {
       "id": 25,
@@ -2762,7 +2762,7 @@
       "color": "Branco (Standard)",
       "is_priority": true,
       "is_official": true,
-      "store_id": 657,
+      "store_id": 29,
       "store_slug": "kabum",
       "store_name": "KaBuM!",
       "store_reputation": 96.0,
@@ -2806,8 +2806,8 @@
       "is_stale": false,
       "is_sudden_drop": false,
       "is_temporary_offer": true,
-      "last_checked_at": "2026-12-03T11:09:24.760548-03:00",
-      "first_seen_at": "2026-12-03T11:09:24.760548-03:00"
+      "last_checked_at": "2026-12-03T11:12:53.388682-03:00",
+      "first_seen_at": "2026-12-03T11:12:53.388682-03:00"
     },
     {
       "id": 26,
@@ -2823,7 +2823,7 @@
       "color": "Branco (Standard)",
       "is_priority": true,
       "is_official": true,
-      "store_id": 762,
+      "store_id": 188,
       "store_slug": "carrefour",
       "store_name": "Carrefour",
       "store_reputation": 92.0,
@@ -2867,8 +2867,8 @@
       "is_stale": false,
       "is_sudden_drop": false,
       "is_temporary_offer": false,
-      "last_checked_at": "2026-12-03T11:09:24.760548-03:00",
-      "first_seen_at": "2026-12-03T11:09:24.760548-03:00"
+      "last_checked_at": "2026-12-03T11:12:53.388682-03:00",
+      "first_seen_at": "2026-12-03T11:12:53.388682-03:00"
     },
     {
       "id": 27,
@@ -2884,7 +2884,7 @@
       "color": "Branco (Standard)",
       "is_priority": true,
       "is_official": true,
-      "store_id": 762,
+      "store_id": 188,
       "store_slug": "carrefour",
       "store_name": "Carrefour",
       "store_reputation": 92.0,
@@ -2928,8 +2928,8 @@
       "is_stale": false,
       "is_sudden_drop": false,
       "is_temporary_offer": false,
-      "last_checked_at": "2026-12-03T11:09:24.760548-03:00",
-      "first_seen_at": "2026-12-03T11:09:24.760548-03:00"
+      "last_checked_at": "2026-12-03T11:12:53.388682-03:00",
+      "first_seen_at": "2026-12-03T11:12:53.388682-03:00"
     },
     {
       "id": 28,
@@ -2945,7 +2945,7 @@
       "color": "Branco (Standard)",
       "is_priority": true,
       "is_official": true,
-      "store_id": 762,
+      "store_id": 188,
       "store_slug": "carrefour",
       "store_name": "Carrefour",
       "store_reputation": 92.0,
@@ -2989,8 +2989,8 @@
       "is_stale": false,
       "is_sudden_drop": false,
       "is_temporary_offer": false,
-      "last_checked_at": "2026-12-03T11:09:24.760548-03:00",
-      "first_seen_at": "2026-12-03T11:09:24.760548-03:00"
+      "last_checked_at": "2026-12-03T11:12:53.388682-03:00",
+      "first_seen_at": "2026-12-03T11:12:53.388682-03:00"
     },
     {
       "id": 29,
@@ -3006,12 +3006,12 @@
       "color": "Midnight Black (Preto)",
       "is_priority": true,
       "is_official": true,
-      "store_id": 804,
+      "store_id": 478,
       "store_slug": "magazine-luiza",
       "store_name": "Magazine Luiza",
       "store_reputation": 93.0,
       "title": "Controle sony playstation 5 dualsense cfi-zct2w midnight black",
-      "url": "https://www.magazineluiza.com.br/controle-sony-playstation-5-dualsense-cfi-zct2w-midnight-black/p/ddh417eaca/ga/ctpn/?utm_source=zoom&utm_medium=cpa&partner_id=77341&utm_content=none_roa_amp_4p_cpa_none_tod_none&seller_id=temdetudo1001&utm_campaign=50043ae5e18e4f5db6f74b942efaf686&utm_term=50043ae5e18e4f5db6f74b942efaf686",
+      "url": "https://www.magazineluiza.com.br/controle-sony-playstation-5-dualsense-cfi-zct2w-midnight-black/p/ddh417eaca/ga/ctpn/?utm_source=zoom&utm_medium=cpa&partner_id=77341&utm_content=none_roa_amp_4p_cpa_none_tod_none&seller_id=temdetudo1001&utm_campaign=57e42fe6e947411bb8ed2efdfb847082&utm_term=57e42fe6e947411bb8ed2efdfb847082",
       "image_url": "https://i.promobit.com.br/268/754642127917943186785675922228.png",
       "price_cash": 436.05,
       "price_card": 462.21,
@@ -3050,8 +3050,8 @@
       "is_stale": false,
       "is_sudden_drop": false,
       "is_temporary_offer": false,
-      "last_checked_at": "2026-12-03T11:09:24.760548-03:00",
-      "first_seen_at": "2026-12-03T11:09:24.760548-03:00"
+      "last_checked_at": "2026-12-03T11:12:53.388682-03:00",
+      "first_seen_at": "2026-12-03T11:12:53.388682-03:00"
     },
     {
       "id": 30,
@@ -3067,7 +3067,7 @@
       "color": "Galactic Purple (Roxo)",
       "is_priority": true,
       "is_official": true,
-      "store_id": 762,
+      "store_id": 188,
       "store_slug": "carrefour",
       "store_name": "Carrefour",
       "store_reputation": 92.0,
@@ -3111,8 +3111,8 @@
       "is_stale": false,
       "is_sudden_drop": false,
       "is_temporary_offer": false,
-      "last_checked_at": "2026-12-03T11:09:24.760548-03:00",
-      "first_seen_at": "2026-12-03T11:09:24.760548-03:00"
+      "last_checked_at": "2026-12-03T11:12:53.388682-03:00",
+      "first_seen_at": "2026-12-03T11:12:53.388682-03:00"
     },
     {
       "id": 31,
@@ -3128,7 +3128,7 @@
       "color": "Midnight Black (Preto)",
       "is_priority": true,
       "is_official": true,
-      "store_id": 762,
+      "store_id": 188,
       "store_slug": "carrefour",
       "store_name": "Carrefour",
       "store_reputation": 92.0,
@@ -3172,8 +3172,8 @@
       "is_stale": false,
       "is_sudden_drop": false,
       "is_temporary_offer": false,
-      "last_checked_at": "2026-12-03T11:09:24.760548-03:00",
-      "first_seen_at": "2026-12-03T11:09:24.760548-03:00"
+      "last_checked_at": "2026-12-03T11:12:53.388682-03:00",
+      "first_seen_at": "2026-12-03T11:12:53.388682-03:00"
     },
     {
       "id": 32,
@@ -3189,7 +3189,7 @@
       "color": "Branco (Standard)",
       "is_priority": true,
       "is_official": true,
-      "store_id": 884,
+      "store_id": 737,
       "store_slug": "fast-shop",
       "store_name": "Fast Shop",
       "store_reputation": 96.0,
@@ -3233,8 +3233,8 @@
       "is_stale": false,
       "is_sudden_drop": false,
       "is_temporary_offer": false,
-      "last_checked_at": "2026-12-03T11:09:24.760548-03:00",
-      "first_seen_at": "2026-12-03T11:09:24.760548-03:00"
+      "last_checked_at": "2026-12-03T11:12:53.388682-03:00",
+      "first_seen_at": "2026-12-03T11:12:53.388682-03:00"
     },
     {
       "id": 33,
@@ -3250,7 +3250,7 @@
       "color": "Starlight Blue (Azul)",
       "is_priority": true,
       "is_official": true,
-      "store_id": 657,
+      "store_id": 29,
       "store_slug": "kabum",
       "store_name": "KaBuM!",
       "store_reputation": 96.0,
@@ -3294,8 +3294,8 @@
       "is_stale": false,
       "is_sudden_drop": false,
       "is_temporary_offer": false,
-      "last_checked_at": "2026-12-03T11:09:24.760548-03:00",
-      "first_seen_at": "2026-12-03T11:09:24.760548-03:00"
+      "last_checked_at": "2026-12-03T11:12:53.388682-03:00",
+      "first_seen_at": "2026-12-03T11:12:53.388682-03:00"
     },
     {
       "id": 34,
@@ -3311,12 +3311,12 @@
       "color": "Midnight Black (Preto)",
       "is_priority": true,
       "is_official": true,
-      "store_id": 804,
+      "store_id": 478,
       "store_slug": "magazine-luiza",
       "store_name": "Magazine Luiza",
       "store_reputation": 95.0,
       "title": "Controle sem Fio DualSense Midnight Black PS5 Sony PlayStation, Midnig",
-      "url": "https://www.magazineluiza.com.br/controle-sem-fio-dualsense-midnight-black-ps5-sony-playstation/p/241087300/ga/otga/?utm_source=zoom&utm_medium=cpa&partner_id=77341&utm_content=none_roa_amp_4p_cpa_none_tod_none&seller_id=magazineluiza&utm_term=c4bd376bc33c4f24982a48cb8f6c6388&utm_campaign=c4bd376bc33c4f24982a48cb8f6c6388",
+      "url": "https://www.magazineluiza.com.br/controle-sem-fio-dualsense-midnight-black-ps5-sony-playstation/p/241087300/ga/otga/?utm_source=zoom&utm_medium=cpa&partner_id=77341&utm_content=none_roa_amp_4p_cpa_none_tod_none&seller_id=magazineluiza&utm_term=e9b891e41137497aa26dd3f32443f802&utm_campaign=e9b891e41137497aa26dd3f32443f802",
       "image_url": "https://i.promobit.com.br/268/754642127917943186785675922228.png",
       "price_cash": 448.99,
       "price_card": 475.93,
@@ -3355,8 +3355,8 @@
       "is_stale": false,
       "is_sudden_drop": false,
       "is_temporary_offer": false,
-      "last_checked_at": "2026-12-03T11:09:24.760548-03:00",
-      "first_seen_at": "2026-12-03T11:09:24.760548-03:00"
+      "last_checked_at": "2026-12-03T11:12:53.388682-03:00",
+      "first_seen_at": "2026-12-03T11:12:53.388682-03:00"
     },
     {
       "id": 35,
@@ -3372,7 +3372,7 @@
       "color": "Cosmic Red (Vermelho)",
       "is_priority": true,
       "is_official": true,
-      "store_id": 762,
+      "store_id": 188,
       "store_slug": "carrefour",
       "store_name": "Carrefour",
       "store_reputation": 92.0,
@@ -3416,12 +3416,12 @@
       "is_stale": false,
       "is_sudden_drop": false,
       "is_temporary_offer": false,
-      "last_checked_at": "2026-12-03T11:09:24.760548-03:00",
-      "first_seen_at": "2026-12-03T11:09:24.760548-03:00"
+      "last_checked_at": "2026-12-03T11:12:53.388682-03:00",
+      "first_seen_at": "2026-12-03T11:12:53.388682-03:00"
     },
     {
       "id": 36,
-      "external_id": "HAVAN-3023462",
+      "external_id": "HAVAN-1921664",
       "product_id": 2,
       "product_slug": "sony-dualsense-cores",
       "product_name": "DualSense Oficial Sony",
@@ -3433,7 +3433,7 @@
       "color": "Grey Camouflage (Camuflado)",
       "is_priority": true,
       "is_official": true,
-      "store_id": 965,
+      "store_id": 993,
       "store_slug": "havan",
       "store_name": "Havan",
       "store_reputation": 93.0,
@@ -3477,12 +3477,12 @@
       "is_stale": false,
       "is_sudden_drop": false,
       "is_temporary_offer": false,
-      "last_checked_at": "2026-12-03T11:09:24.760548-03:00",
-      "first_seen_at": "2026-12-03T11:09:24.760548-03:00"
+      "last_checked_at": "2026-12-03T11:12:53.388682-03:00",
+      "first_seen_at": "2026-12-03T11:12:53.388682-03:00"
     },
     {
       "id": 37,
-      "external_id": "HAVAN-8674692",
+      "external_id": "HAVAN-2480532",
       "product_id": 2,
       "product_slug": "sony-dualsense-cores",
       "product_name": "DualSense Oficial Sony",
@@ -3494,7 +3494,7 @@
       "color": "Chroma Indigo",
       "is_priority": true,
       "is_official": true,
-      "store_id": 965,
+      "store_id": 993,
       "store_slug": "havan",
       "store_name": "Havan",
       "store_reputation": 93.0,
@@ -3538,12 +3538,12 @@
       "is_stale": false,
       "is_sudden_drop": false,
       "is_temporary_offer": false,
-      "last_checked_at": "2026-12-03T11:09:24.760548-03:00",
-      "first_seen_at": "2026-12-03T11:09:24.760548-03:00"
+      "last_checked_at": "2026-12-03T11:12:53.388682-03:00",
+      "first_seen_at": "2026-12-03T11:12:53.388682-03:00"
     },
     {
       "id": 38,
-      "external_id": "HAVAN-6817027",
+      "external_id": "HAVAN-5094036",
       "product_id": 2,
       "product_slug": "sony-dualsense-branco",
       "product_name": "DualSense Oficial Sony",
@@ -3555,7 +3555,7 @@
       "color": "Branco (Standard)",
       "is_priority": true,
       "is_official": true,
-      "store_id": 965,
+      "store_id": 993,
       "store_slug": "havan",
       "store_name": "Havan",
       "store_reputation": 93.0,
@@ -3599,8 +3599,8 @@
       "is_stale": false,
       "is_sudden_drop": false,
       "is_temporary_offer": false,
-      "last_checked_at": "2026-12-03T11:09:24.760548-03:00",
-      "first_seen_at": "2026-12-03T11:09:24.760548-03:00"
+      "last_checked_at": "2026-12-03T11:12:53.388682-03:00",
+      "first_seen_at": "2026-12-03T11:12:53.388682-03:00"
     },
     {
       "id": 39,
@@ -3616,7 +3616,7 @@
       "color": "Midnight Black (Preto)",
       "is_priority": true,
       "is_official": true,
-      "store_id": 360,
+      "store_id": 116,
       "store_slug": "ibyte",
       "store_name": "iByte",
       "store_reputation": 92.0,
@@ -3660,8 +3660,8 @@
       "is_stale": false,
       "is_sudden_drop": false,
       "is_temporary_offer": false,
-      "last_checked_at": "2026-12-03T11:09:24.760548-03:00",
-      "first_seen_at": "2026-12-03T11:09:24.760548-03:00"
+      "last_checked_at": "2026-12-03T11:12:53.388682-03:00",
+      "first_seen_at": "2026-12-03T11:12:53.388682-03:00"
     },
     {
       "id": 40,
@@ -3677,7 +3677,7 @@
       "color": "Branco (Standard)",
       "is_priority": true,
       "is_official": true,
-      "store_id": 762,
+      "store_id": 188,
       "store_slug": "carrefour",
       "store_name": "Carrefour",
       "store_reputation": 92.0,
@@ -3721,8 +3721,8 @@
       "is_stale": false,
       "is_sudden_drop": false,
       "is_temporary_offer": false,
-      "last_checked_at": "2026-12-03T11:09:24.760548-03:00",
-      "first_seen_at": "2026-12-03T11:09:24.760548-03:00"
+      "last_checked_at": "2026-12-03T11:12:53.388682-03:00",
+      "first_seen_at": "2026-12-03T11:12:53.388682-03:00"
     },
     {
       "id": 41,
@@ -3738,12 +3738,12 @@
       "color": "Branco (Standard)",
       "is_priority": true,
       "is_official": true,
-      "store_id": 804,
+      "store_id": 478,
       "store_slug": "magazine-luiza",
       "store_name": "Magazine Luiza",
       "store_reputation": 95.0,
       "title": "Controle sem Fio DualSense PS5 Sony PlayStation Branco, Branco",
-      "url": "https://www.magazineluiza.com.br/controle-sem-fio-dualsense-ps5-sony-playstation-branco/p/241087100/ga/otga/?utm_source=zoom&utm_medium=cpa&partner_id=77341&utm_content=none_roa_amp_4p_cpa_none_tod_none&seller_id=magazineluiza&utm_campaign=fb5e990dac4c4cf9926cf701e2332cba&utm_term=fb5e990dac4c4cf9926cf701e2332cba",
+      "url": "https://www.magazineluiza.com.br/controle-sem-fio-dualsense-ps5-sony-playstation-branco/p/241087100/ga/otga/?utm_source=zoom&utm_medium=cpa&partner_id=77341&utm_content=none_roa_amp_4p_cpa_none_tod_none&seller_id=magazineluiza&utm_campaign=8b16b722a7eb4119979ec134c2a0f2e3&utm_term=8b16b722a7eb4119979ec134c2a0f2e3",
       "image_url": "https://i.promobit.com.br/268/754642127917943186785675922228.png",
       "price_cash": 463.96,
       "price_card": 491.8,
@@ -3782,8 +3782,8 @@
       "is_stale": false,
       "is_sudden_drop": false,
       "is_temporary_offer": false,
-      "last_checked_at": "2026-12-03T11:09:24.760548-03:00",
-      "first_seen_at": "2026-12-03T11:09:24.760548-03:00"
+      "last_checked_at": "2026-12-03T11:12:53.388682-03:00",
+      "first_seen_at": "2026-12-03T11:12:53.388682-03:00"
     },
     {
       "id": 42,
@@ -3799,7 +3799,7 @@
       "color": "Grey Camouflage (Camuflado)",
       "is_priority": true,
       "is_official": true,
-      "store_id": 657,
+      "store_id": 29,
       "store_slug": "kabum",
       "store_name": "KaBuM!",
       "store_reputation": 96.0,
@@ -3843,8 +3843,8 @@
       "is_stale": false,
       "is_sudden_drop": false,
       "is_temporary_offer": false,
-      "last_checked_at": "2026-12-03T11:09:24.760548-03:00",
-      "first_seen_at": "2026-12-03T11:09:24.760548-03:00"
+      "last_checked_at": "2026-12-03T11:12:53.388682-03:00",
+      "first_seen_at": "2026-12-03T11:12:53.388682-03:00"
     },
     {
       "id": 43,
@@ -3860,7 +3860,7 @@
       "color": "Galactic Purple (Roxo)",
       "is_priority": true,
       "is_official": true,
-      "store_id": 657,
+      "store_id": 29,
       "store_slug": "kabum",
       "store_name": "KaBuM!",
       "store_reputation": 96.0,
@@ -3904,8 +3904,8 @@
       "is_stale": false,
       "is_sudden_drop": false,
       "is_temporary_offer": false,
-      "last_checked_at": "2026-12-03T11:09:24.760548-03:00",
-      "first_seen_at": "2026-12-03T11:09:24.760548-03:00"
+      "last_checked_at": "2026-12-03T11:12:53.388682-03:00",
+      "first_seen_at": "2026-12-03T11:12:53.388682-03:00"
     },
     {
       "id": 44,
@@ -3921,7 +3921,7 @@
       "color": "Starlight Blue (Azul)",
       "is_priority": true,
       "is_official": true,
-      "store_id": 657,
+      "store_id": 29,
       "store_slug": "kabum",
       "store_name": "KaBuM!",
       "store_reputation": 96.0,
@@ -3965,8 +3965,8 @@
       "is_stale": false,
       "is_sudden_drop": false,
       "is_temporary_offer": false,
-      "last_checked_at": "2026-12-03T11:09:24.760548-03:00",
-      "first_seen_at": "2026-12-03T11:09:24.760548-03:00"
+      "last_checked_at": "2026-12-03T11:12:53.388682-03:00",
+      "first_seen_at": "2026-12-03T11:12:53.388682-03:00"
     },
     {
       "id": 45,
@@ -3982,7 +3982,7 @@
       "color": "Branco (Standard)",
       "is_priority": true,
       "is_official": true,
-      "store_id": 657,
+      "store_id": 29,
       "store_slug": "kabum",
       "store_name": "KaBuM!",
       "store_reputation": 96.0,
@@ -4026,8 +4026,8 @@
       "is_stale": false,
       "is_sudden_drop": false,
       "is_temporary_offer": false,
-      "last_checked_at": "2026-12-03T11:09:24.760548-03:00",
-      "first_seen_at": "2026-12-03T11:09:24.760548-03:00"
+      "last_checked_at": "2026-12-03T11:12:53.388682-03:00",
+      "first_seen_at": "2026-12-03T11:12:53.388682-03:00"
     },
     {
       "id": 46,
@@ -4043,7 +4043,7 @@
       "color": "Starlight Blue (Azul)",
       "is_priority": true,
       "is_official": true,
-      "store_id": 657,
+      "store_id": 29,
       "store_slug": "kabum",
       "store_name": "KaBuM!",
       "store_reputation": 96.0,
@@ -4087,8 +4087,8 @@
       "is_stale": false,
       "is_sudden_drop": false,
       "is_temporary_offer": false,
-      "last_checked_at": "2026-12-03T11:09:24.760548-03:00",
-      "first_seen_at": "2026-12-03T11:09:24.760548-03:00"
+      "last_checked_at": "2026-12-03T11:12:53.388682-03:00",
+      "first_seen_at": "2026-12-03T11:12:53.388682-03:00"
     },
     {
       "id": 47,
@@ -4104,7 +4104,7 @@
       "color": "Cosmic Red (Vermelho)",
       "is_priority": true,
       "is_official": true,
-      "store_id": 657,
+      "store_id": 29,
       "store_slug": "kabum",
       "store_name": "KaBuM!",
       "store_reputation": 96.0,
@@ -4148,8 +4148,8 @@
       "is_stale": false,
       "is_sudden_drop": false,
       "is_temporary_offer": false,
-      "last_checked_at": "2026-12-03T11:09:24.760548-03:00",
-      "first_seen_at": "2026-12-03T11:09:24.760548-03:00"
+      "last_checked_at": "2026-12-03T11:12:53.388682-03:00",
+      "first_seen_at": "2026-12-03T11:12:53.388682-03:00"
     },
     {
       "id": 48,
@@ -4165,7 +4165,7 @@
       "color": "Galactic Purple (Roxo)",
       "is_priority": true,
       "is_official": true,
-      "store_id": 657,
+      "store_id": 29,
       "store_slug": "kabum",
       "store_name": "KaBuM!",
       "store_reputation": 96.0,
@@ -4209,8 +4209,8 @@
       "is_stale": false,
       "is_sudden_drop": false,
       "is_temporary_offer": false,
-      "last_checked_at": "2026-12-03T11:09:24.760548-03:00",
-      "first_seen_at": "2026-12-03T11:09:24.760548-03:00"
+      "last_checked_at": "2026-12-03T11:12:53.388682-03:00",
+      "first_seen_at": "2026-12-03T11:12:53.388682-03:00"
     },
     {
       "id": 49,
@@ -4226,7 +4226,7 @@
       "color": "Branco (Standard)",
       "is_priority": true,
       "is_official": true,
-      "store_id": 657,
+      "store_id": 29,
       "store_slug": "kabum",
       "store_name": "KaBuM!",
       "store_reputation": 96.0,
@@ -4270,8 +4270,8 @@
       "is_stale": false,
       "is_sudden_drop": false,
       "is_temporary_offer": false,
-      "last_checked_at": "2026-12-03T11:09:24.760548-03:00",
-      "first_seen_at": "2026-12-03T11:09:24.760548-03:00"
+      "last_checked_at": "2026-12-03T11:12:53.388682-03:00",
+      "first_seen_at": "2026-12-03T11:12:53.388682-03:00"
     },
     {
       "id": 50,
@@ -4287,7 +4287,7 @@
       "color": "Starlight Blue (Azul)",
       "is_priority": true,
       "is_official": true,
-      "store_id": 762,
+      "store_id": 188,
       "store_slug": "carrefour",
       "store_name": "Carrefour",
       "store_reputation": 92.0,
@@ -4331,8 +4331,8 @@
       "is_stale": false,
       "is_sudden_drop": false,
       "is_temporary_offer": false,
-      "last_checked_at": "2026-12-03T11:09:24.760548-03:00",
-      "first_seen_at": "2026-12-03T11:09:24.760548-03:00"
+      "last_checked_at": "2026-12-03T11:12:53.388682-03:00",
+      "first_seen_at": "2026-12-03T11:12:53.388682-03:00"
     },
     {
       "id": 51,
@@ -4348,7 +4348,7 @@
       "color": "Midnight Black (Preto)",
       "is_priority": true,
       "is_official": true,
-      "store_id": 657,
+      "store_id": 29,
       "store_slug": "kabum",
       "store_name": "KaBuM!",
       "store_reputation": 96.0,
@@ -4392,8 +4392,8 @@
       "is_stale": false,
       "is_sudden_drop": false,
       "is_temporary_offer": false,
-      "last_checked_at": "2026-12-03T11:09:24.760548-03:00",
-      "first_seen_at": "2026-12-03T11:09:24.760548-03:00"
+      "last_checked_at": "2026-12-03T11:12:53.388682-03:00",
+      "first_seen_at": "2026-12-03T11:12:53.388682-03:00"
     },
     {
       "id": 52,
@@ -4409,7 +4409,7 @@
       "color": "Cosmic Red (Vermelho)",
       "is_priority": true,
       "is_official": true,
-      "store_id": 946,
+      "store_id": 227,
       "store_slug": "bemol",
       "store_name": "Bemol",
       "store_reputation": 94.0,
@@ -4453,8 +4453,8 @@
       "is_stale": false,
       "is_sudden_drop": false,
       "is_temporary_offer": false,
-      "last_checked_at": "2026-12-03T11:09:24.760548-03:00",
-      "first_seen_at": "2026-12-03T11:09:24.760548-03:00"
+      "last_checked_at": "2026-12-03T11:12:53.388682-03:00",
+      "first_seen_at": "2026-12-03T11:12:53.388682-03:00"
     },
     {
       "id": 53,
@@ -4470,7 +4470,7 @@
       "color": "Midnight Black (Preto)",
       "is_priority": true,
       "is_official": true,
-      "store_id": 946,
+      "store_id": 227,
       "store_slug": "bemol",
       "store_name": "Bemol",
       "store_reputation": 94.0,
@@ -4514,8 +4514,8 @@
       "is_stale": false,
       "is_sudden_drop": false,
       "is_temporary_offer": false,
-      "last_checked_at": "2026-12-03T11:09:24.760548-03:00",
-      "first_seen_at": "2026-12-03T11:09:24.760548-03:00"
+      "last_checked_at": "2026-12-03T11:12:53.388682-03:00",
+      "first_seen_at": "2026-12-03T11:12:53.388682-03:00"
     },
     {
       "id": 54,
@@ -4531,7 +4531,7 @@
       "color": "Grey Camouflage (Camuflado)",
       "is_priority": true,
       "is_official": true,
-      "store_id": 657,
+      "store_id": 29,
       "store_slug": "kabum",
       "store_name": "KaBuM!",
       "store_reputation": 96.0,
@@ -4575,12 +4575,12 @@
       "is_stale": false,
       "is_sudden_drop": false,
       "is_temporary_offer": false,
-      "last_checked_at": "2026-12-03T11:09:24.760548-03:00",
-      "first_seen_at": "2026-12-03T11:09:24.760548-03:00"
+      "last_checked_at": "2026-12-03T11:12:53.388682-03:00",
+      "first_seen_at": "2026-12-03T11:12:53.388682-03:00"
     },
     {
       "id": 55,
-      "external_id": "KALUNGA-7121090",
+      "external_id": "KALUNGA-913249",
       "product_id": 2,
       "product_slug": "sony-dualsense-branco",
       "product_name": "DualSense Oficial Sony",
@@ -4592,7 +4592,7 @@
       "color": "Branco (Standard)",
       "is_priority": true,
       "is_official": true,
-      "store_id": 408,
+      "store_id": 419,
       "store_slug": "kalunga",
       "store_name": "Kalunga",
       "store_reputation": 94.0,
@@ -4636,8 +4636,8 @@
       "is_stale": false,
       "is_sudden_drop": false,
       "is_temporary_offer": false,
-      "last_checked_at": "2026-12-03T11:09:24.760548-03:00",
-      "first_seen_at": "2026-12-03T11:09:24.760548-03:00"
+      "last_checked_at": "2026-12-03T11:12:53.388682-03:00",
+      "first_seen_at": "2026-12-03T11:12:53.388682-03:00"
     },
     {
       "id": 56,
@@ -4653,12 +4653,12 @@
       "color": "Midnight Black (Preto)",
       "is_priority": true,
       "is_official": true,
-      "store_id": 804,
+      "store_id": 478,
       "store_slug": "magazine-luiza",
       "store_name": "Magazine Luiza",
       "store_reputation": 93.0,
       "title": "Controle PS 5 Preto Midnight Black DualSense Sony",
-      "url": "https://www.magazineluiza.com.br/controle-ps-5-preto-midnight-black-dualsense-sony/p/gk1676b881/ga/ctpn/?utm_source=zoom&utm_medium=cpa&partner_id=77341&utm_content=none_roa_amp_4p_cpa_none_tod_none&seller_id=lojarugalgames&utm_term=0a62bb4c844f4324b0c0e0d64b3dda00&utm_campaign=0a62bb4c844f4324b0c0e0d64b3dda00",
+      "url": "https://www.magazineluiza.com.br/controle-ps-5-preto-midnight-black-dualsense-sony/p/gk1676b881/ga/ctpn/?utm_source=zoom&utm_medium=cpa&partner_id=77341&utm_content=none_roa_amp_4p_cpa_none_tod_none&seller_id=lojarugalgames&utm_campaign=b3cdf7efd95d4e2e91ddca0f9747c375&utm_term=b3cdf7efd95d4e2e91ddca0f9747c375",
       "image_url": "https://i.promobit.com.br/268/754642127917943186785675922228.png",
       "price_cash": 501.3,
       "price_card": 531.38,
@@ -4697,12 +4697,12 @@
       "is_stale": false,
       "is_sudden_drop": false,
       "is_temporary_offer": false,
-      "last_checked_at": "2026-12-03T11:09:24.760548-03:00",
-      "first_seen_at": "2026-12-03T11:09:24.760548-03:00"
+      "last_checked_at": "2026-12-03T11:12:53.388682-03:00",
+      "first_seen_at": "2026-12-03T11:12:53.388682-03:00"
     },
     {
       "id": 57,
-      "external_id": "KALUNGA-8304890",
+      "external_id": "KALUNGA-147017",
       "product_id": 2,
       "product_slug": "sony-dualsense-branco",
       "product_name": "DualSense Oficial Sony",
@@ -4714,7 +4714,7 @@
       "color": "Branco (Standard)",
       "is_priority": true,
       "is_official": true,
-      "store_id": 408,
+      "store_id": 419,
       "store_slug": "kalunga",
       "store_name": "Kalunga",
       "store_reputation": 94.0,
@@ -4758,8 +4758,8 @@
       "is_stale": false,
       "is_sudden_drop": false,
       "is_temporary_offer": false,
-      "last_checked_at": "2026-12-03T11:09:24.760548-03:00",
-      "first_seen_at": "2026-12-03T11:09:24.760548-03:00"
+      "last_checked_at": "2026-12-03T11:12:53.388682-03:00",
+      "first_seen_at": "2026-12-03T11:12:53.388682-03:00"
     },
     {
       "id": 58,
@@ -4775,7 +4775,7 @@
       "color": "Sterling Silver (Prata)",
       "is_priority": true,
       "is_official": true,
-      "store_id": 762,
+      "store_id": 188,
       "store_slug": "carrefour",
       "store_name": "Carrefour",
       "store_reputation": 92.0,
@@ -4819,12 +4819,12 @@
       "is_stale": false,
       "is_sudden_drop": false,
       "is_temporary_offer": false,
-      "last_checked_at": "2026-12-03T11:09:24.760548-03:00",
-      "first_seen_at": "2026-12-03T11:09:24.760548-03:00"
+      "last_checked_at": "2026-12-03T11:12:53.388682-03:00",
+      "first_seen_at": "2026-12-03T11:12:53.388682-03:00"
     },
     {
       "id": 59,
-      "external_id": "KALUNGA-117746",
+      "external_id": "KALUNGA-9286497",
       "product_id": 2,
       "product_slug": "sony-dualsense-cores",
       "product_name": "DualSense Oficial Sony",
@@ -4836,7 +4836,7 @@
       "color": "Grey Camouflage (Camuflado)",
       "is_priority": true,
       "is_official": true,
-      "store_id": 408,
+      "store_id": 419,
       "store_slug": "kalunga",
       "store_name": "Kalunga",
       "store_reputation": 94.0,
@@ -4880,8 +4880,8 @@
       "is_stale": false,
       "is_sudden_drop": false,
       "is_temporary_offer": false,
-      "last_checked_at": "2026-12-03T11:09:24.760548-03:00",
-      "first_seen_at": "2026-12-03T11:09:24.760548-03:00"
+      "last_checked_at": "2026-12-03T11:12:53.388682-03:00",
+      "first_seen_at": "2026-12-03T11:12:53.388682-03:00"
     },
     {
       "id": 60,
@@ -4897,7 +4897,7 @@
       "color": "Branco (Standard)",
       "is_priority": true,
       "is_official": true,
-      "store_id": 657,
+      "store_id": 29,
       "store_slug": "kabum",
       "store_name": "KaBuM!",
       "store_reputation": 96.0,
@@ -4941,8 +4941,8 @@
       "is_stale": false,
       "is_sudden_drop": false,
       "is_temporary_offer": false,
-      "last_checked_at": "2026-12-03T11:09:24.760548-03:00",
-      "first_seen_at": "2026-12-03T11:09:24.760548-03:00"
+      "last_checked_at": "2026-12-03T11:12:53.388682-03:00",
+      "first_seen_at": "2026-12-03T11:12:53.388682-03:00"
     },
     {
       "id": 61,
@@ -4958,7 +4958,7 @@
       "color": "Cobalt Blue (Azul Cobalto)",
       "is_priority": true,
       "is_official": true,
-      "store_id": 657,
+      "store_id": 29,
       "store_slug": "kabum",
       "store_name": "KaBuM!",
       "store_reputation": 96.0,
@@ -5002,8 +5002,8 @@
       "is_stale": false,
       "is_sudden_drop": false,
       "is_temporary_offer": false,
-      "last_checked_at": "2026-12-03T11:09:24.760548-03:00",
-      "first_seen_at": "2026-12-03T11:09:24.760548-03:00"
+      "last_checked_at": "2026-12-03T11:12:53.388682-03:00",
+      "first_seen_at": "2026-12-03T11:12:53.388682-03:00"
     },
     {
       "id": 62,
@@ -5019,7 +5019,7 @@
       "color": "Chroma Indigo",
       "is_priority": true,
       "is_official": true,
-      "store_id": 762,
+      "store_id": 188,
       "store_slug": "carrefour",
       "store_name": "Carrefour",
       "store_reputation": 92.0,
@@ -5063,8 +5063,8 @@
       "is_stale": false,
       "is_sudden_drop": false,
       "is_temporary_offer": false,
-      "last_checked_at": "2026-12-03T11:09:24.760548-03:00",
-      "first_seen_at": "2026-12-03T11:09:24.760548-03:00"
+      "last_checked_at": "2026-12-03T11:12:53.388682-03:00",
+      "first_seen_at": "2026-12-03T11:12:53.388682-03:00"
     },
     {
       "id": 63,
@@ -5080,7 +5080,7 @@
       "color": "Chroma Teal",
       "is_priority": true,
       "is_official": true,
-      "store_id": 762,
+      "store_id": 188,
       "store_slug": "carrefour",
       "store_name": "Carrefour",
       "store_reputation": 92.0,
@@ -5124,8 +5124,8 @@
       "is_stale": false,
       "is_sudden_drop": false,
       "is_temporary_offer": false,
-      "last_checked_at": "2026-12-03T11:09:24.760548-03:00",
-      "first_seen_at": "2026-12-03T11:09:24.760548-03:00"
+      "last_checked_at": "2026-12-03T11:12:53.388682-03:00",
+      "first_seen_at": "2026-12-03T11:12:53.388682-03:00"
     },
     {
       "id": 64,
@@ -5141,7 +5141,7 @@
       "color": "Chroma Pearl",
       "is_priority": true,
       "is_official": true,
-      "store_id": 762,
+      "store_id": 188,
       "store_slug": "carrefour",
       "store_name": "Carrefour",
       "store_reputation": 92.0,
@@ -5185,8 +5185,8 @@
       "is_stale": false,
       "is_sudden_drop": false,
       "is_temporary_offer": false,
-      "last_checked_at": "2026-12-03T11:09:24.760548-03:00",
-      "first_seen_at": "2026-12-03T11:09:24.760548-03:00"
+      "last_checked_at": "2026-12-03T11:12:53.388682-03:00",
+      "first_seen_at": "2026-12-03T11:12:53.388682-03:00"
     },
     {
       "id": 65,
@@ -5202,7 +5202,7 @@
       "color": "Branco (Standard)",
       "is_priority": true,
       "is_official": true,
-      "store_id": 657,
+      "store_id": 29,
       "store_slug": "kabum",
       "store_name": "KaBuM!",
       "store_reputation": 96.0,
@@ -5246,8 +5246,8 @@
       "is_stale": false,
       "is_sudden_drop": false,
       "is_temporary_offer": false,
-      "last_checked_at": "2026-12-03T11:09:24.760548-03:00",
-      "first_seen_at": "2026-12-03T11:09:24.760548-03:00"
+      "last_checked_at": "2026-12-03T11:12:53.388682-03:00",
+      "first_seen_at": "2026-12-03T11:12:53.388682-03:00"
     },
     {
       "id": 66,
@@ -5263,7 +5263,7 @@
       "color": "Branco (Standard)",
       "is_priority": true,
       "is_official": true,
-      "store_id": 657,
+      "store_id": 29,
       "store_slug": "kabum",
       "store_name": "KaBuM!",
       "store_reputation": 96.0,
@@ -5307,8 +5307,8 @@
       "is_stale": false,
       "is_sudden_drop": false,
       "is_temporary_offer": false,
-      "last_checked_at": "2026-12-03T11:09:24.760548-03:00",
-      "first_seen_at": "2026-12-03T11:09:24.760548-03:00"
+      "last_checked_at": "2026-12-03T11:12:53.388682-03:00",
+      "first_seen_at": "2026-12-03T11:12:53.388682-03:00"
     },
     {
       "id": 67,
@@ -5324,7 +5324,7 @@
       "color": "Branco (Standard)",
       "is_priority": true,
       "is_official": true,
-      "store_id": 657,
+      "store_id": 29,
       "store_slug": "kabum",
       "store_name": "KaBuM!",
       "store_reputation": 96.0,
@@ -5368,8 +5368,8 @@
       "is_stale": false,
       "is_sudden_drop": false,
       "is_temporary_offer": false,
-      "last_checked_at": "2026-12-03T11:09:24.760548-03:00",
-      "first_seen_at": "2026-12-03T11:09:24.760548-03:00"
+      "last_checked_at": "2026-12-03T11:12:53.388682-03:00",
+      "first_seen_at": "2026-12-03T11:12:53.388682-03:00"
     },
     {
       "id": 68,
@@ -5385,7 +5385,7 @@
       "color": "Branco (Standard)",
       "is_priority": true,
       "is_official": true,
-      "store_id": 657,
+      "store_id": 29,
       "store_slug": "kabum",
       "store_name": "KaBuM!",
       "store_reputation": 96.0,
@@ -5429,8 +5429,8 @@
       "is_stale": false,
       "is_sudden_drop": false,
       "is_temporary_offer": false,
-      "last_checked_at": "2026-12-03T11:09:24.760548-03:00",
-      "first_seen_at": "2026-12-03T11:09:24.760548-03:00"
+      "last_checked_at": "2026-12-03T11:12:53.388682-03:00",
+      "first_seen_at": "2026-12-03T11:12:53.388682-03:00"
     },
     {
       "id": 69,
@@ -5446,7 +5446,7 @@
       "color": "Branco (Standard)",
       "is_priority": true,
       "is_official": true,
-      "store_id": 657,
+      "store_id": 29,
       "store_slug": "kabum",
       "store_name": "KaBuM!",
       "store_reputation": 96.0,
@@ -5490,8 +5490,8 @@
       "is_stale": false,
       "is_sudden_drop": false,
       "is_temporary_offer": false,
-      "last_checked_at": "2026-12-03T11:09:24.760548-03:00",
-      "first_seen_at": "2026-12-03T11:09:24.760548-03:00"
+      "last_checked_at": "2026-12-03T11:12:53.388682-03:00",
+      "first_seen_at": "2026-12-03T11:12:53.388682-03:00"
     },
     {
       "id": 70,
@@ -5507,7 +5507,7 @@
       "color": "Midnight Black (Preto)",
       "is_priority": true,
       "is_official": true,
-      "store_id": 657,
+      "store_id": 29,
       "store_slug": "kabum",
       "store_name": "KaBuM!",
       "store_reputation": 96.0,
@@ -5551,8 +5551,8 @@
       "is_stale": false,
       "is_sudden_drop": false,
       "is_temporary_offer": false,
-      "last_checked_at": "2026-12-03T11:09:24.760548-03:00",
-      "first_seen_at": "2026-12-03T11:09:24.760548-03:00"
+      "last_checked_at": "2026-12-03T11:12:53.388682-03:00",
+      "first_seen_at": "2026-12-03T11:12:53.388682-03:00"
     },
     {
       "id": 71,
@@ -5568,7 +5568,7 @@
       "color": "Branco (Standard)",
       "is_priority": true,
       "is_official": true,
-      "store_id": 657,
+      "store_id": 29,
       "store_slug": "kabum",
       "store_name": "KaBuM!",
       "store_reputation": 96.0,
@@ -5612,12 +5612,12 @@
       "is_stale": false,
       "is_sudden_drop": false,
       "is_temporary_offer": false,
-      "last_checked_at": "2026-12-03T11:09:24.760548-03:00",
-      "first_seen_at": "2026-12-03T11:09:24.760548-03:00"
+      "last_checked_at": "2026-12-03T11:12:53.388682-03:00",
+      "first_seen_at": "2026-12-03T11:12:53.388682-03:00"
     },
     {
       "id": 72,
-      "external_id": "KALUNGA-6318277",
+      "external_id": "KALUNGA-3758188",
       "product_id": 2,
       "product_slug": "sony-dualsense-branco",
       "product_name": "DualSense Oficial Sony",
@@ -5629,7 +5629,7 @@
       "color": "Branco (Standard)",
       "is_priority": true,
       "is_official": true,
-      "store_id": 408,
+      "store_id": 419,
       "store_slug": "kalunga",
       "store_name": "Kalunga",
       "store_reputation": 94.0,
@@ -5673,8 +5673,8 @@
       "is_stale": false,
       "is_sudden_drop": false,
       "is_temporary_offer": false,
-      "last_checked_at": "2026-12-03T11:09:24.760548-03:00",
-      "first_seen_at": "2026-12-03T11:09:24.760548-03:00"
+      "last_checked_at": "2026-12-03T11:12:53.388682-03:00",
+      "first_seen_at": "2026-12-03T11:12:53.388682-03:00"
     },
     {
       "id": 73,
@@ -5690,12 +5690,12 @@
       "color": "Midnight Black (Preto)",
       "is_priority": true,
       "is_official": true,
-      "store_id": 804,
+      "store_id": 478,
       "store_slug": "magazine-luiza",
       "store_name": "Magazine Luiza",
       "store_reputation": 93.0,
       "title": "Controle PS5 Dualsense Midnight Black, CFI-ZCT2W, SONY PLAYSTATION",
-      "url": "https://www.magazineluiza.com.br/controle-ps5-dualsense-midnight-black-cfi-zct2w-sony-playstation/p/jcgj17f419/ga/ctpn/?utm_source=zoom&utm_medium=cpa&partner_id=77341&utm_content=none_roa_amp_4p_cpa_none_tod_none&seller_id=mirandacomputacao&utm_campaign=bc65400de48140c7aa48ed1af78a0889&utm_term=bc65400de48140c7aa48ed1af78a0889",
+      "url": "https://www.magazineluiza.com.br/controle-ps5-dualsense-midnight-black-cfi-zct2w-sony-playstation/p/jcgj17f419/ga/ctpn/?utm_source=zoom&utm_medium=cpa&partner_id=77341&utm_content=none_roa_amp_4p_cpa_none_tod_none&seller_id=mirandacomputacao&utm_campaign=0b6c86ce215f49d7a50ddc8db3b858b2&utm_term=0b6c86ce215f49d7a50ddc8db3b858b2",
       "image_url": "https://i.promobit.com.br/268/754642127917943186785675922228.png",
       "price_cash": 560.02,
       "price_card": 593.62,
@@ -5734,8 +5734,8 @@
       "is_stale": false,
       "is_sudden_drop": false,
       "is_temporary_offer": false,
-      "last_checked_at": "2026-12-03T11:09:24.760548-03:00",
-      "first_seen_at": "2026-12-03T11:09:24.760548-03:00"
+      "last_checked_at": "2026-12-03T11:12:53.388682-03:00",
+      "first_seen_at": "2026-12-03T11:12:53.388682-03:00"
     },
     {
       "id": 74,
@@ -5751,7 +5751,7 @@
       "color": "Branco (Standard)",
       "is_priority": true,
       "is_official": true,
-      "store_id": 923,
+      "store_id": 376,
       "store_slug": "webcontinental",
       "store_name": "Webcontinental",
       "store_reputation": 91.0,
@@ -5795,8 +5795,8 @@
       "is_stale": false,
       "is_sudden_drop": false,
       "is_temporary_offer": false,
-      "last_checked_at": "2026-12-03T11:09:24.760548-03:00",
-      "first_seen_at": "2026-12-03T11:09:24.760548-03:00"
+      "last_checked_at": "2026-12-03T11:12:53.388682-03:00",
+      "first_seen_at": "2026-12-03T11:12:53.388682-03:00"
     },
     {
       "id": 75,
@@ -5812,12 +5812,12 @@
       "color": "Chroma Teal",
       "is_priority": true,
       "is_official": true,
-      "store_id": 804,
+      "store_id": 478,
       "store_slug": "magazine-luiza",
       "store_name": "Magazine Luiza",
       "store_reputation": 93.0,
       "title": "Controle Sem Fio Dualsense PlayStation 5 Chroma Teal - Sony",
-      "url": "https://www.magazineluiza.com.br/controle-sem-fio-dualsense-playstation-5-chroma-teal-sony/p/edkgdgg487/ga/ctpn/?utm_source=zoom&utm_medium=cpa&partner_id=77341&utm_content=none_roa_amp_4p_cpa_none_tod_none&seller_id=mmsantosinformatica&utm_campaign=b0c6e49d9bc446258f795c3921a9fa3d&utm_term=b0c6e49d9bc446258f795c3921a9fa3d",
+      "url": "https://www.magazineluiza.com.br/controle-sem-fio-dualsense-playstation-5-chroma-teal-sony/p/edkgdgg487/ga/ctpn/?utm_source=zoom&utm_medium=cpa&partner_id=77341&utm_content=none_roa_amp_4p_cpa_none_tod_none&seller_id=mmsantosinformatica&utm_term=d515cb57ee2e408ead415957b020e69a&utm_campaign=d515cb57ee2e408ead415957b020e69a",
       "image_url": "https://i.promobit.com.br/268/754642127917943186785675922228.png",
       "price_cash": 569.05,
       "price_card": 603.19,
@@ -5856,8 +5856,8 @@
       "is_stale": false,
       "is_sudden_drop": false,
       "is_temporary_offer": false,
-      "last_checked_at": "2026-12-03T11:09:24.760548-03:00",
-      "first_seen_at": "2026-12-03T11:09:24.760548-03:00"
+      "last_checked_at": "2026-12-03T11:12:53.388682-03:00",
+      "first_seen_at": "2026-12-03T11:12:53.388682-03:00"
     },
     {
       "id": 76,
@@ -5873,7 +5873,7 @@
       "color": "Chroma Pearl",
       "is_priority": true,
       "is_official": true,
-      "store_id": 657,
+      "store_id": 29,
       "store_slug": "kabum",
       "store_name": "KaBuM!",
       "store_reputation": 96.0,
@@ -5917,8 +5917,8 @@
       "is_stale": false,
       "is_sudden_drop": false,
       "is_temporary_offer": false,
-      "last_checked_at": "2026-12-03T11:09:24.760548-03:00",
-      "first_seen_at": "2026-12-03T11:09:24.760548-03:00"
+      "last_checked_at": "2026-12-03T11:12:53.388682-03:00",
+      "first_seen_at": "2026-12-03T11:12:53.388682-03:00"
     },
     {
       "id": 77,
@@ -5934,7 +5934,7 @@
       "color": "Branco (Standard)",
       "is_priority": true,
       "is_official": true,
-      "store_id": 657,
+      "store_id": 29,
       "store_slug": "kabum",
       "store_name": "KaBuM!",
       "store_reputation": 96.0,
@@ -5978,8 +5978,8 @@
       "is_stale": false,
       "is_sudden_drop": false,
       "is_temporary_offer": false,
-      "last_checked_at": "2026-12-03T11:09:24.760548-03:00",
-      "first_seen_at": "2026-12-03T11:09:24.760548-03:00"
+      "last_checked_at": "2026-12-03T11:12:53.388682-03:00",
+      "first_seen_at": "2026-12-03T11:12:53.388682-03:00"
     },
     {
       "id": 78,
@@ -5995,7 +5995,7 @@
       "color": "Galactic Purple (Roxo)",
       "is_priority": true,
       "is_official": true,
-      "store_id": 657,
+      "store_id": 29,
       "store_slug": "kabum",
       "store_name": "KaBuM!",
       "store_reputation": 96.0,
@@ -6039,8 +6039,8 @@
       "is_stale": false,
       "is_sudden_drop": false,
       "is_temporary_offer": false,
-      "last_checked_at": "2026-12-03T11:09:24.760548-03:00",
-      "first_seen_at": "2026-12-03T11:09:24.760548-03:00"
+      "last_checked_at": "2026-12-03T11:12:53.388682-03:00",
+      "first_seen_at": "2026-12-03T11:12:53.388682-03:00"
     },
     {
       "id": 79,
@@ -6056,7 +6056,7 @@
       "color": "Grey Camouflage (Camuflado)",
       "is_priority": true,
       "is_official": true,
-      "store_id": 657,
+      "store_id": 29,
       "store_slug": "kabum",
       "store_name": "KaBuM!",
       "store_reputation": 96.0,
@@ -6100,8 +6100,8 @@
       "is_stale": false,
       "is_sudden_drop": false,
       "is_temporary_offer": false,
-      "last_checked_at": "2026-12-03T11:09:24.760548-03:00",
-      "first_seen_at": "2026-12-03T11:09:24.760548-03:00"
+      "last_checked_at": "2026-12-03T11:12:53.388682-03:00",
+      "first_seen_at": "2026-12-03T11:12:53.388682-03:00"
     },
     {
       "id": 80,
@@ -6117,7 +6117,7 @@
       "color": "Midnight Black (Preto)",
       "is_priority": true,
       "is_official": true,
-      "store_id": 923,
+      "store_id": 376,
       "store_slug": "webcontinental",
       "store_name": "Webcontinental",
       "store_reputation": 91.0,
@@ -6161,8 +6161,8 @@
       "is_stale": false,
       "is_sudden_drop": false,
       "is_temporary_offer": false,
-      "last_checked_at": "2026-12-03T11:09:24.760548-03:00",
-      "first_seen_at": "2026-12-03T11:09:24.760548-03:00"
+      "last_checked_at": "2026-12-03T11:12:53.388682-03:00",
+      "first_seen_at": "2026-12-03T11:12:53.388682-03:00"
     },
     {
       "id": 81,
@@ -6178,7 +6178,7 @@
       "color": "Chroma Teal",
       "is_priority": true,
       "is_official": true,
-      "store_id": 657,
+      "store_id": 29,
       "store_slug": "kabum",
       "store_name": "KaBuM!",
       "store_reputation": 96.0,
@@ -6222,8 +6222,8 @@
       "is_stale": false,
       "is_sudden_drop": false,
       "is_temporary_offer": false,
-      "last_checked_at": "2026-12-03T11:09:24.760548-03:00",
-      "first_seen_at": "2026-12-03T11:09:24.760548-03:00"
+      "last_checked_at": "2026-12-03T11:12:53.388682-03:00",
+      "first_seen_at": "2026-12-03T11:12:53.388682-03:00"
     },
     {
       "id": 82,
@@ -6239,7 +6239,7 @@
       "color": "Midnight Black (Preto)",
       "is_priority": true,
       "is_official": true,
-      "store_id": 923,
+      "store_id": 376,
       "store_slug": "webcontinental",
       "store_name": "Webcontinental",
       "store_reputation": 91.0,
@@ -6283,8 +6283,8 @@
       "is_stale": false,
       "is_sudden_drop": false,
       "is_temporary_offer": false,
-      "last_checked_at": "2026-12-03T11:09:24.760548-03:00",
-      "first_seen_at": "2026-12-03T11:09:24.760548-03:00"
+      "last_checked_at": "2026-12-03T11:12:53.388682-03:00",
+      "first_seen_at": "2026-12-03T11:12:53.388682-03:00"
     },
     {
       "id": 83,
@@ -6300,7 +6300,7 @@
       "color": "Branco (Standard)",
       "is_priority": true,
       "is_official": true,
-      "store_id": 923,
+      "store_id": 376,
       "store_slug": "webcontinental",
       "store_name": "Webcontinental",
       "store_reputation": 91.0,
@@ -6344,8 +6344,8 @@
       "is_stale": false,
       "is_sudden_drop": false,
       "is_temporary_offer": false,
-      "last_checked_at": "2026-12-03T11:09:24.760548-03:00",
-      "first_seen_at": "2026-12-03T11:09:24.760548-03:00"
+      "last_checked_at": "2026-12-03T11:12:53.388682-03:00",
+      "first_seen_at": "2026-12-03T11:12:53.388682-03:00"
     },
     {
       "id": 84,
@@ -6361,7 +6361,7 @@
       "color": "Branco (Standard)",
       "is_priority": true,
       "is_official": true,
-      "store_id": 923,
+      "store_id": 376,
       "store_slug": "webcontinental",
       "store_name": "Webcontinental",
       "store_reputation": 91.0,
@@ -6405,8 +6405,8 @@
       "is_stale": false,
       "is_sudden_drop": false,
       "is_temporary_offer": false,
-      "last_checked_at": "2026-12-03T11:09:24.760548-03:00",
-      "first_seen_at": "2026-12-03T11:09:24.760548-03:00"
+      "last_checked_at": "2026-12-03T11:12:53.388682-03:00",
+      "first_seen_at": "2026-12-03T11:12:53.388682-03:00"
     },
     {
       "id": 85,
@@ -6422,7 +6422,7 @@
       "color": "Branco (Standard)",
       "is_priority": true,
       "is_official": true,
-      "store_id": 923,
+      "store_id": 376,
       "store_slug": "webcontinental",
       "store_name": "Webcontinental",
       "store_reputation": 91.0,
@@ -6466,8 +6466,8 @@
       "is_stale": false,
       "is_sudden_drop": false,
       "is_temporary_offer": false,
-      "last_checked_at": "2026-12-03T11:09:24.760548-03:00",
-      "first_seen_at": "2026-12-03T11:09:24.760548-03:00"
+      "last_checked_at": "2026-12-03T11:12:53.388682-03:00",
+      "first_seen_at": "2026-12-03T11:12:53.388682-03:00"
     }
   ],
   "alternative_opportunities": []
