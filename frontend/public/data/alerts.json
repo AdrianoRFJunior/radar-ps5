@@ -13,7 +13,7 @@
       "coupon_code": null,
       "price": 4099.0,
       "store_name": "Carrefour",
-      "created_at": "2026-12-03T15:09:36.121054-03:00",
+      "created_at": "2026-12-03T15:13:03.802897-03:00",
       "is_read": false,
       "is_archived": false
     },
@@ -28,7 +28,7 @@
       "coupon_code": null,
       "price": 4742.07,
       "store_name": "KaBuM!",
-      "created_at": "2026-12-03T15:09:36.121054-03:00",
+      "created_at": "2026-12-03T15:13:03.802897-03:00",
       "is_read": false,
       "is_archived": false
     },
@@ -36,14 +36,14 @@
       "id": 3,
       "type": "NEW_LOWEST_PRICE",
       "severity": "HIGH",
-      "title": "🎮 Menor DualSense Oficial: R$ 312.00 na Shopee (Loja Oficial)",
-      "message": "Controle Sem Fio Sony DualSense PlayStation 5 Bluetooth Branco na Shopee (Loja Oficial) por R$ 312.00.",
-      "url": "https://www.promobit.com.br/oferta/controle-sem-fio-sony-dualsense-playstation-5-bluetooth-branco-3288027",
-      "offer_url": "https://www.promobit.com.br/oferta/controle-sem-fio-sony-dualsense-playstation-5-bluetooth-branco-3288027",
-      "coupon_code": "70D3D3SC0NT0",
-      "price": 312.0,
-      "store_name": "Shopee (Loja Oficial)",
-      "created_at": "2026-12-03T15:09:36.121054-03:00",
+      "title": "🎮 Menor DualSense Oficial: R$ 208.90 na Amazon Brasil",
+      "message": "Estação de Carregamento DualSense - PlayStation 5 na Amazon Brasil por R$ 208.90.",
+      "url": "https://www.amazon.com.br/dp/B08CWG52SV",
+      "offer_url": "https://www.amazon.com.br/dp/B08CWG52SV",
+      "coupon_code": null,
+      "price": 208.9,
+      "store_name": "Amazon Brasil",
+      "created_at": "2026-12-03T15:13:03.802897-03:00",
       "is_read": false,
       "is_archived": false
     },
@@ -58,7 +58,7 @@
       "coupon_code": "70D3D3SC0NT0",
       "price": 312.0,
       "store_name": "Shopee (Loja Oficial)",
-      "created_at": "2026-12-03T15:09:36.121054-03:00",
+      "created_at": "2026-12-03T15:13:03.802897-03:00",
       "is_read": false,
       "is_archived": false
     },
@@ -73,7 +73,7 @@
       "coupon_code": "70D3D3SC0NT0",
       "price": 312.55,
       "store_name": "Shopee (Loja Oficial)",
-      "created_at": "2026-12-03T15:09:36.121054-03:00",
+      "created_at": "2026-12-03T15:13:03.802897-03:00",
       "is_read": false,
       "is_archived": false
     },
@@ -88,7 +88,7 @@
       "coupon_code": "70D3D3SC0NT0",
       "price": 330.0,
       "store_name": "Shopee (Loja Oficial)",
-      "created_at": "2026-12-03T15:09:36.121054-03:00",
+      "created_at": "2026-12-03T15:13:03.802897-03:00",
       "is_read": false,
       "is_archived": false
     },
@@ -103,7 +103,7 @@
       "coupon_code": "70D3D3SC0NT0",
       "price": 330.0,
       "store_name": "Shopee (Loja Oficial)",
-      "created_at": "2026-12-03T15:09:36.121054-03:00",
+      "created_at": "2026-12-03T15:13:03.802897-03:00",
       "is_read": false,
       "is_archived": false
     },
@@ -118,7 +118,7 @@
       "coupon_code": "70D3D3SC0NT0",
       "price": 330.2,
       "store_name": "Shopee (Loja Oficial)",
-      "created_at": "2026-12-03T15:09:36.121054-03:00",
+      "created_at": "2026-12-03T15:13:03.802897-03:00",
       "is_read": false,
       "is_archived": false
     },
@@ -133,7 +133,7 @@
       "coupon_code": "KORUJAO",
       "price": 333.96,
       "store_name": "KaBuM!",
-      "created_at": "2026-12-03T15:09:36.121054-03:00",
+      "created_at": "2026-12-03T15:13:03.802897-03:00",
       "is_read": false,
       "is_archived": false
     },
@@ -148,7 +148,7 @@
       "coupon_code": "70D3D3SC0NT0",
       "price": 351.0,
       "store_name": "Shopee (Loja Oficial)",
-      "created_at": "2026-12-03T15:09:36.121054-03:00",
+      "created_at": "2026-12-03T15:13:03.802897-03:00",
       "is_read": false,
       "is_archived": false
     },
@@ -163,7 +163,7 @@
       "coupon_code": "70D3D3SC0NT0",
       "price": 407.0,
       "store_name": "Shopee (Loja Oficial)",
-      "created_at": "2026-12-03T15:09:36.121054-03:00",
+      "created_at": "2026-12-03T15:13:03.802897-03:00",
       "is_read": false,
       "is_archived": false
     },
@@ -178,7 +178,7 @@
       "coupon_code": "70D3D3SC0NT0",
       "price": 407.0,
       "store_name": "Shopee (Loja Oficial)",
-      "created_at": "2026-12-03T15:09:36.121054-03:00",
+      "created_at": "2026-12-03T15:13:03.802897-03:00",
       "is_read": false,
       "is_archived": false
     },
@@ -193,7 +193,7 @@
       "coupon_code": "KORUJAO",
       "price": 417.66,
       "store_name": "KaBuM!",
-      "created_at": "2026-12-03T15:09:36.121054-03:00",
+      "created_at": "2026-12-03T15:13:03.802897-03:00",
       "is_read": false,
       "is_archived": false
     }
