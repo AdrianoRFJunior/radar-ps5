@@ -13,7 +13,7 @@
       "coupon_code": null,
       "price": 4099.0,
       "store_name": "Carrefour",
-      "created_at": "2026-12-04T18:18:25.518264-03:00",
+      "created_at": "2026-12-04T18:21:50.591870-03:00",
       "is_read": false,
       "is_archived": false
     },
@@ -21,14 +21,14 @@
       "id": 2,
       "type": "BLACK_FRIDAY_DISC_CHAMPION",
       "severity": "HIGH",
-      "title": "💿 Menor PS5 Com Leitor Agora: R$ 4742.07 na KaBuM!",
-      "message": "Console PlayStation 5 Sony, SSD 1TB, Leitor de Discos, Controle DualSense, Astro's Playroom, Branco - 1000049892 por R$ 4742.07.",
-      "url": "https://www.kabum.com.br/produto/1049973",
-      "offer_url": "https://www.kabum.com.br/produto/1049973",
+      "title": "💿 Menor PS5 Com Leitor Agora: R$ 3697.00 na Amazon Brasil",
+      "message": "PS5 Slim 1TB com Leitor de Disco por R$ 3697.00.",
+      "url": "https://www.amazon.com.br/dp/B0HTWPMBHQ",
+      "offer_url": "https://www.amazon.com.br/dp/B0HTWPMBHQ",
       "coupon_code": null,
-      "price": 4742.07,
-      "store_name": "KaBuM!",
-      "created_at": "2026-12-04T18:18:25.518264-03:00",
+      "price": 3697.0,
+      "store_name": "Amazon Brasil",
+      "created_at": "2026-12-04T18:21:50.591870-03:00",
       "is_read": false,
       "is_archived": false
     },
@@ -43,7 +43,7 @@
       "coupon_code": "70D3D3SC0NT0",
       "price": 312.0,
       "store_name": "Shopee (Loja Oficial)",
-      "created_at": "2026-12-04T18:18:25.518264-03:00",
+      "created_at": "2026-12-04T18:21:50.591870-03:00",
       "is_read": false,
       "is_archived": false
     },
@@ -58,7 +58,7 @@
       "coupon_code": "70D3D3SC0NT0",
       "price": 312.0,
       "store_name": "Shopee (Loja Oficial)",
-      "created_at": "2026-12-04T18:18:25.518264-03:00",
+      "created_at": "2026-12-04T18:21:50.591870-03:00",
       "is_read": false,
       "is_archived": false
     },
@@ -73,7 +73,7 @@
       "coupon_code": "70D3D3SC0NT0",
       "price": 312.55,
       "store_name": "Shopee (Loja Oficial)",
-      "created_at": "2026-12-04T18:18:25.518264-03:00",
+      "created_at": "2026-12-04T18:21:50.591870-03:00",
       "is_read": false,
       "is_archived": false
     },
@@ -88,7 +88,7 @@
       "coupon_code": "70D3D3SC0NT0",
       "price": 330.0,
       "store_name": "Shopee (Loja Oficial)",
-      "created_at": "2026-12-04T18:18:25.518264-03:00",
+      "created_at": "2026-12-04T18:21:50.591870-03:00",
       "is_read": false,
       "is_archived": false
     },
@@ -103,7 +103,7 @@
       "coupon_code": "70D3D3SC0NT0",
       "price": 330.2,
       "store_name": "Shopee (Loja Oficial)",
-      "created_at": "2026-12-04T18:18:25.518264-03:00",
+      "created_at": "2026-12-04T18:21:50.591870-03:00",
       "is_read": false,
       "is_archived": false
     },
@@ -118,7 +118,7 @@
       "coupon_code": "KORUJAO",
       "price": 333.96,
       "store_name": "KaBuM!",
-      "created_at": "2026-12-04T18:18:25.518264-03:00",
+      "created_at": "2026-12-04T18:21:50.591870-03:00",
       "is_read": false,
       "is_archived": false
     },
@@ -133,7 +133,7 @@
       "coupon_code": "70D3D3SC0NT0",
       "price": 351.0,
       "store_name": "Shopee (Loja Oficial)",
-      "created_at": "2026-12-04T18:18:25.518264-03:00",
+      "created_at": "2026-12-04T18:21:50.591870-03:00",
       "is_read": false,
       "is_archived": false
     },
@@ -148,7 +148,7 @@
       "coupon_code": "70D3D3SC0NT0",
       "price": 407.0,
       "store_name": "Shopee (Loja Oficial)",
-      "created_at": "2026-12-04T18:18:25.518264-03:00",
+      "created_at": "2026-12-04T18:21:50.591870-03:00",
       "is_read": false,
       "is_archived": false
     },
@@ -163,7 +163,7 @@
       "coupon_code": "70D3D3SC0NT0",
       "price": 407.0,
       "store_name": "Shopee (Loja Oficial)",
-      "created_at": "2026-12-04T18:18:25.518264-03:00",
+      "created_at": "2026-12-04T18:21:50.591870-03:00",
       "is_read": false,
       "is_archived": false
     },
@@ -178,7 +178,7 @@
       "coupon_code": "KORUJAO",
       "price": 417.66,
       "store_name": "KaBuM!",
-      "created_at": "2026-12-04T18:18:25.518264-03:00",
+      "created_at": "2026-12-04T18:21:50.591870-03:00",
       "is_read": false,
       "is_archived": false
     }
