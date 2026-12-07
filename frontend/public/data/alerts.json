@@ -1,6 +1,6 @@
 {
-  "unread_count": 11,
-  "total_active": 11,
+  "unread_count": 10,
+  "total_active": 10,
   "alerts": [
     {
       "id": 1,
@@ -13,7 +13,7 @@
       "coupon_code": null,
       "price": 4099.0,
       "store_name": "Carrefour",
-      "created_at": "2026-12-07T13:25:08.432160-03:00",
+      "created_at": "2026-12-07T13:28:36.537124-03:00",
       "is_read": false,
       "is_archived": false
     },
@@ -28,7 +28,7 @@
       "coupon_code": null,
       "price": 4760.0,
       "store_name": "Webcontinental",
-      "created_at": "2026-12-07T13:25:08.432160-03:00",
+      "created_at": "2026-12-07T13:28:36.537124-03:00",
       "is_read": false,
       "is_archived": false
     },
@@ -43,7 +43,7 @@
       "coupon_code": "FERIAS20",
       "price": 299.0,
       "store_name": "Magazine Luiza",
-      "created_at": "2026-12-07T13:25:08.432160-03:00",
+      "created_at": "2026-12-07T13:28:36.537124-03:00",
       "is_read": false,
       "is_archived": false
     },
@@ -58,7 +58,7 @@
       "coupon_code": "FERIAS20",
       "price": 299.0,
       "store_name": "Magazine Luiza",
-      "created_at": "2026-12-07T13:25:08.432160-03:00",
+      "created_at": "2026-12-07T13:28:36.537124-03:00",
       "is_read": false,
       "is_archived": false
     },
@@ -73,7 +73,7 @@
       "coupon_code": "FERIAS20",
       "price": 307.3,
       "store_name": "Magazine Luiza",
-      "created_at": "2026-12-07T13:25:08.432160-03:00",
+      "created_at": "2026-12-07T13:28:36.537124-03:00",
       "is_read": false,
       "is_archived": false
     },
@@ -88,7 +88,7 @@
       "coupon_code": "GAMES15OFF",
       "price": 335.24,
       "store_name": "Amazon Brasil",
-      "created_at": "2026-12-07T13:25:08.432160-03:00",
+      "created_at": "2026-12-07T13:28:36.537124-03:00",
       "is_read": false,
       "is_archived": false
     },
@@ -103,7 +103,7 @@
       "coupon_code": "GAMES150FF",
       "price": 339.0,
       "store_name": "Amazon Brasil",
-      "created_at": "2026-12-07T13:25:08.432160-03:00",
+      "created_at": "2026-12-07T13:28:36.537124-03:00",
       "is_read": false,
       "is_archived": false
     },
@@ -118,7 +118,7 @@
       "coupon_code": "GAMES15OFF",
       "price": 339.91,
       "store_name": "Amazon Brasil",
-      "created_at": "2026-12-07T13:25:08.432160-03:00",
+      "created_at": "2026-12-07T13:28:36.537124-03:00",
       "is_read": false,
       "is_archived": false
     },
@@ -133,27 +133,12 @@
       "coupon_code": "FERIAS20",
       "price": 408.0,
       "store_name": "Magazine Luiza",
-      "created_at": "2026-12-07T13:25:08.432160-03:00",
+      "created_at": "2026-12-07T13:28:36.537124-03:00",
       "is_read": false,
       "is_archived": false
     },
     {
       "id": 10,
-      "type": "COUPON_AVAILABLE",
-      "severity": "HIGH",
-      "title": "🎟️ Cupom Black Friday KORUJAO na KaBuM! — R$ 417.66",
-      "message": "Controle Sem Fio Sony DualSense Adamantium de Marvel's Wolverine Edição Limitada - 1000056823 saindo por R$ 417.66 usando o cupom KORUJAO.",
-      "url": "https://www.promobit.com.br/oferta/controle-sem-fio-sony-dualsense-adamantium-de-marvels-wolverine-edicao-limitada-1000056823-3289251",
-      "offer_url": "https://www.promobit.com.br/oferta/controle-sem-fio-sony-dualsense-adamantium-de-marvels-wolverine-edicao-limitada-1000056823-3289251",
-      "coupon_code": "KORUJAO",
-      "price": 417.66,
-      "store_name": "KaBuM!",
-      "created_at": "2026-12-07T13:25:08.432160-03:00",
-      "is_read": false,
-      "is_archived": false
-    },
-    {
-      "id": 11,
       "type": "COUPON_AVAILABLE",
       "severity": "HIGH",
       "title": "🎟️ Cupom Black Friday NATALINA12 na Magazine Luiza — R$ 419.00",
@@ -163,7 +148,7 @@
       "coupon_code": "NATALINA12",
       "price": 419.0,
       "store_name": "Magazine Luiza",
-      "created_at": "2026-12-07T13:25:08.432160-03:00",
+      "created_at": "2026-12-07T13:28:36.537124-03:00",
       "is_read": false,
       "is_archived": false
     }
