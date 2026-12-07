@@ -13,7 +13,7 @@
       "coupon_code": null,
       "price": 4099.0,
       "store_name": "Carrefour",
-      "created_at": "2026-12-07T11:43:57.428053-03:00",
+      "created_at": "2026-12-07T11:47:27.933140-03:00",
       "is_read": false,
       "is_archived": false
     },
@@ -28,7 +28,7 @@
       "coupon_code": null,
       "price": 4760.0,
       "store_name": "Webcontinental",
-      "created_at": "2026-12-07T11:43:57.428053-03:00",
+      "created_at": "2026-12-07T11:47:27.933140-03:00",
       "is_read": false,
       "is_archived": false
     },
@@ -43,7 +43,7 @@
       "coupon_code": "70D3D3SC0NT0",
       "price": 330.0,
       "store_name": "Shopee (Loja Oficial)",
-      "created_at": "2026-12-07T11:43:57.428053-03:00",
+      "created_at": "2026-12-07T11:47:27.933140-03:00",
       "is_read": false,
       "is_archived": false
     },
@@ -58,7 +58,7 @@
       "coupon_code": "70D3D3SC0NT0",
       "price": 330.0,
       "store_name": "Shopee (Loja Oficial)",
-      "created_at": "2026-12-07T11:43:57.428053-03:00",
+      "created_at": "2026-12-07T11:47:27.933140-03:00",
       "is_read": false,
       "is_archived": false
     },
@@ -73,7 +73,7 @@
       "coupon_code": "KORUJAO",
       "price": 333.96,
       "store_name": "KaBuM!",
-      "created_at": "2026-12-07T11:43:57.428053-03:00",
+      "created_at": "2026-12-07T11:47:27.933140-03:00",
       "is_read": false,
       "is_archived": false
     },
@@ -88,7 +88,7 @@
       "coupon_code": "GAMES15OFF",
       "price": 335.24,
       "store_name": "Amazon Brasil",
-      "created_at": "2026-12-07T11:43:57.428053-03:00",
+      "created_at": "2026-12-07T11:47:27.933140-03:00",
       "is_read": false,
       "is_archived": false
     },
@@ -103,7 +103,7 @@
       "coupon_code": "GAMES150FF",
       "price": 339.0,
       "store_name": "Amazon Brasil",
-      "created_at": "2026-12-07T11:43:57.428053-03:00",
+      "created_at": "2026-12-07T11:47:27.933140-03:00",
       "is_read": false,
       "is_archived": false
     },
@@ -118,7 +118,7 @@
       "coupon_code": "GAMES15OFF",
       "price": 339.91,
       "store_name": "Amazon Brasil",
-      "created_at": "2026-12-07T11:43:57.428053-03:00",
+      "created_at": "2026-12-07T11:47:27.933140-03:00",
       "is_read": false,
       "is_archived": false
     },
@@ -133,7 +133,7 @@
       "coupon_code": "KORUJAO",
       "price": 417.66,
       "store_name": "KaBuM!",
-      "created_at": "2026-12-07T11:43:57.428053-03:00",
+      "created_at": "2026-12-07T11:47:27.933140-03:00",
       "is_read": false,
       "is_archived": false
     },
@@ -148,7 +148,7 @@
       "coupon_code": "NATALINA12",
       "price": 419.0,
       "store_name": "Magazine Luiza",
-      "created_at": "2026-12-07T11:43:57.428053-03:00",
+      "created_at": "2026-12-07T11:47:27.933140-03:00",
       "is_read": false,
       "is_archived": false
     }
