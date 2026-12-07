@@ -1,6 +1,6 @@
 {
-  "unread_count": 11,
-  "total_active": 11,
+  "unread_count": 10,
+  "total_active": 10,
   "alerts": [
     {
       "id": 1,
@@ -13,7 +13,7 @@
       "coupon_code": null,
       "price": 4099.0,
       "store_name": "Carrefour",
-      "created_at": "2026-12-07T11:12:41.474085-03:00",
+      "created_at": "2026-12-07T11:16:12.048618-03:00",
       "is_read": false,
       "is_archived": false
     },
@@ -28,7 +28,7 @@
       "coupon_code": null,
       "price": 4760.0,
       "store_name": "Webcontinental",
-      "created_at": "2026-12-07T11:12:41.474085-03:00",
+      "created_at": "2026-12-07T11:16:12.048618-03:00",
       "is_read": false,
       "is_archived": false
     },
@@ -43,7 +43,7 @@
       "coupon_code": "70D3D3SC0NT0",
       "price": 330.0,
       "store_name": "Shopee (Loja Oficial)",
-      "created_at": "2026-12-07T11:12:41.474085-03:00",
+      "created_at": "2026-12-07T11:16:12.048618-03:00",
       "is_read": false,
       "is_archived": false
     },
@@ -58,7 +58,7 @@
       "coupon_code": "70D3D3SC0NT0",
       "price": 330.0,
       "store_name": "Shopee (Loja Oficial)",
-      "created_at": "2026-12-07T11:12:41.474085-03:00",
+      "created_at": "2026-12-07T11:16:12.048618-03:00",
       "is_read": false,
       "is_archived": false
     },
@@ -73,7 +73,7 @@
       "coupon_code": "KORUJAO",
       "price": 333.96,
       "store_name": "KaBuM!",
-      "created_at": "2026-12-07T11:12:41.474085-03:00",
+      "created_at": "2026-12-07T11:16:12.048618-03:00",
       "is_read": false,
       "is_archived": false
     },
@@ -88,7 +88,7 @@
       "coupon_code": "GAMES15OFF",
       "price": 335.24,
       "store_name": "Amazon Brasil",
-      "created_at": "2026-12-07T11:12:41.474085-03:00",
+      "created_at": "2026-12-07T11:16:12.048618-03:00",
       "is_read": false,
       "is_archived": false
     },
@@ -103,7 +103,7 @@
       "coupon_code": "GAMES150FF",
       "price": 339.0,
       "store_name": "Amazon Brasil",
-      "created_at": "2026-12-07T11:12:41.474085-03:00",
+      "created_at": "2026-12-07T11:16:12.048618-03:00",
       "is_read": false,
       "is_archived": false
     },
@@ -118,27 +118,12 @@
       "coupon_code": "GAMES15OFF",
       "price": 339.91,
       "store_name": "Amazon Brasil",
-      "created_at": "2026-12-07T11:12:41.474085-03:00",
+      "created_at": "2026-12-07T11:16:12.048618-03:00",
       "is_read": false,
       "is_archived": false
     },
     {
       "id": 9,
-      "type": "COUPON_AVAILABLE",
-      "severity": "HIGH",
-      "title": "🎟️ Cupom Black Friday 70D3D3SC0NT0 na Shopee (Loja Oficial) — R$ 351.00",
-      "message": "Controle Sony DualSense Ps5 Sem Fio Chroma Teal 1000044151 saindo por R$ 351.00 usando o cupom 70D3D3SC0NT0.",
-      "url": "https://www.promobit.com.br/oferta/controle-sony-dualsense-ps5-sem-fio-chroma-teal-1000044151-3288012",
-      "offer_url": "https://www.promobit.com.br/oferta/controle-sony-dualsense-ps5-sem-fio-chroma-teal-1000044151-3288012",
-      "coupon_code": "70D3D3SC0NT0",
-      "price": 351.0,
-      "store_name": "Shopee (Loja Oficial)",
-      "created_at": "2026-12-07T11:12:41.474085-03:00",
-      "is_read": false,
-      "is_archived": false
-    },
-    {
-      "id": 10,
       "type": "COUPON_AVAILABLE",
       "severity": "HIGH",
       "title": "🎟️ Cupom Black Friday KORUJAO na KaBuM! — R$ 417.66",
@@ -148,12 +133,12 @@
       "coupon_code": "KORUJAO",
       "price": 417.66,
       "store_name": "KaBuM!",
-      "created_at": "2026-12-07T11:12:41.474085-03:00",
+      "created_at": "2026-12-07T11:16:12.048618-03:00",
       "is_read": false,
       "is_archived": false
     },
     {
-      "id": 11,
+      "id": 10,
       "type": "COUPON_AVAILABLE",
       "severity": "HIGH",
       "title": "🎟️ Cupom Black Friday NATALINA12 na Magazine Luiza — R$ 419.00",
@@ -163,7 +148,7 @@
       "coupon_code": "NATALINA12",
       "price": 419.0,
       "store_name": "Magazine Luiza",
-      "created_at": "2026-12-07T11:12:41.474085-03:00",
+      "created_at": "2026-12-07T11:16:12.048618-03:00",
       "is_read": false,
       "is_archived": false
     }
