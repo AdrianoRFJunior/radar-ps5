@@ -13,7 +13,7 @@
       "coupon_code": null,
       "price": 4099.0,
       "store_name": "Carrefour",
-      "created_at": "2026-12-08T16:40:52.934530-03:00",
+      "created_at": "2026-12-08T16:44:21.711343-03:00",
       "is_read": false,
       "is_archived": false
     },
@@ -28,7 +28,7 @@
       "coupon_code": null,
       "price": 4197.0,
       "store_name": "Amazon Brasil",
-      "created_at": "2026-12-08T16:40:52.934530-03:00",
+      "created_at": "2026-12-08T16:44:21.711343-03:00",
       "is_read": false,
       "is_archived": false
     },
@@ -43,7 +43,7 @@
       "coupon_code": "FERIAS20",
       "price": 307.3,
       "store_name": "Magazine Luiza",
-      "created_at": "2026-12-08T16:40:52.934530-03:00",
+      "created_at": "2026-12-08T16:44:21.711343-03:00",
       "is_read": false,
       "is_archived": false
     },
@@ -58,7 +58,7 @@
       "coupon_code": "FERIAS20",
       "price": 307.3,
       "store_name": "Magazine Luiza",
-      "created_at": "2026-12-08T16:40:52.934530-03:00",
+      "created_at": "2026-12-08T16:44:21.711343-03:00",
       "is_read": false,
       "is_archived": false
     },
@@ -73,7 +73,7 @@
       "coupon_code": "GAMES15OFF",
       "price": 335.24,
       "store_name": "Amazon Brasil",
-      "created_at": "2026-12-08T16:40:52.934530-03:00",
+      "created_at": "2026-12-08T16:44:21.711343-03:00",
       "is_read": false,
       "is_archived": false
     },
@@ -88,7 +88,7 @@
       "coupon_code": "GAMES150FF",
       "price": 339.0,
       "store_name": "Amazon Brasil",
-      "created_at": "2026-12-08T16:40:52.934530-03:00",
+      "created_at": "2026-12-08T16:44:21.711343-03:00",
       "is_read": false,
       "is_archived": false
     },
@@ -103,7 +103,7 @@
       "coupon_code": "GAMES15OFF",
       "price": 339.91,
       "store_name": "Amazon Brasil",
-      "created_at": "2026-12-08T16:40:52.934530-03:00",
+      "created_at": "2026-12-08T16:44:21.711343-03:00",
       "is_read": false,
       "is_archived": false
     },
@@ -118,7 +118,7 @@
       "coupon_code": "CONTROLEZAO",
       "price": 389.95,
       "store_name": "KaBuM!",
-      "created_at": "2026-12-08T16:40:52.934530-03:00",
+      "created_at": "2026-12-08T16:44:21.711343-03:00",
       "is_read": false,
       "is_archived": false
     },
@@ -133,7 +133,7 @@
       "coupon_code": "FERIAS20",
       "price": 408.0,
       "store_name": "Magazine Luiza",
-      "created_at": "2026-12-08T16:40:52.934530-03:00",
+      "created_at": "2026-12-08T16:44:21.711343-03:00",
       "is_read": false,
       "is_archived": false
     },
@@ -148,7 +148,7 @@
       "coupon_code": "CONTROLEZAO",
       "price": 419.3,
       "store_name": "KaBuM!",
-      "created_at": "2026-12-08T16:40:52.934530-03:00",
+      "created_at": "2026-12-08T16:44:21.711343-03:00",
       "is_read": false,
       "is_archived": false
     }
