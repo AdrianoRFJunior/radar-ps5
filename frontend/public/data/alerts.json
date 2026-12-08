@@ -1,6 +1,6 @@
 {
-  "unread_count": 13,
-  "total_active": 13,
+  "unread_count": 11,
+  "total_active": 11,
   "alerts": [
     {
       "id": 1,
@@ -13,7 +13,7 @@
       "coupon_code": null,
       "price": 4099.0,
       "store_name": "Carrefour",
-      "created_at": "2026-12-08T13:47:35.081011-03:00",
+      "created_at": "2026-12-08T13:51:03.582571-03:00",
       "is_read": false,
       "is_archived": false
     },
@@ -28,7 +28,7 @@
       "coupon_code": null,
       "price": 4197.0,
       "store_name": "Amazon Brasil",
-      "created_at": "2026-12-08T13:47:35.081011-03:00",
+      "created_at": "2026-12-08T13:51:03.582571-03:00",
       "is_read": false,
       "is_archived": false
     },
@@ -36,14 +36,14 @@
       "id": 3,
       "type": "NEW_LOWEST_PRICE",
       "severity": "HIGH",
-      "title": "🎮 Menor DualSense Oficial: R$ 259.35 na Mercado Livre",
-      "message": "Controle Sem Fio Sony DualSense para PlayStation 5 Cor Branco CFI-ZCT1W na Mercado Livre por R$ 259.35.",
-      "url": "https://www.promobit.com.br/oferta/controle-sem-fio-sony-dualsense-para-playstation-5-cor-branco-cfi-zct1w-3304092",
-      "offer_url": "https://www.promobit.com.br/oferta/controle-sem-fio-sony-dualsense-para-playstation-5-cor-branco-cfi-zct1w-3304092",
-      "coupon_code": "MELIIY",
-      "price": 259.35,
-      "store_name": "Mercado Livre",
-      "created_at": "2026-12-08T13:47:35.081011-03:00",
+      "title": "🎮 Menor DualSense Oficial: R$ 307.30 na Magazine Luiza",
+      "message": "Controle DualSense Midnight Black PS5 Sony na Magazine Luiza por R$ 307.30.",
+      "url": "https://www.promobit.com.br/oferta/controle-dualsense-midnight-black-ps5-sony-3301073",
+      "offer_url": "https://www.promobit.com.br/oferta/controle-dualsense-midnight-black-ps5-sony-3301073",
+      "coupon_code": "FERIAS20",
+      "price": 307.3,
+      "store_name": "Magazine Luiza",
+      "created_at": "2026-12-08T13:51:03.582571-03:00",
       "is_read": false,
       "is_archived": false
     },
@@ -58,42 +58,12 @@
       "coupon_code": "15MARVEL",
       "price": 4949.9,
       "store_name": "Amazon Brasil",
-      "created_at": "2026-12-08T13:47:35.081011-03:00",
+      "created_at": "2026-12-08T13:51:03.582571-03:00",
       "is_read": false,
       "is_archived": false
     },
     {
       "id": 5,
-      "type": "COUPON_AVAILABLE",
-      "severity": "HIGH",
-      "title": "🎟️ Cupom Black Friday MELIIY na Mercado Livre — R$ 259.35",
-      "message": "Controle Sem Fio Sony DualSense para PlayStation 5 Cor Branco CFI-ZCT1W saindo por R$ 259.35 usando o cupom MELIIY.",
-      "url": "https://www.promobit.com.br/oferta/controle-sem-fio-sony-dualsense-para-playstation-5-cor-branco-cfi-zct1w-3304092",
-      "offer_url": "https://www.promobit.com.br/oferta/controle-sem-fio-sony-dualsense-para-playstation-5-cor-branco-cfi-zct1w-3304092",
-      "coupon_code": "MELIIY",
-      "price": 259.35,
-      "store_name": "Mercado Livre",
-      "created_at": "2026-12-08T13:47:35.081011-03:00",
-      "is_read": false,
-      "is_archived": false
-    },
-    {
-      "id": 6,
-      "type": "COUPON_AVAILABLE",
-      "severity": "HIGH",
-      "title": "🎟️ Cupom Black Friday MELIIY na Mercado Livre — R$ 287.00",
-      "message": "Controle Sem Fio Sony DualSense para PlayStation 5 Cor Branco CFI-ZCT1W saindo por R$ 287.00 usando o cupom MELIIY.",
-      "url": "https://www.promobit.com.br/oferta/controle-sem-fio-sony-dualsense-para-playstation-5-cor-branco-cfi-zct1w-3303713",
-      "offer_url": "https://www.promobit.com.br/oferta/controle-sem-fio-sony-dualsense-para-playstation-5-cor-branco-cfi-zct1w-3303713",
-      "coupon_code": "MELIIY",
-      "price": 287.0,
-      "store_name": "Mercado Livre",
-      "created_at": "2026-12-08T13:47:35.081011-03:00",
-      "is_read": false,
-      "is_archived": false
-    },
-    {
-      "id": 7,
       "type": "COUPON_AVAILABLE",
       "severity": "HIGH",
       "title": "🎟️ Cupom Black Friday FERIAS20 na Magazine Luiza — R$ 307.30",
@@ -103,12 +73,12 @@
       "coupon_code": "FERIAS20",
       "price": 307.3,
       "store_name": "Magazine Luiza",
-      "created_at": "2026-12-08T13:47:35.081011-03:00",
+      "created_at": "2026-12-08T13:51:03.582571-03:00",
       "is_read": false,
       "is_archived": false
     },
     {
-      "id": 8,
+      "id": 6,
       "type": "COUPON_AVAILABLE",
       "severity": "HIGH",
       "title": "🎟️ Cupom Black Friday GAMES15OFF na Amazon Brasil — R$ 335.24",
@@ -118,12 +88,12 @@
       "coupon_code": "GAMES15OFF",
       "price": 335.24,
       "store_name": "Amazon Brasil",
-      "created_at": "2026-12-08T13:47:35.081011-03:00",
+      "created_at": "2026-12-08T13:51:03.582571-03:00",
       "is_read": false,
       "is_archived": false
     },
     {
-      "id": 9,
+      "id": 7,
       "type": "COUPON_AVAILABLE",
       "severity": "HIGH",
       "title": "🎟️ Cupom Black Friday GAMES150FF na Amazon Brasil — R$ 339.00",
@@ -133,12 +103,12 @@
       "coupon_code": "GAMES150FF",
       "price": 339.0,
       "store_name": "Amazon Brasil",
-      "created_at": "2026-12-08T13:47:35.081011-03:00",
+      "created_at": "2026-12-08T13:51:03.582571-03:00",
       "is_read": false,
       "is_archived": false
     },
     {
-      "id": 10,
+      "id": 8,
       "type": "COUPON_AVAILABLE",
       "severity": "HIGH",
       "title": "🎟️ Cupom Black Friday GAMES15OFF na Amazon Brasil — R$ 339.91",
@@ -148,12 +118,12 @@
       "coupon_code": "GAMES15OFF",
       "price": 339.91,
       "store_name": "Amazon Brasil",
-      "created_at": "2026-12-08T13:47:35.081011-03:00",
+      "created_at": "2026-12-08T13:51:03.582571-03:00",
       "is_read": false,
       "is_archived": false
     },
     {
-      "id": 11,
+      "id": 9,
       "type": "COUPON_AVAILABLE",
       "severity": "HIGH",
       "title": "🎟️ Cupom Black Friday CONTROLEZAO na KaBuM! — R$ 389.95",
@@ -163,12 +133,12 @@
       "coupon_code": "CONTROLEZAO",
       "price": 389.95,
       "store_name": "KaBuM!",
-      "created_at": "2026-12-08T13:47:35.081011-03:00",
+      "created_at": "2026-12-08T13:51:03.582571-03:00",
       "is_read": false,
       "is_archived": false
     },
     {
-      "id": 12,
+      "id": 10,
       "type": "COUPON_AVAILABLE",
       "severity": "HIGH",
       "title": "🎟️ Cupom Black Friday FERIAS20 na Magazine Luiza — R$ 408.00",
@@ -178,12 +148,12 @@
       "coupon_code": "FERIAS20",
       "price": 408.0,
       "store_name": "Magazine Luiza",
-      "created_at": "2026-12-08T13:47:35.081011-03:00",
+      "created_at": "2026-12-08T13:51:03.582571-03:00",
       "is_read": false,
       "is_archived": false
     },
     {
-      "id": 13,
+      "id": 11,
       "type": "COUPON_AVAILABLE",
       "severity": "HIGH",
       "title": "🎟️ Cupom Black Friday CONTROLEZAO na KaBuM! — R$ 419.30",
@@ -193,7 +163,7 @@
       "coupon_code": "CONTROLEZAO",
       "price": 419.3,
       "store_name": "KaBuM!",
-      "created_at": "2026-12-08T13:47:35.081011-03:00",
+      "created_at": "2026-12-08T13:51:03.582571-03:00",
       "is_read": false,
       "is_archived": false
     }
