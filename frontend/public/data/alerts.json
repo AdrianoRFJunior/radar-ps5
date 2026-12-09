@@ -1,6 +1,6 @@
 {
-  "unread_count": 12,
-  "total_active": 12,
+  "unread_count": 11,
+  "total_active": 11,
   "alerts": [
     {
       "id": 1,
@@ -13,7 +13,7 @@
       "coupon_code": null,
       "price": 4099.0,
       "store_name": "Carrefour",
-      "created_at": "2026-12-09T16:42:04.909266-03:00",
+      "created_at": "2026-12-09T16:45:37.327488-03:00",
       "is_read": false,
       "is_archived": false
     },
@@ -28,7 +28,7 @@
       "coupon_code": null,
       "price": 4494.0,
       "store_name": "Amazon Brasil",
-      "created_at": "2026-12-09T16:42:04.909266-03:00",
+      "created_at": "2026-12-09T16:45:37.327488-03:00",
       "is_read": false,
       "is_archived": false
     },
@@ -43,7 +43,7 @@
       "coupon_code": "FERIAS20",
       "price": 307.3,
       "store_name": "Magazine Luiza",
-      "created_at": "2026-12-09T16:42:04.909266-03:00",
+      "created_at": "2026-12-09T16:45:37.327488-03:00",
       "is_read": false,
       "is_archived": false
     },
@@ -58,7 +58,7 @@
       "coupon_code": "GAMES15OFF",
       "price": 4494.9,
       "store_name": "Amazon Brasil",
-      "created_at": "2026-12-09T16:42:04.909266-03:00",
+      "created_at": "2026-12-09T16:45:37.327488-03:00",
       "is_read": false,
       "is_archived": false
     },
@@ -66,14 +66,14 @@
       "id": 5,
       "type": "COUPON_AVAILABLE",
       "severity": "HIGH",
-      "title": "🎟️ Cupom Black Friday R350ABAIXODOPREOPIX na Amazon Brasil — R$ 4494.90",
-      "message": "PlayStation5 Slim Disk - Pacote ASTRO BOT e Gran Turismo 7 saindo por R$ 4494.90 usando o cupom R350ABAIXODOPREOPIX.",
-      "url": "https://www.promobit.com.br/oferta/playstation5-slim-disk-pacote-astro-bot-e-gran-turismo-7-3306976",
-      "offer_url": "https://www.promobit.com.br/oferta/playstation5-slim-disk-pacote-astro-bot-e-gran-turismo-7-3306976",
-      "coupon_code": "R350ABAIXODOPREOPIX",
-      "price": 4494.9,
-      "store_name": "Amazon Brasil",
-      "created_at": "2026-12-09T16:42:04.909266-03:00",
+      "title": "🎟️ Cupom Black Friday GARANTEOSEU na KaBuM! — R$ 4699.00",
+      "message": "Console Sony PlayStation 5 Com Leitor de Discos SSD 1TB Controle Sem Fio DualSense + 2 Jogos saindo por R$ 4699.00 usando o cupom GARANTEOSEU.",
+      "url": "https://www.promobit.com.br/oferta/console-sony-playstation-5-com-leitor-de-discos-ssd-1tb-controle-sem-fio-dualsense-2-jogos-3309033",
+      "offer_url": "https://www.promobit.com.br/oferta/console-sony-playstation-5-com-leitor-de-discos-ssd-1tb-controle-sem-fio-dualsense-2-jogos-3309033",
+      "coupon_code": "GARANTEOSEU",
+      "price": 4699.0,
+      "store_name": "KaBuM!",
+      "created_at": "2026-12-09T16:45:37.327488-03:00",
       "is_read": false,
       "is_archived": false
     },
@@ -88,27 +88,12 @@
       "coupon_code": "FERIAS20",
       "price": 307.3,
       "store_name": "Magazine Luiza",
-      "created_at": "2026-12-09T16:42:04.909266-03:00",
+      "created_at": "2026-12-09T16:45:37.327488-03:00",
       "is_read": false,
       "is_archived": false
     },
     {
       "id": 7,
-      "type": "COUPON_AVAILABLE",
-      "severity": "HIGH",
-      "title": "🎟️ Cupom Black Friday GAMES15OFF na Amazon Brasil — R$ 335.24",
-      "message": "Controle Dualsense PS5 Midnight Black saindo por R$ 335.24 usando o cupom GAMES15OFF.",
-      "url": "https://www.promobit.com.br/oferta/controle-dualsense-ps5-midnight-black-3298694",
-      "offer_url": "https://www.promobit.com.br/oferta/controle-dualsense-ps5-midnight-black-3298694",
-      "coupon_code": "GAMES15OFF",
-      "price": 335.24,
-      "store_name": "Amazon Brasil",
-      "created_at": "2026-12-09T16:42:04.909266-03:00",
-      "is_read": false,
-      "is_archived": false
-    },
-    {
-      "id": 8,
       "type": "COUPON_AVAILABLE",
       "severity": "HIGH",
       "title": "🎟️ Cupom Black Friday GAMES150FF na Amazon Brasil — R$ 339.00",
@@ -118,12 +103,12 @@
       "coupon_code": "GAMES150FF",
       "price": 339.0,
       "store_name": "Amazon Brasil",
-      "created_at": "2026-12-09T16:42:04.909266-03:00",
+      "created_at": "2026-12-09T16:45:37.327488-03:00",
       "is_read": false,
       "is_archived": false
     },
     {
-      "id": 9,
+      "id": 8,
       "type": "COUPON_AVAILABLE",
       "severity": "HIGH",
       "title": "🎟️ Cupom Black Friday GAMES15OFF na Amazon Brasil — R$ 339.91",
@@ -133,12 +118,12 @@
       "coupon_code": "GAMES15OFF",
       "price": 339.91,
       "store_name": "Amazon Brasil",
-      "created_at": "2026-12-09T16:42:04.909266-03:00",
+      "created_at": "2026-12-09T16:45:37.327488-03:00",
       "is_read": false,
       "is_archived": false
     },
     {
-      "id": 10,
+      "id": 9,
       "type": "COUPON_AVAILABLE",
       "severity": "HIGH",
       "title": "🎟️ Cupom Black Friday CONTROLEZAO na KaBuM! — R$ 389.95",
@@ -148,12 +133,12 @@
       "coupon_code": "CONTROLEZAO",
       "price": 389.95,
       "store_name": "KaBuM!",
-      "created_at": "2026-12-09T16:42:04.909266-03:00",
+      "created_at": "2026-12-09T16:45:37.327488-03:00",
       "is_read": false,
       "is_archived": false
     },
     {
-      "id": 11,
+      "id": 10,
       "type": "COUPON_AVAILABLE",
       "severity": "HIGH",
       "title": "🎟️ Cupom Black Friday FERIAS20 na Magazine Luiza — R$ 408.00",
@@ -163,12 +148,12 @@
       "coupon_code": "FERIAS20",
       "price": 408.0,
       "store_name": "Magazine Luiza",
-      "created_at": "2026-12-09T16:42:04.909266-03:00",
+      "created_at": "2026-12-09T16:45:37.327488-03:00",
       "is_read": false,
       "is_archived": false
     },
     {
-      "id": 12,
+      "id": 11,
       "type": "COUPON_AVAILABLE",
       "severity": "HIGH",
       "title": "🎟️ Cupom Black Friday CONTROLEZAO na KaBuM! — R$ 419.30",
@@ -178,7 +163,7 @@
       "coupon_code": "CONTROLEZAO",
       "price": 419.3,
       "store_name": "KaBuM!",
-      "created_at": "2026-12-09T16:42:04.909266-03:00",
+      "created_at": "2026-12-09T16:45:37.327488-03:00",
       "is_read": false,
       "is_archived": false
     }
