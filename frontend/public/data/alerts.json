@@ -1,6 +1,6 @@
 {
-  "unread_count": 11,
-  "total_active": 11,
+  "unread_count": 10,
+  "total_active": 10,
   "alerts": [
     {
       "id": 1,
@@ -13,7 +13,7 @@
       "coupon_code": null,
       "price": 4099.0,
       "store_name": "Carrefour",
-      "created_at": "2026-12-09T19:18:18.376834-03:00",
+      "created_at": "2026-12-10T09:08:14.069034-03:00",
       "is_read": false,
       "is_archived": false
     },
@@ -28,7 +28,7 @@
       "coupon_code": "GARANTEOSEU",
       "price": 4699.0,
       "store_name": "KaBuM!",
-      "created_at": "2026-12-09T19:18:18.376834-03:00",
+      "created_at": "2026-12-10T09:08:14.069034-03:00",
       "is_read": false,
       "is_archived": false
     },
@@ -43,7 +43,7 @@
       "coupon_code": "FERIAS20",
       "price": 307.3,
       "store_name": "Magazine Luiza",
-      "created_at": "2026-12-09T19:18:18.376834-03:00",
+      "created_at": "2026-12-10T09:08:14.069034-03:00",
       "is_read": false,
       "is_archived": false
     },
@@ -58,7 +58,7 @@
       "coupon_code": "GARANTEOSEU",
       "price": 4699.0,
       "store_name": "KaBuM!",
-      "created_at": "2026-12-09T19:18:18.376834-03:00",
+      "created_at": "2026-12-10T09:08:14.069034-03:00",
       "is_read": false,
       "is_archived": false
     },
@@ -73,12 +73,27 @@
       "coupon_code": "FERIAS20",
       "price": 307.3,
       "store_name": "Magazine Luiza",
-      "created_at": "2026-12-09T19:18:18.376834-03:00",
+      "created_at": "2026-12-10T09:08:14.069034-03:00",
       "is_read": false,
       "is_archived": false
     },
     {
       "id": 6,
+      "type": "COUPON_AVAILABLE",
+      "severity": "HIGH",
+      "title": "🎟️ Cupom Black Friday TDP3 na AliExpress Brasil (Parceiro Magalu) — R$ 329.26",
+      "message": "Controle PS5 e para PC sem Fio DualSense Sony Camuflado Cinza saindo por R$ 329.26 usando o cupom TDP3.",
+      "url": "https://www.promobit.com.br/oferta/controle-ps5-e-para-pc-sem-fio-dualsense-sony-camuflado-cinza-3310289",
+      "offer_url": "https://www.promobit.com.br/oferta/controle-ps5-e-para-pc-sem-fio-dualsense-sony-camuflado-cinza-3310289",
+      "coupon_code": "TDP3",
+      "price": 329.26,
+      "store_name": "AliExpress Brasil (Parceiro Magalu)",
+      "created_at": "2026-12-10T09:08:14.069034-03:00",
+      "is_read": false,
+      "is_archived": false
+    },
+    {
+      "id": 7,
       "type": "COUPON_AVAILABLE",
       "severity": "HIGH",
       "title": "🎟️ Cupom Black Friday TDP3 na AliExpress Brasil (Parceiro Magalu) — R$ 334.00",
@@ -88,42 +103,12 @@
       "coupon_code": "TDP3",
       "price": 334.0,
       "store_name": "AliExpress Brasil (Parceiro Magalu)",
-      "created_at": "2026-12-09T19:18:18.376834-03:00",
-      "is_read": false,
-      "is_archived": false
-    },
-    {
-      "id": 7,
-      "type": "COUPON_AVAILABLE",
-      "severity": "HIGH",
-      "title": "🎟️ Cupom Black Friday GAMES150FF na Amazon Brasil — R$ 339.00",
-      "message": "Controle sem fio PlayStation DualSense - Camuflagem saindo por R$ 339.00 usando o cupom GAMES150FF.",
-      "url": "https://www.promobit.com.br/oferta/controle-sem-fio-playstation-dualsense-camuflagem-3298766",
-      "offer_url": "https://www.promobit.com.br/oferta/controle-sem-fio-playstation-dualsense-camuflagem-3298766",
-      "coupon_code": "GAMES150FF",
-      "price": 339.0,
-      "store_name": "Amazon Brasil",
-      "created_at": "2026-12-09T19:18:18.376834-03:00",
+      "created_at": "2026-12-10T09:08:14.069034-03:00",
       "is_read": false,
       "is_archived": false
     },
     {
       "id": 8,
-      "type": "COUPON_AVAILABLE",
-      "severity": "HIGH",
-      "title": "🎟️ Cupom Black Friday GAMES15OFF na Amazon Brasil — R$ 339.91",
-      "message": "Controle sem fio PlayStation DualSense Gray Camouflage saindo por R$ 339.91 usando o cupom GAMES15OFF.",
-      "url": "https://www.promobit.com.br/oferta/controle-sem-fio-playstation-dualsense-gray-camouflage-3298773",
-      "offer_url": "https://www.promobit.com.br/oferta/controle-sem-fio-playstation-dualsense-gray-camouflage-3298773",
-      "coupon_code": "GAMES15OFF",
-      "price": 339.91,
-      "store_name": "Amazon Brasil",
-      "created_at": "2026-12-09T19:18:18.376834-03:00",
-      "is_read": false,
-      "is_archived": false
-    },
-    {
-      "id": 9,
       "type": "COUPON_AVAILABLE",
       "severity": "HIGH",
       "title": "🎟️ Cupom Black Friday CONTROLEZAO na KaBuM! — R$ 389.95",
@@ -133,12 +118,12 @@
       "coupon_code": "CONTROLEZAO",
       "price": 389.95,
       "store_name": "KaBuM!",
-      "created_at": "2026-12-09T19:18:18.376834-03:00",
+      "created_at": "2026-12-10T09:08:14.069034-03:00",
       "is_read": false,
       "is_archived": false
     },
     {
-      "id": 10,
+      "id": 9,
       "type": "COUPON_AVAILABLE",
       "severity": "HIGH",
       "title": "🎟️ Cupom Black Friday FERIAS20 na Magazine Luiza — R$ 408.00",
@@ -148,12 +133,12 @@
       "coupon_code": "FERIAS20",
       "price": 408.0,
       "store_name": "Magazine Luiza",
-      "created_at": "2026-12-09T19:18:18.376834-03:00",
+      "created_at": "2026-12-10T09:08:14.069034-03:00",
       "is_read": false,
       "is_archived": false
     },
     {
-      "id": 11,
+      "id": 10,
       "type": "COUPON_AVAILABLE",
       "severity": "HIGH",
       "title": "🎟️ Cupom Black Friday CONTROLEZAO na KaBuM! — R$ 419.30",
@@ -163,7 +148,7 @@
       "coupon_code": "CONTROLEZAO",
       "price": 419.3,
       "store_name": "KaBuM!",
-      "created_at": "2026-12-09T19:18:18.376834-03:00",
+      "created_at": "2026-12-10T09:08:14.069034-03:00",
       "is_read": false,
       "is_archived": false
     }
