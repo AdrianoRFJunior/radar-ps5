@@ -1,6 +1,6 @@
 {
-  "unread_count": 9,
-  "total_active": 9,
+  "unread_count": 10,
+  "total_active": 10,
   "alerts": [
     {
       "id": 1,
@@ -13,7 +13,7 @@
       "coupon_code": null,
       "price": 4099.0,
       "store_name": "Carrefour",
-      "created_at": "2026-12-10T12:57:02.997783-03:00",
+      "created_at": "2026-12-10T13:00:31.302572-03:00",
       "is_read": false,
       "is_archived": false
     },
@@ -28,7 +28,7 @@
       "coupon_code": null,
       "price": 4494.0,
       "store_name": "Amazon Brasil",
-      "created_at": "2026-12-10T12:57:02.997783-03:00",
+      "created_at": "2026-12-10T13:00:31.302572-03:00",
       "is_read": false,
       "is_archived": false
     },
@@ -43,7 +43,7 @@
       "coupon_code": "FERIAS20",
       "price": 307.3,
       "store_name": "Magazine Luiza",
-      "created_at": "2026-12-10T12:57:02.997783-03:00",
+      "created_at": "2026-12-10T13:00:31.302572-03:00",
       "is_read": false,
       "is_archived": false
     },
@@ -58,7 +58,7 @@
       "coupon_code": "GARANTEOSEU",
       "price": 4699.0,
       "store_name": "KaBuM!",
-      "created_at": "2026-12-10T12:57:02.997783-03:00",
+      "created_at": "2026-12-10T13:00:31.302572-03:00",
       "is_read": false,
       "is_archived": false
     },
@@ -73,7 +73,7 @@
       "coupon_code": "FERIAS20",
       "price": 307.3,
       "store_name": "Magazine Luiza",
-      "created_at": "2026-12-10T12:57:02.997783-03:00",
+      "created_at": "2026-12-10T13:00:31.302572-03:00",
       "is_read": false,
       "is_archived": false
     },
@@ -88,7 +88,7 @@
       "coupon_code": "TDP3",
       "price": 329.26,
       "store_name": "AliExpress Brasil (Parceiro Magalu)",
-      "created_at": "2026-12-10T12:57:02.997783-03:00",
+      "created_at": "2026-12-10T13:00:31.302572-03:00",
       "is_read": false,
       "is_archived": false
     },
@@ -103,12 +103,27 @@
       "coupon_code": "TDP3",
       "price": 334.0,
       "store_name": "AliExpress Brasil (Parceiro Magalu)",
-      "created_at": "2026-12-10T12:57:02.997783-03:00",
+      "created_at": "2026-12-10T13:00:31.302572-03:00",
       "is_read": false,
       "is_archived": false
     },
     {
       "id": 8,
+      "type": "COUPON_AVAILABLE",
+      "severity": "HIGH",
+      "title": "🎟️ Cupom Black Friday 2OMELI na Mercado Livre — R$ 379.05",
+      "message": "Controle PS5 Midnight Black sem fio saindo por R$ 379.05 usando o cupom 2OMELI.",
+      "url": "https://www.promobit.com.br/oferta/controle-ps5-midnight-black-sem-fio-3311595",
+      "offer_url": "https://www.promobit.com.br/oferta/controle-ps5-midnight-black-sem-fio-3311595",
+      "coupon_code": "2OMELI",
+      "price": 379.05,
+      "store_name": "Mercado Livre",
+      "created_at": "2026-12-10T13:00:31.302572-03:00",
+      "is_read": false,
+      "is_archived": false
+    },
+    {
+      "id": 9,
       "type": "COUPON_AVAILABLE",
       "severity": "HIGH",
       "title": "🎟️ Cupom Black Friday CONTROLEZAO na KaBuM! — R$ 389.95",
@@ -118,12 +133,12 @@
       "coupon_code": "CONTROLEZAO",
       "price": 389.95,
       "store_name": "KaBuM!",
-      "created_at": "2026-12-10T12:57:02.997783-03:00",
+      "created_at": "2026-12-10T13:00:31.302572-03:00",
       "is_read": false,
       "is_archived": false
     },
     {
-      "id": 9,
+      "id": 10,
       "type": "COUPON_AVAILABLE",
       "severity": "HIGH",
       "title": "🎟️ Cupom Black Friday CONTROLEZAO na KaBuM! — R$ 419.30",
@@ -133,7 +148,7 @@
       "coupon_code": "CONTROLEZAO",
       "price": 419.3,
       "store_name": "KaBuM!",
-      "created_at": "2026-12-10T12:57:02.997783-03:00",
+      "created_at": "2026-12-10T13:00:31.302572-03:00",
       "is_read": false,
       "is_archived": false
     }
