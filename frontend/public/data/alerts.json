@@ -1,6 +1,6 @@
 {
-  "unread_count": 10,
-  "total_active": 10,
+  "unread_count": 9,
+  "total_active": 9,
   "alerts": [
     {
       "id": 1,
@@ -13,7 +13,7 @@
       "coupon_code": null,
       "price": 4099.0,
       "store_name": "Carrefour",
-      "created_at": "2026-12-10T09:43:40.534581-03:00",
+      "created_at": "2026-12-10T09:47:14.783450-03:00",
       "is_read": false,
       "is_archived": false
     },
@@ -28,7 +28,7 @@
       "coupon_code": "GARANTEOSEU",
       "price": 4699.0,
       "store_name": "KaBuM!",
-      "created_at": "2026-12-10T09:43:40.534581-03:00",
+      "created_at": "2026-12-10T09:47:14.783450-03:00",
       "is_read": false,
       "is_archived": false
     },
@@ -43,7 +43,7 @@
       "coupon_code": "FERIAS20",
       "price": 307.3,
       "store_name": "Magazine Luiza",
-      "created_at": "2026-12-10T09:43:40.534581-03:00",
+      "created_at": "2026-12-10T09:47:14.783450-03:00",
       "is_read": false,
       "is_archived": false
     },
@@ -58,7 +58,7 @@
       "coupon_code": "GARANTEOSEU",
       "price": 4699.0,
       "store_name": "KaBuM!",
-      "created_at": "2026-12-10T09:43:40.534581-03:00",
+      "created_at": "2026-12-10T09:47:14.783450-03:00",
       "is_read": false,
       "is_archived": false
     },
@@ -73,7 +73,7 @@
       "coupon_code": "FERIAS20",
       "price": 307.3,
       "store_name": "Magazine Luiza",
-      "created_at": "2026-12-10T09:43:40.534581-03:00",
+      "created_at": "2026-12-10T09:47:14.783450-03:00",
       "is_read": false,
       "is_archived": false
     },
@@ -88,7 +88,7 @@
       "coupon_code": "TDP3",
       "price": 329.26,
       "store_name": "AliExpress Brasil (Parceiro Magalu)",
-      "created_at": "2026-12-10T09:43:40.534581-03:00",
+      "created_at": "2026-12-10T09:47:14.783450-03:00",
       "is_read": false,
       "is_archived": false
     },
@@ -103,7 +103,7 @@
       "coupon_code": "TDP3",
       "price": 334.0,
       "store_name": "AliExpress Brasil (Parceiro Magalu)",
-      "created_at": "2026-12-10T09:43:40.534581-03:00",
+      "created_at": "2026-12-10T09:47:14.783450-03:00",
       "is_read": false,
       "is_archived": false
     },
@@ -118,27 +118,12 @@
       "coupon_code": "CONTROLEZAO",
       "price": 389.95,
       "store_name": "KaBuM!",
-      "created_at": "2026-12-10T09:43:40.534581-03:00",
+      "created_at": "2026-12-10T09:47:14.783450-03:00",
       "is_read": false,
       "is_archived": false
     },
     {
       "id": 9,
-      "type": "COUPON_AVAILABLE",
-      "severity": "HIGH",
-      "title": "🎟️ Cupom Black Friday FERIAS20 na Magazine Luiza — R$ 408.00",
-      "message": "Controle Sem Fio Sony DualSense Wolverine saindo por R$ 408.00 usando o cupom FERIAS20.",
-      "url": "https://www.promobit.com.br/oferta/controle-sem-fio-sony-dualsense-wolverine-3301055",
-      "offer_url": "https://www.promobit.com.br/oferta/controle-sem-fio-sony-dualsense-wolverine-3301055",
-      "coupon_code": "FERIAS20",
-      "price": 408.0,
-      "store_name": "Magazine Luiza",
-      "created_at": "2026-12-10T09:43:40.534581-03:00",
-      "is_read": false,
-      "is_archived": false
-    },
-    {
-      "id": 10,
       "type": "COUPON_AVAILABLE",
       "severity": "HIGH",
       "title": "🎟️ Cupom Black Friday CONTROLEZAO na KaBuM! — R$ 419.30",
@@ -148,7 +133,7 @@
       "coupon_code": "CONTROLEZAO",
       "price": 419.3,
       "store_name": "KaBuM!",
-      "created_at": "2026-12-10T09:43:40.534581-03:00",
+      "created_at": "2026-12-10T09:47:14.783450-03:00",
       "is_read": false,
       "is_archived": false
     }
