@@ -13,7 +13,7 @@
       "coupon_code": null,
       "price": 4099.0,
       "store_name": "Carrefour",
-      "created_at": "2026-12-10T15:23:47.468711-03:00",
+      "created_at": "2026-12-10T15:27:19.492938-03:00",
       "is_read": false,
       "is_archived": false
     },
@@ -21,14 +21,14 @@
       "id": 2,
       "type": "BLACK_FRIDAY_DISC_CHAMPION",
       "severity": "HIGH",
-      "title": "💿 Menor PS5 Com Leitor Agora: R$ 4699.00 na KaBuM!",
-      "message": "Console Sony PlayStation 5 Com Leitor de Discos SSD 1TB Controle Sem Fio DualSense + 2 Jogos por R$ 4699.00 com cupom GARANTEOSEU.",
-      "url": "https://www.promobit.com.br/oferta/console-sony-playstation-5-com-leitor-de-discos-ssd-1tb-controle-sem-fio-dualsense-2-jogos-3309033",
-      "offer_url": "https://www.promobit.com.br/oferta/console-sony-playstation-5-com-leitor-de-discos-ssd-1tb-controle-sem-fio-dualsense-2-jogos-3309033",
-      "coupon_code": "GARANTEOSEU",
-      "price": 4699.0,
-      "store_name": "KaBuM!",
-      "created_at": "2026-12-10T15:23:47.468711-03:00",
+      "title": "💿 Menor PS5 Com Leitor Agora: R$ 2706.54 na Amazon Brasil",
+      "message": "Seagate Game Drive para consoles PlayStation disco rígido externo de 5 TB - USB 3.2 geração 1, licença oficial (STLV5000100) por R$ 2706.54.",
+      "url": "https://www.amazon.com.br/dp/B0CJG4PHDG",
+      "offer_url": "https://www.amazon.com.br/dp/B0CJG4PHDG",
+      "coupon_code": null,
+      "price": 2706.54,
+      "store_name": "Amazon Brasil",
+      "created_at": "2026-12-10T15:27:19.492938-03:00",
       "is_read": false,
       "is_archived": false
     },
@@ -43,7 +43,7 @@
       "coupon_code": "FERIAS20",
       "price": 307.3,
       "store_name": "Magazine Luiza",
-      "created_at": "2026-12-10T15:23:47.468711-03:00",
+      "created_at": "2026-12-10T15:27:19.492938-03:00",
       "is_read": false,
       "is_archived": false
     },
@@ -58,7 +58,7 @@
       "coupon_code": "GARANTEOSEU",
       "price": 4699.0,
       "store_name": "KaBuM!",
-      "created_at": "2026-12-10T15:23:47.468711-03:00",
+      "created_at": "2026-12-10T15:27:19.492938-03:00",
       "is_read": false,
       "is_archived": false
     },
@@ -73,7 +73,7 @@
       "coupon_code": "FERIAS20",
       "price": 307.3,
       "store_name": "Magazine Luiza",
-      "created_at": "2026-12-10T15:23:47.468711-03:00",
+      "created_at": "2026-12-10T15:27:19.492938-03:00",
       "is_read": false,
       "is_archived": false
     },
@@ -88,7 +88,7 @@
       "coupon_code": "TDP3",
       "price": 329.26,
       "store_name": "AliExpress Brasil (Parceiro Magalu)",
-      "created_at": "2026-12-10T15:23:47.468711-03:00",
+      "created_at": "2026-12-10T15:27:19.492938-03:00",
       "is_read": false,
       "is_archived": false
     },
@@ -103,7 +103,7 @@
       "coupon_code": "TDP3",
       "price": 334.0,
       "store_name": "AliExpress Brasil (Parceiro Magalu)",
-      "created_at": "2026-12-10T15:23:47.468711-03:00",
+      "created_at": "2026-12-10T15:27:19.492938-03:00",
       "is_read": false,
       "is_archived": false
     },
@@ -118,7 +118,7 @@
       "coupon_code": "2OMELI",
       "price": 379.05,
       "store_name": "Mercado Livre",
-      "created_at": "2026-12-10T15:23:47.468711-03:00",
+      "created_at": "2026-12-10T15:27:19.492938-03:00",
       "is_read": false,
       "is_archived": false
     }
