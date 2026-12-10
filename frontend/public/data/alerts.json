@@ -1,6 +1,6 @@
 {
-  "unread_count": 10,
-  "total_active": 10,
+  "unread_count": 9,
+  "total_active": 9,
   "alerts": [
     {
       "id": 1,
@@ -13,7 +13,7 @@
       "coupon_code": null,
       "price": 4099.0,
       "store_name": "Carrefour",
-      "created_at": "2026-12-10T12:36:04.818828-03:00",
+      "created_at": "2026-12-10T12:39:33.092783-03:00",
       "is_read": false,
       "is_archived": false
     },
@@ -28,7 +28,7 @@
       "coupon_code": null,
       "price": 4494.0,
       "store_name": "Amazon Brasil",
-      "created_at": "2026-12-10T12:36:04.818828-03:00",
+      "created_at": "2026-12-10T12:39:33.092783-03:00",
       "is_read": false,
       "is_archived": false
     },
@@ -36,14 +36,14 @@
       "id": 3,
       "type": "NEW_LOWEST_PRICE",
       "severity": "HIGH",
-      "title": "🎮 Menor DualSense Oficial: R$ 295.00 na Mercado Livre",
-      "message": "Controle Joystick Sem Fio Sony Playstation 5 Midnight Black Preto na Mercado Livre por R$ 295.00.",
-      "url": "https://www.promobit.com.br/oferta/controle-joystick-sem-fio-sony-playstation-5-midnight-black-preto-3311387",
-      "offer_url": "https://www.promobit.com.br/oferta/controle-joystick-sem-fio-sony-playstation-5-midnight-black-preto-3311387",
-      "coupon_code": "2OMELI",
-      "price": 295.0,
-      "store_name": "Mercado Livre",
-      "created_at": "2026-12-10T12:36:04.818828-03:00",
+      "title": "🎮 Menor DualSense Oficial: R$ 307.30 na Magazine Luiza",
+      "message": "Controle DualSense Midnight Black PS5 Sony na Magazine Luiza por R$ 307.30.",
+      "url": "https://www.promobit.com.br/oferta/controle-dualsense-midnight-black-ps5-sony-3301073",
+      "offer_url": "https://www.promobit.com.br/oferta/controle-dualsense-midnight-black-ps5-sony-3301073",
+      "coupon_code": "FERIAS20",
+      "price": 307.3,
+      "store_name": "Magazine Luiza",
+      "created_at": "2026-12-10T12:39:33.092783-03:00",
       "is_read": false,
       "is_archived": false
     },
@@ -58,27 +58,12 @@
       "coupon_code": "GARANTEOSEU",
       "price": 4699.0,
       "store_name": "KaBuM!",
-      "created_at": "2026-12-10T12:36:04.818828-03:00",
+      "created_at": "2026-12-10T12:39:33.092783-03:00",
       "is_read": false,
       "is_archived": false
     },
     {
       "id": 5,
-      "type": "COUPON_AVAILABLE",
-      "severity": "HIGH",
-      "title": "🎟️ Cupom Black Friday 2OMELI na Mercado Livre — R$ 295.00",
-      "message": "Controle Joystick Sem Fio Sony Playstation 5 Midnight Black Preto saindo por R$ 295.00 usando o cupom 2OMELI.",
-      "url": "https://www.promobit.com.br/oferta/controle-joystick-sem-fio-sony-playstation-5-midnight-black-preto-3311387",
-      "offer_url": "https://www.promobit.com.br/oferta/controle-joystick-sem-fio-sony-playstation-5-midnight-black-preto-3311387",
-      "coupon_code": "2OMELI",
-      "price": 295.0,
-      "store_name": "Mercado Livre",
-      "created_at": "2026-12-10T12:36:04.818828-03:00",
-      "is_read": false,
-      "is_archived": false
-    },
-    {
-      "id": 6,
       "type": "COUPON_AVAILABLE",
       "severity": "HIGH",
       "title": "🎟️ Cupom Black Friday FERIAS20 na Magazine Luiza — R$ 307.30",
@@ -88,12 +73,12 @@
       "coupon_code": "FERIAS20",
       "price": 307.3,
       "store_name": "Magazine Luiza",
-      "created_at": "2026-12-10T12:36:04.818828-03:00",
+      "created_at": "2026-12-10T12:39:33.092783-03:00",
       "is_read": false,
       "is_archived": false
     },
     {
-      "id": 7,
+      "id": 6,
       "type": "COUPON_AVAILABLE",
       "severity": "HIGH",
       "title": "🎟️ Cupom Black Friday TDP3 na AliExpress Brasil (Parceiro Magalu) — R$ 329.26",
@@ -103,12 +88,12 @@
       "coupon_code": "TDP3",
       "price": 329.26,
       "store_name": "AliExpress Brasil (Parceiro Magalu)",
-      "created_at": "2026-12-10T12:36:04.818828-03:00",
+      "created_at": "2026-12-10T12:39:33.092783-03:00",
       "is_read": false,
       "is_archived": false
     },
     {
-      "id": 8,
+      "id": 7,
       "type": "COUPON_AVAILABLE",
       "severity": "HIGH",
       "title": "🎟️ Cupom Black Friday TDP3 na AliExpress Brasil (Parceiro Magalu) — R$ 334.00",
@@ -118,12 +103,12 @@
       "coupon_code": "TDP3",
       "price": 334.0,
       "store_name": "AliExpress Brasil (Parceiro Magalu)",
-      "created_at": "2026-12-10T12:36:04.818828-03:00",
+      "created_at": "2026-12-10T12:39:33.092783-03:00",
       "is_read": false,
       "is_archived": false
     },
     {
-      "id": 9,
+      "id": 8,
       "type": "COUPON_AVAILABLE",
       "severity": "HIGH",
       "title": "🎟️ Cupom Black Friday CONTROLEZAO na KaBuM! — R$ 389.95",
@@ -133,12 +118,12 @@
       "coupon_code": "CONTROLEZAO",
       "price": 389.95,
       "store_name": "KaBuM!",
-      "created_at": "2026-12-10T12:36:04.818828-03:00",
+      "created_at": "2026-12-10T12:39:33.092783-03:00",
       "is_read": false,
       "is_archived": false
     },
     {
-      "id": 10,
+      "id": 9,
       "type": "COUPON_AVAILABLE",
       "severity": "HIGH",
       "title": "🎟️ Cupom Black Friday CONTROLEZAO na KaBuM! — R$ 419.30",
@@ -148,7 +133,7 @@
       "coupon_code": "CONTROLEZAO",
       "price": 419.3,
       "store_name": "KaBuM!",
-      "created_at": "2026-12-10T12:36:04.818828-03:00",
+      "created_at": "2026-12-10T12:39:33.092783-03:00",
       "is_read": false,
       "is_archived": false
     }
