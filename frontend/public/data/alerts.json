@@ -13,7 +13,7 @@
       "coupon_code": null,
       "price": 4099.0,
       "store_name": "Carrefour",
-      "created_at": "2026-12-10T09:57:59.936931-03:00",
+      "created_at": "2026-12-10T10:01:35.082379-03:00",
       "is_read": false,
       "is_archived": false
     },
@@ -21,14 +21,14 @@
       "id": 2,
       "type": "BLACK_FRIDAY_DISC_CHAMPION",
       "severity": "HIGH",
-      "title": "💿 Menor PS5 Com Leitor Agora: R$ 4699.00 na KaBuM!",
-      "message": "Console Sony PlayStation 5 Com Leitor de Discos SSD 1TB Controle Sem Fio DualSense + 2 Jogos por R$ 4699.00 com cupom GARANTEOSEU.",
-      "url": "https://www.promobit.com.br/oferta/console-sony-playstation-5-com-leitor-de-discos-ssd-1tb-controle-sem-fio-dualsense-2-jogos-3309033",
-      "offer_url": "https://www.promobit.com.br/oferta/console-sony-playstation-5-com-leitor-de-discos-ssd-1tb-controle-sem-fio-dualsense-2-jogos-3309033",
-      "coupon_code": "GARANTEOSEU",
-      "price": 4699.0,
-      "store_name": "KaBuM!",
-      "created_at": "2026-12-10T09:57:59.936931-03:00",
+      "title": "💿 Menor PS5 Com Leitor Agora: R$ 4494.00 na Amazon Brasil",
+      "message": "PlayStation 5 Slim com ASTRO BOT e GT 7 por R$ 4494.00.",
+      "url": "https://www.promobit.com.br/oferta/playstation-5-slim-com-astro-bot-e-gt-7-3308562",
+      "offer_url": "https://www.promobit.com.br/oferta/playstation-5-slim-com-astro-bot-e-gt-7-3308562",
+      "coupon_code": null,
+      "price": 4494.0,
+      "store_name": "Amazon Brasil",
+      "created_at": "2026-12-10T10:01:35.082379-03:00",
       "is_read": false,
       "is_archived": false
     },
@@ -43,7 +43,7 @@
       "coupon_code": "FERIAS20",
       "price": 307.3,
       "store_name": "Magazine Luiza",
-      "created_at": "2026-12-10T09:57:59.936931-03:00",
+      "created_at": "2026-12-10T10:01:35.082379-03:00",
       "is_read": false,
       "is_archived": false
     },
@@ -58,7 +58,7 @@
       "coupon_code": "GARANTEOSEU",
       "price": 4699.0,
       "store_name": "KaBuM!",
-      "created_at": "2026-12-10T09:57:59.936931-03:00",
+      "created_at": "2026-12-10T10:01:35.082379-03:00",
       "is_read": false,
       "is_archived": false
     },
@@ -73,7 +73,7 @@
       "coupon_code": "FERIAS20",
       "price": 307.3,
       "store_name": "Magazine Luiza",
-      "created_at": "2026-12-10T09:57:59.936931-03:00",
+      "created_at": "2026-12-10T10:01:35.082379-03:00",
       "is_read": false,
       "is_archived": false
     },
@@ -88,7 +88,7 @@
       "coupon_code": "TDP3",
       "price": 329.26,
       "store_name": "AliExpress Brasil (Parceiro Magalu)",
-      "created_at": "2026-12-10T09:57:59.936931-03:00",
+      "created_at": "2026-12-10T10:01:35.082379-03:00",
       "is_read": false,
       "is_archived": false
     },
@@ -103,7 +103,7 @@
       "coupon_code": "TDP3",
       "price": 334.0,
       "store_name": "AliExpress Brasil (Parceiro Magalu)",
-      "created_at": "2026-12-10T09:57:59.936931-03:00",
+      "created_at": "2026-12-10T10:01:35.082379-03:00",
       "is_read": false,
       "is_archived": false
     },
@@ -118,7 +118,7 @@
       "coupon_code": "CONTROLEZAO",
       "price": 389.95,
       "store_name": "KaBuM!",
-      "created_at": "2026-12-10T09:57:59.936931-03:00",
+      "created_at": "2026-12-10T10:01:35.082379-03:00",
       "is_read": false,
       "is_archived": false
     },
@@ -133,7 +133,7 @@
       "coupon_code": "CONTROLEZAO",
       "price": 419.3,
       "store_name": "KaBuM!",
-      "created_at": "2026-12-10T09:57:59.936931-03:00",
+      "created_at": "2026-12-10T10:01:35.082379-03:00",
       "is_read": false,
       "is_archived": false
     }
