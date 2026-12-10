@@ -1,6 +1,6 @@
 {
-  "unread_count": 10,
-  "total_active": 10,
+  "unread_count": 8,
+  "total_active": 8,
   "alerts": [
     {
       "id": 1,
@@ -13,7 +13,7 @@
       "coupon_code": null,
       "price": 4099.0,
       "store_name": "Carrefour",
-      "created_at": "2026-12-10T13:00:31.302572-03:00",
+      "created_at": "2026-12-10T13:04:01.762758-03:00",
       "is_read": false,
       "is_archived": false
     },
@@ -28,7 +28,7 @@
       "coupon_code": null,
       "price": 4494.0,
       "store_name": "Amazon Brasil",
-      "created_at": "2026-12-10T13:00:31.302572-03:00",
+      "created_at": "2026-12-10T13:04:01.762758-03:00",
       "is_read": false,
       "is_archived": false
     },
@@ -43,7 +43,7 @@
       "coupon_code": "FERIAS20",
       "price": 307.3,
       "store_name": "Magazine Luiza",
-      "created_at": "2026-12-10T13:00:31.302572-03:00",
+      "created_at": "2026-12-10T13:04:01.762758-03:00",
       "is_read": false,
       "is_archived": false
     },
@@ -58,7 +58,7 @@
       "coupon_code": "GARANTEOSEU",
       "price": 4699.0,
       "store_name": "KaBuM!",
-      "created_at": "2026-12-10T13:00:31.302572-03:00",
+      "created_at": "2026-12-10T13:04:01.762758-03:00",
       "is_read": false,
       "is_archived": false
     },
@@ -73,7 +73,7 @@
       "coupon_code": "FERIAS20",
       "price": 307.3,
       "store_name": "Magazine Luiza",
-      "created_at": "2026-12-10T13:00:31.302572-03:00",
+      "created_at": "2026-12-10T13:04:01.762758-03:00",
       "is_read": false,
       "is_archived": false
     },
@@ -88,7 +88,7 @@
       "coupon_code": "TDP3",
       "price": 329.26,
       "store_name": "AliExpress Brasil (Parceiro Magalu)",
-      "created_at": "2026-12-10T13:00:31.302572-03:00",
+      "created_at": "2026-12-10T13:04:01.762758-03:00",
       "is_read": false,
       "is_archived": false
     },
@@ -103,7 +103,7 @@
       "coupon_code": "TDP3",
       "price": 334.0,
       "store_name": "AliExpress Brasil (Parceiro Magalu)",
-      "created_at": "2026-12-10T13:00:31.302572-03:00",
+      "created_at": "2026-12-10T13:04:01.762758-03:00",
       "is_read": false,
       "is_archived": false
     },
@@ -118,37 +118,7 @@
       "coupon_code": "2OMELI",
       "price": 379.05,
       "store_name": "Mercado Livre",
-      "created_at": "2026-12-10T13:00:31.302572-03:00",
-      "is_read": false,
-      "is_archived": false
-    },
-    {
-      "id": 9,
-      "type": "COUPON_AVAILABLE",
-      "severity": "HIGH",
-      "title": "🎟️ Cupom Black Friday CONTROLEZAO na KaBuM! — R$ 389.95",
-      "message": "Controle Sem Fio DualSense PS5 Edição Limitada Ghost of Yôtei Preto - 1000048390 saindo por R$ 389.95 usando o cupom CONTROLEZAO.",
-      "url": "https://www.promobit.com.br/oferta/controle-sem-fio-dualsense-ps5-edicao-limitada-ghost-of-yotei-preto-1000048390-3302107",
-      "offer_url": "https://www.promobit.com.br/oferta/controle-sem-fio-dualsense-ps5-edicao-limitada-ghost-of-yotei-preto-1000048390-3302107",
-      "coupon_code": "CONTROLEZAO",
-      "price": 389.95,
-      "store_name": "KaBuM!",
-      "created_at": "2026-12-10T13:00:31.302572-03:00",
-      "is_read": false,
-      "is_archived": false
-    },
-    {
-      "id": 10,
-      "type": "COUPON_AVAILABLE",
-      "severity": "HIGH",
-      "title": "🎟️ Cupom Black Friday CONTROLEZAO na KaBuM! — R$ 419.30",
-      "message": "Controle Sem Fio DualSense PS5 Edição Limitada Marathon Branco - 1000051297 saindo por R$ 419.30 usando o cupom CONTROLEZAO.",
-      "url": "https://www.promobit.com.br/oferta/controle-sem-fio-dualsense-ps5-edicao-limitada-marathon-branco-1000051297-3302112",
-      "offer_url": "https://www.promobit.com.br/oferta/controle-sem-fio-dualsense-ps5-edicao-limitada-marathon-branco-1000051297-3302112",
-      "coupon_code": "CONTROLEZAO",
-      "price": 419.3,
-      "store_name": "KaBuM!",
-      "created_at": "2026-12-10T13:00:31.302572-03:00",
+      "created_at": "2026-12-10T13:04:01.762758-03:00",
       "is_read": false,
       "is_archived": false
     }
