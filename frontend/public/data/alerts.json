@@ -1,6 +1,6 @@
 {
-  "unread_count": 12,
-  "total_active": 12,
+  "unread_count": 13,
+  "total_active": 13,
   "alerts": [
     {
       "id": 1,
@@ -13,7 +13,7 @@
       "coupon_code": "TDP9",
       "price": 4038.9,
       "store_name": "AliExpress Brasil (Parceiro Magalu)",
-      "created_at": "2026-12-11T16:55:26.771783-03:00",
+      "created_at": "2026-12-11T16:58:56.249001-03:00",
       "is_read": false,
       "is_archived": false
     },
@@ -28,7 +28,7 @@
       "coupon_code": "NOVO1",
       "price": 4478.9,
       "store_name": "AliExpress Brasil (Parceiro Magalu)",
-      "created_at": "2026-12-11T16:55:26.771783-03:00",
+      "created_at": "2026-12-11T16:58:56.249001-03:00",
       "is_read": false,
       "is_archived": false
     },
@@ -43,7 +43,7 @@
       "coupon_code": "FXMELIMAIS",
       "price": 286.0,
       "store_name": "Mercado Livre",
-      "created_at": "2026-12-11T16:55:26.771783-03:00",
+      "created_at": "2026-12-11T16:58:56.249001-03:00",
       "is_read": false,
       "is_archived": false
     },
@@ -58,7 +58,7 @@
       "coupon_code": "TDP9",
       "price": 4038.9,
       "store_name": "AliExpress Brasil (Parceiro Magalu)",
-      "created_at": "2026-12-11T16:55:26.771783-03:00",
+      "created_at": "2026-12-11T16:58:56.249001-03:00",
       "is_read": false,
       "is_archived": false
     },
@@ -73,7 +73,7 @@
       "coupon_code": "TDP8",
       "price": 4080.0,
       "store_name": "AliExpress Brasil (Parceiro Magalu)",
-      "created_at": "2026-12-11T16:55:26.771783-03:00",
+      "created_at": "2026-12-11T16:58:56.249001-03:00",
       "is_read": false,
       "is_archived": false
     },
@@ -88,7 +88,7 @@
       "coupon_code": "NOVO1",
       "price": 4478.9,
       "store_name": "AliExpress Brasil (Parceiro Magalu)",
-      "created_at": "2026-12-11T16:55:26.771783-03:00",
+      "created_at": "2026-12-11T16:58:56.249001-03:00",
       "is_read": false,
       "is_archived": false
     },
@@ -103,7 +103,7 @@
       "coupon_code": "FALEIQUEIAAUMENTAR",
       "price": 4559.05,
       "store_name": "KaBuM!",
-      "created_at": "2026-12-11T16:55:26.771783-03:00",
+      "created_at": "2026-12-11T16:58:56.249001-03:00",
       "is_read": false,
       "is_archived": false
     },
@@ -118,7 +118,7 @@
       "coupon_code": "FXMELIMAIS",
       "price": 286.0,
       "store_name": "Mercado Livre",
-      "created_at": "2026-12-11T16:55:26.771783-03:00",
+      "created_at": "2026-12-11T16:58:56.249001-03:00",
       "is_read": false,
       "is_archived": false
     },
@@ -133,7 +133,7 @@
       "coupon_code": "GAMEAWARDS20",
       "price": 292.35,
       "store_name": "Amazon Brasil",
-      "created_at": "2026-12-11T16:55:26.771783-03:00",
+      "created_at": "2026-12-11T16:58:56.249001-03:00",
       "is_read": false,
       "is_archived": false
     },
@@ -148,7 +148,7 @@
       "coupon_code": "GAMEAWARDS20",
       "price": 301.0,
       "store_name": "Amazon Brasil",
-      "created_at": "2026-12-11T16:55:26.771783-03:00",
+      "created_at": "2026-12-11T16:58:56.249001-03:00",
       "is_read": false,
       "is_archived": false
     },
@@ -156,14 +156,14 @@
       "id": 11,
       "type": "COUPON_AVAILABLE",
       "severity": "HIGH",
-      "title": "🎟️ Cupom Black Friday GAMES150FF na Amazon Brasil — R$ 301.25",
-      "message": "Controle Sem Fio Playstation Dualsense – Gray Camouflage saindo por R$ 301.25 usando o cupom GAMES150FF.",
-      "url": "https://www.promobit.com.br/oferta/controle-sem-fio-playstation-dualsense-gray-camouflage-3313206",
-      "offer_url": "https://www.promobit.com.br/oferta/controle-sem-fio-playstation-dualsense-gray-camouflage-3313206",
-      "coupon_code": "GAMES150FF",
-      "price": 301.25,
-      "store_name": "Amazon Brasil",
-      "created_at": "2026-12-11T16:55:26.771783-03:00",
+      "title": "🎟️ Cupom Black Friday FXMELIMAIS na Mercado Livre — R$ 332.00",
+      "message": "Controle Sem Fio Sony Dualsense Hyperpop, Ps5, Rhythm Blue Azul saindo por R$ 332.00 usando o cupom FXMELIMAIS.",
+      "url": "https://www.promobit.com.br/oferta/controle-sem-fio-sony-dualsense-hyperpop-ps5-rhythm-blue-azul-3316104",
+      "offer_url": "https://www.promobit.com.br/oferta/controle-sem-fio-sony-dualsense-hyperpop-ps5-rhythm-blue-azul-3316104",
+      "coupon_code": "FXMELIMAIS",
+      "price": 332.0,
+      "store_name": "Mercado Livre",
+      "created_at": "2026-12-11T16:58:56.249001-03:00",
       "is_read": false,
       "is_archived": false
     },
@@ -178,7 +178,22 @@
       "coupon_code": "TDP3",
       "price": 333.0,
       "store_name": "AliExpress Brasil (Parceiro Magalu)",
-      "created_at": "2026-12-11T16:55:26.771783-03:00",
+      "created_at": "2026-12-11T16:58:56.249001-03:00",
+      "is_read": false,
+      "is_archived": false
+    },
+    {
+      "id": 13,
+      "type": "COUPON_AVAILABLE",
+      "severity": "HIGH",
+      "title": "🎟️ Cupom Black Friday DUALMARA na KaBuM! — R$ 359.00",
+      "message": "Controle Sem Fio DualSense Ps5 Edição Limitada Marathon Branco 1000051297 saindo por R$ 359.00 usando o cupom DUALMARA.",
+      "url": "https://www.promobit.com.br/oferta/controle-sem-fio-dualsense-ps5-edicao-limitada-marathon-branco-1000051297-3316090",
+      "offer_url": "https://www.promobit.com.br/oferta/controle-sem-fio-dualsense-ps5-edicao-limitada-marathon-branco-1000051297-3316090",
+      "coupon_code": "DUALMARA",
+      "price": 359.0,
+      "store_name": "KaBuM!",
+      "created_at": "2026-12-11T16:58:56.249001-03:00",
       "is_read": false,
       "is_archived": false
     }
