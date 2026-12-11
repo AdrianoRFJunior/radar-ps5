@@ -13,7 +13,7 @@
       "coupon_code": "MELHORESPRECOS",
       "price": 3998.0,
       "store_name": "Mercado Livre",
-      "created_at": "2026-12-11T14:31:24.528078-03:00",
+      "created_at": "2026-12-11T14:35:05.102984-03:00",
       "is_read": false,
       "is_archived": false
     },
@@ -21,14 +21,14 @@
       "id": 2,
       "type": "BLACK_FRIDAY_DISC_CHAMPION",
       "severity": "HIGH",
-      "title": "💿 Menor PS5 Com Leitor Agora: R$ 4478.90 na AliExpress Brasil (Parceiro Magalu)",
-      "message": "Console PlayStation 5 Slim com leitor por R$ 4478.90 com cupom NOVO1.",
-      "url": "https://www.promobit.com.br/oferta/console-playstation-5-slim-com-leitor-3314662",
-      "offer_url": "https://www.promobit.com.br/oferta/console-playstation-5-slim-com-leitor-3314662",
-      "coupon_code": "NOVO1",
-      "price": 4478.9,
-      "store_name": "AliExpress Brasil (Parceiro Magalu)",
-      "created_at": "2026-12-11T14:31:24.528078-03:00",
+      "title": "💿 Menor PS5 Com Leitor Agora: R$ 2748.54 na Amazon Brasil",
+      "message": "Seagate Game Drive para consoles PlayStation disco rígido externo de 5 TB - USB 3.2 geração 1, licença oficial (STLV5000100) por R$ 2748.54.",
+      "url": "https://www.amazon.com.br/dp/B0CJG4PHDG",
+      "offer_url": "https://www.amazon.com.br/dp/B0CJG4PHDG",
+      "coupon_code": null,
+      "price": 2748.54,
+      "store_name": "Amazon Brasil",
+      "created_at": "2026-12-11T14:35:05.102984-03:00",
       "is_read": false,
       "is_archived": false
     },
@@ -43,7 +43,7 @@
       "coupon_code": "GAMEAWARDS20",
       "price": 292.35,
       "store_name": "Amazon Brasil",
-      "created_at": "2026-12-11T14:31:24.528078-03:00",
+      "created_at": "2026-12-11T14:35:05.102984-03:00",
       "is_read": false,
       "is_archived": false
     },
@@ -58,7 +58,7 @@
       "coupon_code": "MELHORESPRECOS",
       "price": 3998.0,
       "store_name": "Mercado Livre",
-      "created_at": "2026-12-11T14:31:24.528078-03:00",
+      "created_at": "2026-12-11T14:35:05.102984-03:00",
       "is_read": false,
       "is_archived": false
     },
@@ -73,7 +73,7 @@
       "coupon_code": "NOVO1",
       "price": 4478.9,
       "store_name": "AliExpress Brasil (Parceiro Magalu)",
-      "created_at": "2026-12-11T14:31:24.528078-03:00",
+      "created_at": "2026-12-11T14:35:05.102984-03:00",
       "is_read": false,
       "is_archived": false
     },
@@ -88,7 +88,7 @@
       "coupon_code": "GAMEAWARDS20",
       "price": 292.35,
       "store_name": "Amazon Brasil",
-      "created_at": "2026-12-11T14:31:24.528078-03:00",
+      "created_at": "2026-12-11T14:35:05.102984-03:00",
       "is_read": false,
       "is_archived": false
     },
@@ -103,7 +103,7 @@
       "coupon_code": "GAMEAWARDS20",
       "price": 301.0,
       "store_name": "Amazon Brasil",
-      "created_at": "2026-12-11T14:31:24.528078-03:00",
+      "created_at": "2026-12-11T14:35:05.102984-03:00",
       "is_read": false,
       "is_archived": false
     },
@@ -118,7 +118,7 @@
       "coupon_code": "GAMES150FF",
       "price": 301.25,
       "store_name": "Amazon Brasil",
-      "created_at": "2026-12-11T14:31:24.528078-03:00",
+      "created_at": "2026-12-11T14:35:05.102984-03:00",
       "is_read": false,
       "is_archived": false
     },
@@ -133,7 +133,7 @@
       "coupon_code": "TDP3",
       "price": 333.0,
       "store_name": "AliExpress Brasil (Parceiro Magalu)",
-      "created_at": "2026-12-11T14:31:24.528078-03:00",
+      "created_at": "2026-12-11T14:35:05.102984-03:00",
       "is_read": false,
       "is_archived": false
     }
