@@ -6,7 +6,7 @@
     "interval_minutes": 2,
     "current_interval_minutes": 2,
     "next_run_in_minutes": 2,
-    "last_run_at": "2026-12-11T10:38:14.791251-03:00"
+    "last_run_at": "2026-12-11T10:41:51.549534-03:00"
   },
   "stores_status": [
     {
@@ -14,39 +14,39 @@
       "slug": "promobit",
       "name": "Radar Promobit (Cupons & Relâmpago)",
       "status": "ONLINE",
-      "status_message": "Radar Promobit Black Friday ativo (14 promoções relâmpago e cupons ao vivo).",
+      "status_message": "Radar Promobit Black Friday ativo (15 promoções relâmpago e cupons ao vivo).",
       "connector_type": "PUBLIC_FEED",
       "integration_docs": "Monitora em tempo real promoções relâmpago (RECENTS), destaques Black Friday (TOP_OFFER) e cupons ativos (KaBuM!, Mercado Livre, Amazon, Shopee Oficial, Magalu, AliExpress Brasil) com resolução direta do link.",
       "reputation_score": 94.0,
-      "offers_found": 14,
-      "last_check_at": "2026-12-11T10:38:14.791251-03:00",
-      "last_success_at": "2026-12-11T10:38:14.791251-03:00"
+      "offers_found": 15,
+      "last_check_at": "2026-12-11T10:41:51.549534-03:00",
+      "last_success_at": "2026-12-11T10:41:51.549534-03:00"
     },
     {
       "id": 2,
       "slug": "mercado-livre",
       "name": "Mercado Livre",
       "status": "ONLINE",
-      "status_message": "Mercado Livre consultado ao vivo (2 ofertas verificadas e cupons ativos).",
+      "status_message": "Mercado Livre consultado ao vivo (3 ofertas verificadas e cupons ativos).",
       "connector_type": "PUBLIC_API_AND_VERIFIED_DEALS",
       "integration_docs": "Integra Lojas Oficiais do Mercado Livre via promoções verificadas em tempo real (com cupons Meli+/Black Friday), comparadores Zoom/Buscapé e API Oficial MLB.",
       "reputation_score": 95.0,
-      "offers_found": 2,
-      "last_check_at": "2026-12-11T10:38:14.791251-03:00",
-      "last_success_at": "2026-12-11T10:38:14.791251-03:00"
+      "offers_found": 3,
+      "last_check_at": "2026-12-11T10:41:51.549534-03:00",
+      "last_success_at": "2026-12-11T10:41:51.549534-03:00"
     },
     {
       "id": 3,
       "slug": "amazon-br",
       "name": "Amazon Brasil",
       "status": "ONLINE",
-      "status_message": "Amazon Brasil consultada (45 ofertas ativas com ASIN direto verificado).",
+      "status_message": "Amazon Brasil consultada (41 ofertas ativas com ASIN direto verificado).",
       "connector_type": "OFFICIAL_PAAPI_OR_VERIFIED_FEED",
       "integration_docs": "Consulta catálogo público de Black Friday da Amazon Brasil e barramento de ASINs verificados (/dp/<ASIN>).",
       "reputation_score": 98.0,
-      "offers_found": 45,
-      "last_check_at": "2026-12-11T10:38:14.791251-03:00",
-      "last_success_at": "2026-12-11T10:38:14.791251-03:00"
+      "offers_found": 41,
+      "last_check_at": "2026-12-11T10:41:51.549534-03:00",
+      "last_success_at": "2026-12-11T10:41:51.549534-03:00"
     },
     {
       "id": 4,
@@ -58,8 +58,8 @@
       "integration_docs": "Consulta a API/Catálogo da KaBuM! ordenado pelo menor preço (sort=price), inspeciona o JSON ao vivo dos SKUs prioritários no PIX e cruza cupons ativos de Black Friday.",
       "reputation_score": 96.0,
       "offers_found": 72,
-      "last_check_at": "2026-12-11T10:38:14.791251-03:00",
-      "last_success_at": "2026-12-11T10:38:14.791251-03:00"
+      "last_check_at": "2026-12-11T10:41:51.549534-03:00",
+      "last_success_at": "2026-12-11T10:41:51.549534-03:00"
     },
     {
       "id": 5,
@@ -71,8 +71,8 @@
       "integration_docs": "Consulta páginas públicas da Magazine Luiza + barramentos Zoom/Buscapé com link direto (/p/).",
       "reputation_score": 95.0,
       "offers_found": 14,
-      "last_check_at": "2026-12-11T10:38:14.791251-03:00",
-      "last_success_at": "2026-12-11T10:38:14.791251-03:00"
+      "last_check_at": "2026-12-11T10:41:51.549534-03:00",
+      "last_success_at": "2026-12-11T10:41:51.549534-03:00"
     },
     {
       "id": 6,
@@ -84,8 +84,8 @@
       "integration_docs": "Monitora ofertas verificadas de Lojas Oficiais (Shopee Mall) via barramentos públicos e Promobit.",
       "reputation_score": 92.0,
       "offers_found": 3,
-      "last_check_at": "2026-12-11T10:38:14.791251-03:00",
-      "last_success_at": "2026-12-11T10:38:14.791251-03:00"
+      "last_check_at": "2026-12-11T10:41:51.549534-03:00",
+      "last_success_at": "2026-12-11T10:41:51.549534-03:00"
     },
     {
       "id": 7,
@@ -97,8 +97,8 @@
       "integration_docs": "Conector Fast Shop verifica JSON-LD ao vivo na página do produto e barramento público (/p).",
       "reputation_score": 96.0,
       "offers_found": 1,
-      "last_check_at": "2026-12-11T10:38:14.791251-03:00",
-      "last_success_at": "2026-12-11T10:38:14.791251-03:00"
+      "last_check_at": "2026-12-11T10:41:51.549534-03:00",
+      "last_success_at": "2026-12-11T10:41:51.549534-03:00"
     },
     {
       "id": 8,
@@ -110,8 +110,8 @@
       "integration_docs": "Verifica produtos reais no Carrefour com filtro estrito de título e link direto (/produto/).",
       "reputation_score": 92.0,
       "offers_found": 26,
-      "last_check_at": "2026-12-11T10:38:14.791251-03:00",
-      "last_success_at": "2026-12-11T10:38:14.791251-03:00"
+      "last_check_at": "2026-12-11T10:41:51.549534-03:00",
+      "last_success_at": "2026-12-11T10:41:51.549534-03:00"
     },
     {
       "id": 9,
@@ -123,8 +123,8 @@
       "integration_docs": "Consulta direta ao catálogo público Magento SSR da Havan (produtos 100% novos nacionais).",
       "reputation_score": 93.0,
       "offers_found": 12,
-      "last_check_at": "2026-12-11T10:38:14.791251-03:00",
-      "last_success_at": "2026-12-11T10:38:14.791251-03:00"
+      "last_check_at": "2026-12-11T10:41:51.549534-03:00",
+      "last_success_at": "2026-12-11T10:41:51.549534-03:00"
     },
     {
       "id": 10,
@@ -136,8 +136,8 @@
       "integration_docs": "Consulta direta ao catálogo público da Kalunga (revendedora oficial Sony Brasil).",
       "reputation_score": 94.0,
       "offers_found": 7,
-      "last_check_at": "2026-12-11T10:38:14.791251-03:00",
-      "last_success_at": "2026-12-11T10:38:14.791251-03:00"
+      "last_check_at": "2026-12-11T10:41:51.549534-03:00",
+      "last_success_at": "2026-12-11T10:41:51.549534-03:00"
     },
     {
       "id": 11,
@@ -149,8 +149,8 @@
       "integration_docs": "Consulta a API REST pública VTEX (/api/catalog_system/pub/products/search/) em paralelo nas redes Bemol, Lojas Benoit, Angeloni, iByte, Fujioka, Webcontinental e Lojas Solar com validação de estoque real.",
       "reputation_score": 93.0,
       "offers_found": 24,
-      "last_check_at": "2026-12-11T10:38:14.791251-03:00",
-      "last_success_at": "2026-12-11T10:38:14.791251-03:00"
+      "last_check_at": "2026-12-11T10:41:51.549534-03:00",
+      "last_success_at": "2026-12-11T10:41:51.549534-03:00"
     },
     {
       "id": 12,
@@ -162,7 +162,7 @@
       "integration_docs": "Consulta barramento duplo Zoom + Buscapé + Promobit para ofertas oficiais Casas Bahia.",
       "reputation_score": 91.0,
       "offers_found": 0,
-      "last_check_at": "2026-12-11T10:38:14.791251-03:00",
+      "last_check_at": "2026-12-11T10:41:51.549534-03:00",
       "last_success_at": null
     },
     {
@@ -175,7 +175,7 @@
       "integration_docs": "Consulta barramento duplo Zoom + Buscapé + Promobit para ofertas oficiais Ponto.",
       "reputation_score": 91.0,
       "offers_found": 0,
-      "last_check_at": "2026-12-11T10:38:14.791251-03:00",
+      "last_check_at": "2026-12-11T10:41:51.549534-03:00",
       "last_success_at": null
     },
     {
@@ -188,7 +188,7 @@
       "integration_docs": "Consulta ofertas verificadas da Americanas via Zoom + Buscapé + Promobit.",
       "reputation_score": 90.0,
       "offers_found": 0,
-      "last_check_at": "2026-12-11T10:38:14.791251-03:00",
+      "last_check_at": "2026-12-11T10:41:51.549534-03:00",
       "last_success_at": null
     },
     {
@@ -201,8 +201,8 @@
       "integration_docs": "Monitora Extra, Submarino, Girafa, Webfones e Nagem via barramentos duplos Zoom + Buscapé.",
       "reputation_score": 91.0,
       "offers_found": 0,
-      "last_check_at": "2026-12-11T10:38:14.791251-03:00",
-      "last_success_at": "2026-12-11T10:38:14.791251-03:00"
+      "last_check_at": "2026-12-11T10:41:51.549534-03:00",
+      "last_success_at": "2026-12-11T10:41:51.549534-03:00"
     }
   ],
   "logs": [
@@ -210,34 +210,34 @@
       "id": 1,
       "store_name": "Radar Promobit (Cupons & Relâmpago)",
       "status": "ONLINE",
-      "offers_found": 14,
-      "offers_updated": 14,
+      "offers_found": 15,
+      "offers_updated": 15,
       "error_message": null,
       "duration_ms": 0,
-      "started_at": "2026-12-11T10:38:14.791251-03:00",
-      "finished_at": "2026-12-11T10:38:34.746783-03:00"
+      "started_at": "2026-12-11T10:41:51.549534-03:00",
+      "finished_at": "2026-12-11T10:42:13.886645-03:00"
     },
     {
       "id": 2,
       "store_name": "Mercado Livre",
       "status": "ONLINE",
-      "offers_found": 2,
-      "offers_updated": 2,
+      "offers_found": 3,
+      "offers_updated": 3,
       "error_message": null,
       "duration_ms": 0,
-      "started_at": "2026-12-11T10:38:14.791251-03:00",
-      "finished_at": "2026-12-11T10:38:34.747781-03:00"
+      "started_at": "2026-12-11T10:41:51.549534-03:00",
+      "finished_at": "2026-12-11T10:42:13.887644-03:00"
     },
     {
       "id": 3,
       "store_name": "Amazon Brasil",
       "status": "ONLINE",
-      "offers_found": 45,
-      "offers_updated": 45,
+      "offers_found": 41,
+      "offers_updated": 41,
       "error_message": null,
-      "duration_ms": 9535,
-      "started_at": "2026-12-11T10:38:14.791251-03:00",
-      "finished_at": "2026-12-11T10:38:34.747781-03:00"
+      "duration_ms": 10534,
+      "started_at": "2026-12-11T10:41:51.549534-03:00",
+      "finished_at": "2026-12-11T10:42:13.887644-03:00"
     },
     {
       "id": 4,
@@ -246,9 +246,9 @@
       "offers_found": 72,
       "offers_updated": 72,
       "error_message": null,
-      "duration_ms": 8952,
-      "started_at": "2026-12-11T10:38:14.791251-03:00",
-      "finished_at": "2026-12-11T10:38:34.751779-03:00"
+      "duration_ms": 10009,
+      "started_at": "2026-12-11T10:41:51.549534-03:00",
+      "finished_at": "2026-12-11T10:42:13.888644-03:00"
     },
     {
       "id": 5,
@@ -257,9 +257,9 @@
       "offers_found": 14,
       "offers_updated": 14,
       "error_message": null,
-      "duration_ms": 4396,
-      "started_at": "2026-12-11T10:38:14.791251-03:00",
-      "finished_at": "2026-12-11T10:38:34.753776-03:00"
+      "duration_ms": 6136,
+      "started_at": "2026-12-11T10:41:51.549534-03:00",
+      "finished_at": "2026-12-11T10:42:13.890641-03:00"
     },
     {
       "id": 6,
@@ -269,8 +269,8 @@
       "offers_updated": 3,
       "error_message": null,
       "duration_ms": 0,
-      "started_at": "2026-12-11T10:38:14.791251-03:00",
-      "finished_at": "2026-12-11T10:38:34.753776-03:00"
+      "started_at": "2026-12-11T10:41:51.549534-03:00",
+      "finished_at": "2026-12-11T10:42:13.890641-03:00"
     },
     {
       "id": 7,
@@ -279,9 +279,9 @@
       "offers_found": 1,
       "offers_updated": 1,
       "error_message": null,
-      "duration_ms": 5447,
-      "started_at": "2026-12-11T10:38:14.791251-03:00",
-      "finished_at": "2026-12-11T10:38:34.753776-03:00"
+      "duration_ms": 6775,
+      "started_at": "2026-12-11T10:41:51.549534-03:00",
+      "finished_at": "2026-12-11T10:42:13.890641-03:00"
     },
     {
       "id": 8,
@@ -290,9 +290,9 @@
       "offers_found": 26,
       "offers_updated": 26,
       "error_message": null,
-      "duration_ms": 5224,
-      "started_at": "2026-12-11T10:38:14.791251-03:00",
-      "finished_at": "2026-12-11T10:38:34.753776-03:00"
+      "duration_ms": 6508,
+      "started_at": "2026-12-11T10:41:51.549534-03:00",
+      "finished_at": "2026-12-11T10:42:13.890641-03:00"
     },
     {
       "id": 9,
@@ -301,9 +301,9 @@
       "offers_found": 12,
       "offers_updated": 12,
       "error_message": null,
-      "duration_ms": 3470,
-      "started_at": "2026-12-11T10:38:14.791251-03:00",
-      "finished_at": "2026-12-11T10:38:34.754775-03:00"
+      "duration_ms": 4202,
+      "started_at": "2026-12-11T10:41:51.549534-03:00",
+      "finished_at": "2026-12-11T10:42:13.891640-03:00"
     },
     {
       "id": 10,
@@ -312,9 +312,9 @@
       "offers_found": 7,
       "offers_updated": 7,
       "error_message": null,
-      "duration_ms": 3597,
-      "started_at": "2026-12-11T10:38:14.791251-03:00",
-      "finished_at": "2026-12-11T10:38:34.755775-03:00"
+      "duration_ms": 3968,
+      "started_at": "2026-12-11T10:41:51.549534-03:00",
+      "finished_at": "2026-12-11T10:42:13.891640-03:00"
     },
     {
       "id": 11,
@@ -323,9 +323,9 @@
       "offers_found": 24,
       "offers_updated": 24,
       "error_message": null,
-      "duration_ms": 5383,
-      "started_at": "2026-12-11T10:38:14.791251-03:00",
-      "finished_at": "2026-12-11T10:38:34.755775-03:00"
+      "duration_ms": 6062,
+      "started_at": "2026-12-11T10:41:51.549534-03:00",
+      "finished_at": "2026-12-11T10:42:13.891640-03:00"
     },
     {
       "id": 12,
@@ -335,8 +335,8 @@
       "offers_updated": 0,
       "error_message": "Protegido por WAF Akamai na busca direta; monitorando via comparadores oficiais.",
       "duration_ms": 0,
-      "started_at": "2026-12-11T10:38:14.791251-03:00",
-      "finished_at": "2026-12-11T10:38:34.755775-03:00"
+      "started_at": "2026-12-11T10:41:51.549534-03:00",
+      "finished_at": "2026-12-11T10:42:13.892639-03:00"
     },
     {
       "id": 13,
@@ -346,8 +346,8 @@
       "offers_updated": 0,
       "error_message": "Protegido por WAF Akamai na busca direta; monitorando via comparadores oficiais.",
       "duration_ms": 0,
-      "started_at": "2026-12-11T10:38:14.791251-03:00",
-      "finished_at": "2026-12-11T10:38:34.755775-03:00"
+      "started_at": "2026-12-11T10:41:51.549534-03:00",
+      "finished_at": "2026-12-11T10:42:13.892639-03:00"
     },
     {
       "id": 14,
@@ -357,8 +357,8 @@
       "offers_updated": 0,
       "error_message": "Nenhuma oferta ativa da Americanas exposta no feed público neste momento.",
       "duration_ms": 0,
-      "started_at": "2026-12-11T10:38:14.791251-03:00",
-      "finished_at": "2026-12-11T10:38:34.755775-03:00"
+      "started_at": "2026-12-11T10:41:51.549534-03:00",
+      "finished_at": "2026-12-11T10:42:13.892639-03:00"
     },
     {
       "id": 15,
@@ -368,8 +368,8 @@
       "offers_updated": 0,
       "error_message": null,
       "duration_ms": 0,
-      "started_at": "2026-12-11T10:38:14.791251-03:00",
-      "finished_at": "2026-12-11T10:38:34.755775-03:00"
+      "started_at": "2026-12-11T10:41:51.549534-03:00",
+      "finished_at": "2026-12-11T10:42:13.892639-03:00"
     }
   ]
 }
