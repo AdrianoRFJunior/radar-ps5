@@ -1,6 +1,6 @@
 {
-  "unread_count": 7,
-  "total_active": 7,
+  "unread_count": 8,
+  "total_active": 8,
   "alerts": [
     {
       "id": 1,
@@ -13,7 +13,7 @@
       "coupon_code": null,
       "price": 4099.0,
       "store_name": "Carrefour",
-      "created_at": "2026-12-11T11:16:52.552936-03:00",
+      "created_at": "2026-12-11T11:20:23.325498-03:00",
       "is_read": false,
       "is_archived": false
     },
@@ -21,14 +21,14 @@
       "id": 2,
       "type": "BLACK_FRIDAY_DISC_CHAMPION",
       "severity": "HIGH",
-      "title": "💿 Menor PS5 Com Leitor Agora: R$ 4760.00 na Webcontinental",
-      "message": "Playstation 5 So00010 825gb Controle Sem Fio Fc 24 Ea Sports Sony Branco por R$ 4760.00.",
-      "url": "https://www.webcontinental.com.br/playstation-5-so00010-825gb-controle-sem-fio-fc-24-ea-sports-sony-branco-003082002443/p",
-      "offer_url": "https://www.webcontinental.com.br/playstation-5-so00010-825gb-controle-sem-fio-fc-24-ea-sports-sony-branco-003082002443/p",
-      "coupon_code": null,
-      "price": 4760.0,
-      "store_name": "Webcontinental",
-      "created_at": "2026-12-11T11:16:52.552936-03:00",
+      "title": "💿 Menor PS5 Com Leitor Agora: R$ 4478.90 na AliExpress Brasil (Parceiro Magalu)",
+      "message": "Console PlayStation 5 Slim com leitor por R$ 4478.90 com cupom NOVO1.",
+      "url": "https://www.promobit.com.br/oferta/console-playstation-5-slim-com-leitor-3314662",
+      "offer_url": "https://www.promobit.com.br/oferta/console-playstation-5-slim-com-leitor-3314662",
+      "coupon_code": "NOVO1",
+      "price": 4478.9,
+      "store_name": "AliExpress Brasil (Parceiro Magalu)",
+      "created_at": "2026-12-11T11:20:23.325498-03:00",
       "is_read": false,
       "is_archived": false
     },
@@ -43,12 +43,27 @@
       "coupon_code": "GAMEAWARDS20",
       "price": 292.35,
       "store_name": "Amazon Brasil",
-      "created_at": "2026-12-11T11:16:52.552936-03:00",
+      "created_at": "2026-12-11T11:20:23.325498-03:00",
       "is_read": false,
       "is_archived": false
     },
     {
       "id": 4,
+      "type": "COUPON_AVAILABLE",
+      "severity": "HIGH",
+      "title": "🎟️ Cupom Black Friday NOVO1 na AliExpress Brasil (Parceiro Magalu) — R$ 4478.90",
+      "message": "Console PlayStation 5 Slim com leitor saindo por R$ 4478.90 usando o cupom NOVO1.",
+      "url": "https://www.promobit.com.br/oferta/console-playstation-5-slim-com-leitor-3314662",
+      "offer_url": "https://www.promobit.com.br/oferta/console-playstation-5-slim-com-leitor-3314662",
+      "coupon_code": "NOVO1",
+      "price": 4478.9,
+      "store_name": "AliExpress Brasil (Parceiro Magalu)",
+      "created_at": "2026-12-11T11:20:23.325498-03:00",
+      "is_read": false,
+      "is_archived": false
+    },
+    {
+      "id": 5,
       "type": "COUPON_AVAILABLE",
       "severity": "HIGH",
       "title": "🎟️ Cupom Black Friday GAMEAWARDS20 na Amazon Brasil — R$ 292.35",
@@ -58,12 +73,12 @@
       "coupon_code": "GAMEAWARDS20",
       "price": 292.35,
       "store_name": "Amazon Brasil",
-      "created_at": "2026-12-11T11:16:52.552936-03:00",
+      "created_at": "2026-12-11T11:20:23.325498-03:00",
       "is_read": false,
       "is_archived": false
     },
     {
-      "id": 5,
+      "id": 6,
       "type": "COUPON_AVAILABLE",
       "severity": "HIGH",
       "title": "🎟️ Cupom Black Friday GAMEAWARDS20 na Amazon Brasil — R$ 301.00",
@@ -73,12 +88,12 @@
       "coupon_code": "GAMEAWARDS20",
       "price": 301.0,
       "store_name": "Amazon Brasil",
-      "created_at": "2026-12-11T11:16:52.552936-03:00",
+      "created_at": "2026-12-11T11:20:23.325498-03:00",
       "is_read": false,
       "is_archived": false
     },
     {
-      "id": 6,
+      "id": 7,
       "type": "COUPON_AVAILABLE",
       "severity": "HIGH",
       "title": "🎟️ Cupom Black Friday GAMES150FF na Amazon Brasil — R$ 301.25",
@@ -88,12 +103,12 @@
       "coupon_code": "GAMES150FF",
       "price": 301.25,
       "store_name": "Amazon Brasil",
-      "created_at": "2026-12-11T11:16:52.552936-03:00",
+      "created_at": "2026-12-11T11:20:23.325498-03:00",
       "is_read": false,
       "is_archived": false
     },
     {
-      "id": 7,
+      "id": 8,
       "type": "COUPON_AVAILABLE",
       "severity": "HIGH",
       "title": "🎟️ Cupom Black Friday TDP3 na AliExpress Brasil (Parceiro Magalu) — R$ 329.26",
@@ -103,7 +118,7 @@
       "coupon_code": "TDP3",
       "price": 329.26,
       "store_name": "AliExpress Brasil (Parceiro Magalu)",
-      "created_at": "2026-12-11T11:16:52.552936-03:00",
+      "created_at": "2026-12-11T11:20:23.325498-03:00",
       "is_read": false,
       "is_archived": false
     }
