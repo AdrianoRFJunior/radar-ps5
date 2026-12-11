@@ -1,6 +1,6 @@
 {
-  "unread_count": 7,
-  "total_active": 7,
+  "unread_count": 8,
+  "total_active": 8,
   "alerts": [
     {
       "id": 1,
@@ -13,7 +13,7 @@
       "coupon_code": null,
       "price": 4099.0,
       "store_name": "Carrefour",
-      "created_at": "2026-12-11T10:55:53.313793-03:00",
+      "created_at": "2026-12-11T10:59:24.288972-03:00",
       "is_read": false,
       "is_archived": false
     },
@@ -28,7 +28,7 @@
       "coupon_code": null,
       "price": 4760.0,
       "store_name": "Webcontinental",
-      "created_at": "2026-12-11T10:55:53.313793-03:00",
+      "created_at": "2026-12-11T10:59:24.288972-03:00",
       "is_read": false,
       "is_archived": false
     },
@@ -43,7 +43,7 @@
       "coupon_code": "GAMEAWARDS20",
       "price": 280.0,
       "store_name": "Amazon Brasil",
-      "created_at": "2026-12-11T10:55:53.313793-03:00",
+      "created_at": "2026-12-11T10:59:24.288972-03:00",
       "is_read": false,
       "is_archived": false
     },
@@ -58,7 +58,7 @@
       "coupon_code": "GAMEAWARDS20",
       "price": 280.0,
       "store_name": "Amazon Brasil",
-      "created_at": "2026-12-11T10:55:53.313793-03:00",
+      "created_at": "2026-12-11T10:59:24.288972-03:00",
       "is_read": false,
       "is_archived": false
     },
@@ -73,7 +73,7 @@
       "coupon_code": "GAMEAWARDS20",
       "price": 292.35,
       "store_name": "Amazon Brasil",
-      "created_at": "2026-12-11T10:55:53.313793-03:00",
+      "created_at": "2026-12-11T10:59:24.288972-03:00",
       "is_read": false,
       "is_archived": false
     },
@@ -88,7 +88,7 @@
       "coupon_code": "GAMEAWARDS20",
       "price": 301.0,
       "store_name": "Amazon Brasil",
-      "created_at": "2026-12-11T10:55:53.313793-03:00",
+      "created_at": "2026-12-11T10:59:24.288972-03:00",
       "is_read": false,
       "is_archived": false
     },
@@ -103,7 +103,22 @@
       "coupon_code": "GAMES150FF",
       "price": 301.25,
       "store_name": "Amazon Brasil",
-      "created_at": "2026-12-11T10:55:53.313793-03:00",
+      "created_at": "2026-12-11T10:59:24.288972-03:00",
+      "is_read": false,
+      "is_archived": false
+    },
+    {
+      "id": 8,
+      "type": "COUPON_AVAILABLE",
+      "severity": "HIGH",
+      "title": "🎟️ Cupom Black Friday TDP3 na AliExpress Brasil (Parceiro Magalu) — R$ 329.26",
+      "message": "Controle PS5 e para PC sem Fio DualSense Sony Camuflado Cinza saindo por R$ 329.26 usando o cupom TDP3.",
+      "url": "https://www.promobit.com.br/oferta/controle-ps5-e-para-pc-sem-fio-dualsense-sony-camuflado-cinza-3310289",
+      "offer_url": "https://www.promobit.com.br/oferta/controle-ps5-e-para-pc-sem-fio-dualsense-sony-camuflado-cinza-3310289",
+      "coupon_code": "TDP3",
+      "price": 329.26,
+      "store_name": "AliExpress Brasil (Parceiro Magalu)",
+      "created_at": "2026-12-11T10:59:24.288972-03:00",
       "is_read": false,
       "is_archived": false
     }
