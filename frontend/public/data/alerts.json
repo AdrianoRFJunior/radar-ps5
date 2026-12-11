@@ -1,6 +1,6 @@
 {
-  "unread_count": 8,
-  "total_active": 8,
+  "unread_count": 7,
+  "total_active": 7,
   "alerts": [
     {
       "id": 1,
@@ -13,7 +13,7 @@
       "coupon_code": null,
       "price": 4099.0,
       "store_name": "Carrefour",
-      "created_at": "2026-12-11T11:02:53.092339-03:00",
+      "created_at": "2026-12-11T11:06:21.247117-03:00",
       "is_read": false,
       "is_archived": false
     },
@@ -28,7 +28,7 @@
       "coupon_code": null,
       "price": 4760.0,
       "store_name": "Webcontinental",
-      "created_at": "2026-12-11T11:02:53.092339-03:00",
+      "created_at": "2026-12-11T11:06:21.247117-03:00",
       "is_read": false,
       "is_archived": false
     },
@@ -36,34 +36,19 @@
       "id": 3,
       "type": "NEW_LOWEST_PRICE",
       "severity": "HIGH",
-      "title": "🎮 Menor DualSense Oficial: R$ 280.00 na Amazon Brasil",
-      "message": "Controle Sony Dualsense DualSense para PS5, PC, Mobile Midnight Black na Amazon Brasil por R$ 280.00.",
-      "url": "https://www.promobit.com.br/oferta/controle-sony-dualsense-dualsense-para-ps5-pc-mobile-midnight-black-3313163",
-      "offer_url": "https://www.promobit.com.br/oferta/controle-sony-dualsense-dualsense-para-ps5-pc-mobile-midnight-black-3313163",
+      "title": "🎮 Menor DualSense Oficial: R$ 292.35 na Amazon Brasil",
+      "message": "Controle sem fio PlayStation DualSense Gray Camouflage na Amazon Brasil por R$ 292.35.",
+      "url": "https://www.promobit.com.br/oferta/controle-sem-fio-playstation-dualsense-gray-camouflage-3313307",
+      "offer_url": "https://www.promobit.com.br/oferta/controle-sem-fio-playstation-dualsense-gray-camouflage-3313307",
       "coupon_code": "GAMEAWARDS20",
-      "price": 280.0,
+      "price": 292.35,
       "store_name": "Amazon Brasil",
-      "created_at": "2026-12-11T11:02:53.092339-03:00",
+      "created_at": "2026-12-11T11:06:21.247117-03:00",
       "is_read": false,
       "is_archived": false
     },
     {
       "id": 4,
-      "type": "COUPON_AVAILABLE",
-      "severity": "HIGH",
-      "title": "🎟️ Cupom Black Friday GAMEAWARDS20 na Amazon Brasil — R$ 280.00",
-      "message": "Controle Sony Dualsense DualSense para PS5, PC, Mobile Midnight Black saindo por R$ 280.00 usando o cupom GAMEAWARDS20.",
-      "url": "https://www.promobit.com.br/oferta/controle-sony-dualsense-dualsense-para-ps5-pc-mobile-midnight-black-3313163",
-      "offer_url": "https://www.promobit.com.br/oferta/controle-sony-dualsense-dualsense-para-ps5-pc-mobile-midnight-black-3313163",
-      "coupon_code": "GAMEAWARDS20",
-      "price": 280.0,
-      "store_name": "Amazon Brasil",
-      "created_at": "2026-12-11T11:02:53.092339-03:00",
-      "is_read": false,
-      "is_archived": false
-    },
-    {
-      "id": 5,
       "type": "COUPON_AVAILABLE",
       "severity": "HIGH",
       "title": "🎟️ Cupom Black Friday GAMEAWARDS20 na Amazon Brasil — R$ 292.35",
@@ -73,12 +58,12 @@
       "coupon_code": "GAMEAWARDS20",
       "price": 292.35,
       "store_name": "Amazon Brasil",
-      "created_at": "2026-12-11T11:02:53.092339-03:00",
+      "created_at": "2026-12-11T11:06:21.247117-03:00",
       "is_read": false,
       "is_archived": false
     },
     {
-      "id": 6,
+      "id": 5,
       "type": "COUPON_AVAILABLE",
       "severity": "HIGH",
       "title": "🎟️ Cupom Black Friday GAMEAWARDS20 na Amazon Brasil — R$ 301.00",
@@ -88,12 +73,12 @@
       "coupon_code": "GAMEAWARDS20",
       "price": 301.0,
       "store_name": "Amazon Brasil",
-      "created_at": "2026-12-11T11:02:53.092339-03:00",
+      "created_at": "2026-12-11T11:06:21.247117-03:00",
       "is_read": false,
       "is_archived": false
     },
     {
-      "id": 7,
+      "id": 6,
       "type": "COUPON_AVAILABLE",
       "severity": "HIGH",
       "title": "🎟️ Cupom Black Friday GAMES150FF na Amazon Brasil — R$ 301.25",
@@ -103,12 +88,12 @@
       "coupon_code": "GAMES150FF",
       "price": 301.25,
       "store_name": "Amazon Brasil",
-      "created_at": "2026-12-11T11:02:53.092339-03:00",
+      "created_at": "2026-12-11T11:06:21.247117-03:00",
       "is_read": false,
       "is_archived": false
     },
     {
-      "id": 8,
+      "id": 7,
       "type": "COUPON_AVAILABLE",
       "severity": "HIGH",
       "title": "🎟️ Cupom Black Friday TDP3 na AliExpress Brasil (Parceiro Magalu) — R$ 329.26",
@@ -118,7 +103,7 @@
       "coupon_code": "TDP3",
       "price": 329.26,
       "store_name": "AliExpress Brasil (Parceiro Magalu)",
-      "created_at": "2026-12-11T11:02:53.092339-03:00",
+      "created_at": "2026-12-11T11:06:21.247117-03:00",
       "is_read": false,
       "is_archived": false
     }
