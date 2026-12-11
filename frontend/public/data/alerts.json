@@ -13,7 +13,7 @@
       "coupon_code": null,
       "price": 4099.0,
       "store_name": "Carrefour",
-      "created_at": "2026-12-11T13:36:32.977918-03:00",
+      "created_at": "2026-12-11T13:40:01.362854-03:00",
       "is_read": false,
       "is_archived": false
     },
@@ -28,7 +28,7 @@
       "coupon_code": "NOVO1",
       "price": 4478.9,
       "store_name": "AliExpress Brasil (Parceiro Magalu)",
-      "created_at": "2026-12-11T13:36:32.977918-03:00",
+      "created_at": "2026-12-11T13:40:01.362854-03:00",
       "is_read": false,
       "is_archived": false
     },
@@ -43,7 +43,7 @@
       "coupon_code": "GAMEAWARDS20",
       "price": 292.35,
       "store_name": "Amazon Brasil",
-      "created_at": "2026-12-11T13:36:32.977918-03:00",
+      "created_at": "2026-12-11T13:40:01.362854-03:00",
       "is_read": false,
       "is_archived": false
     },
@@ -58,7 +58,7 @@
       "coupon_code": "NOVO1",
       "price": 4478.9,
       "store_name": "AliExpress Brasil (Parceiro Magalu)",
-      "created_at": "2026-12-11T13:36:32.977918-03:00",
+      "created_at": "2026-12-11T13:40:01.362854-03:00",
       "is_read": false,
       "is_archived": false
     },
@@ -73,7 +73,7 @@
       "coupon_code": "GAMEAWARDS20",
       "price": 292.35,
       "store_name": "Amazon Brasil",
-      "created_at": "2026-12-11T13:36:32.977918-03:00",
+      "created_at": "2026-12-11T13:40:01.362854-03:00",
       "is_read": false,
       "is_archived": false
     },
@@ -88,7 +88,7 @@
       "coupon_code": "GAMEAWARDS20",
       "price": 301.0,
       "store_name": "Amazon Brasil",
-      "created_at": "2026-12-11T13:36:32.977918-03:00",
+      "created_at": "2026-12-11T13:40:01.362854-03:00",
       "is_read": false,
       "is_archived": false
     },
@@ -103,7 +103,7 @@
       "coupon_code": "GAMES150FF",
       "price": 301.25,
       "store_name": "Amazon Brasil",
-      "created_at": "2026-12-11T13:36:32.977918-03:00",
+      "created_at": "2026-12-11T13:40:01.362854-03:00",
       "is_read": false,
       "is_archived": false
     },
@@ -118,7 +118,7 @@
       "coupon_code": "TDP3",
       "price": 329.26,
       "store_name": "AliExpress Brasil (Parceiro Magalu)",
-      "created_at": "2026-12-11T13:36:32.977918-03:00",
+      "created_at": "2026-12-11T13:40:01.362854-03:00",
       "is_read": false,
       "is_archived": false
     },
@@ -133,7 +133,7 @@
       "coupon_code": "TDP3",
       "price": 333.0,
       "store_name": "AliExpress Brasil (Parceiro Magalu)",
-      "created_at": "2026-12-11T13:36:32.977918-03:00",
+      "created_at": "2026-12-11T13:40:01.362854-03:00",
       "is_read": false,
       "is_archived": false
     }
