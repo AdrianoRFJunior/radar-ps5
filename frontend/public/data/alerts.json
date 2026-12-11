@@ -1,6 +1,6 @@
 {
-  "unread_count": 9,
-  "total_active": 9,
+  "unread_count": 8,
+  "total_active": 8,
   "alerts": [
     {
       "id": 1,
@@ -13,7 +13,7 @@
       "coupon_code": null,
       "price": 4099.0,
       "store_name": "Carrefour",
-      "created_at": "2026-12-11T09:48:58.796531-03:00",
+      "created_at": "2026-12-11T09:52:37.167596-03:00",
       "is_read": false,
       "is_archived": false
     },
@@ -28,7 +28,7 @@
       "coupon_code": null,
       "price": 4742.07,
       "store_name": "KaBuM!",
-      "created_at": "2026-12-11T09:48:58.796531-03:00",
+      "created_at": "2026-12-11T09:52:37.167596-03:00",
       "is_read": false,
       "is_archived": false
     },
@@ -43,7 +43,7 @@
       "coupon_code": "GAMEAWARDS20",
       "price": 280.0,
       "store_name": "Amazon Brasil",
-      "created_at": "2026-12-11T09:48:58.796531-03:00",
+      "created_at": "2026-12-11T09:52:37.167596-03:00",
       "is_read": false,
       "is_archived": false
     },
@@ -58,7 +58,7 @@
       "coupon_code": "GAMEAWARDS20",
       "price": 280.0,
       "store_name": "Amazon Brasil",
-      "created_at": "2026-12-11T09:48:58.796531-03:00",
+      "created_at": "2026-12-11T09:52:37.167596-03:00",
       "is_read": false,
       "is_archived": false
     },
@@ -73,7 +73,7 @@
       "coupon_code": "GAMEAWARDS20",
       "price": 292.35,
       "store_name": "Amazon Brasil",
-      "created_at": "2026-12-11T09:48:58.796531-03:00",
+      "created_at": "2026-12-11T09:52:37.167596-03:00",
       "is_read": false,
       "is_archived": false
     },
@@ -88,7 +88,7 @@
       "coupon_code": "GAMEAWARDS20",
       "price": 301.0,
       "store_name": "Amazon Brasil",
-      "created_at": "2026-12-11T09:48:58.796531-03:00",
+      "created_at": "2026-12-11T09:52:37.167596-03:00",
       "is_read": false,
       "is_archived": false
     },
@@ -103,27 +103,12 @@
       "coupon_code": "GAMES150FF",
       "price": 301.25,
       "store_name": "Amazon Brasil",
-      "created_at": "2026-12-11T09:48:58.796531-03:00",
+      "created_at": "2026-12-11T09:52:37.167596-03:00",
       "is_read": false,
       "is_archived": false
     },
     {
       "id": 8,
-      "type": "COUPON_AVAILABLE",
-      "severity": "HIGH",
-      "title": "🎟️ Cupom Black Friday MELILCMAIS na Mercado Livre — R$ 338.00",
-      "message": "Controle Joystick Sem Fio Sony Playstation 5 Midnight Black Preto saindo por R$ 338.00 usando o cupom MELILCMAIS.",
-      "url": "https://www.promobit.com.br/oferta/controle-joystick-sem-fio-sony-playstation-5-midnight-black-preto-3313529",
-      "offer_url": "https://www.promobit.com.br/oferta/controle-joystick-sem-fio-sony-playstation-5-midnight-black-preto-3313529",
-      "coupon_code": "MELILCMAIS",
-      "price": 338.0,
-      "store_name": "Mercado Livre",
-      "created_at": "2026-12-11T09:48:58.796531-03:00",
-      "is_read": false,
-      "is_archived": false
-    },
-    {
-      "id": 9,
       "type": "COUPON_AVAILABLE",
       "severity": "HIGH",
       "title": "🎟️ Cupom Black Friday TECHMELIHJ na Mercado Livre — R$ 363.69",
@@ -133,7 +118,7 @@
       "coupon_code": "TECHMELIHJ",
       "price": 363.69,
       "store_name": "Mercado Livre",
-      "created_at": "2026-12-11T09:48:58.796531-03:00",
+      "created_at": "2026-12-11T09:52:37.167596-03:00",
       "is_read": false,
       "is_archived": false
     }
