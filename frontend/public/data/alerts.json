@@ -13,7 +13,7 @@
       "coupon_code": null,
       "price": 4099.0,
       "store_name": "Carrefour",
-      "created_at": "2026-12-11T10:23:56.873336-03:00",
+      "created_at": "2026-12-11T10:27:24.946909-03:00",
       "is_read": false,
       "is_archived": false
     },
@@ -21,14 +21,14 @@
       "id": 2,
       "type": "BLACK_FRIDAY_DISC_CHAMPION",
       "severity": "HIGH",
-      "title": "💿 Menor PS5 Com Leitor Agora: R$ 4742.07 na KaBuM!",
-      "message": "Console PlayStation 5 Sony, SSD 1TB, Leitor de Discos, Controle DualSense, Astro's Playroom, Branco - 1000049892 por R$ 4742.07.",
-      "url": "https://www.kabum.com.br/produto/1049973",
-      "offer_url": "https://www.kabum.com.br/produto/1049973",
+      "title": "💿 Menor PS5 Com Leitor Agora: R$ 4760.00 na Webcontinental",
+      "message": "Playstation 5 So00010 825gb Controle Sem Fio Fc 24 Ea Sports Sony Branco por R$ 4760.00.",
+      "url": "https://www.webcontinental.com.br/playstation-5-so00010-825gb-controle-sem-fio-fc-24-ea-sports-sony-branco-003082002443/p",
+      "offer_url": "https://www.webcontinental.com.br/playstation-5-so00010-825gb-controle-sem-fio-fc-24-ea-sports-sony-branco-003082002443/p",
       "coupon_code": null,
-      "price": 4742.07,
-      "store_name": "KaBuM!",
-      "created_at": "2026-12-11T10:23:56.873336-03:00",
+      "price": 4760.0,
+      "store_name": "Webcontinental",
+      "created_at": "2026-12-11T10:27:24.946909-03:00",
       "is_read": false,
       "is_archived": false
     },
@@ -43,7 +43,7 @@
       "coupon_code": "GAMEAWARDS20",
       "price": 280.0,
       "store_name": "Amazon Brasil",
-      "created_at": "2026-12-11T10:23:56.873336-03:00",
+      "created_at": "2026-12-11T10:27:24.946909-03:00",
       "is_read": false,
       "is_archived": false
     },
@@ -58,7 +58,7 @@
       "coupon_code": "GAMEAWARDS20",
       "price": 280.0,
       "store_name": "Amazon Brasil",
-      "created_at": "2026-12-11T10:23:56.873336-03:00",
+      "created_at": "2026-12-11T10:27:24.946909-03:00",
       "is_read": false,
       "is_archived": false
     },
@@ -73,7 +73,7 @@
       "coupon_code": "GAMEAWARDS20",
       "price": 292.35,
       "store_name": "Amazon Brasil",
-      "created_at": "2026-12-11T10:23:56.873336-03:00",
+      "created_at": "2026-12-11T10:27:24.946909-03:00",
       "is_read": false,
       "is_archived": false
     },
@@ -88,7 +88,7 @@
       "coupon_code": "GAMEAWARDS20",
       "price": 301.0,
       "store_name": "Amazon Brasil",
-      "created_at": "2026-12-11T10:23:56.873336-03:00",
+      "created_at": "2026-12-11T10:27:24.946909-03:00",
       "is_read": false,
       "is_archived": false
     },
@@ -103,7 +103,7 @@
       "coupon_code": "GAMES150FF",
       "price": 301.25,
       "store_name": "Amazon Brasil",
-      "created_at": "2026-12-11T10:23:56.873336-03:00",
+      "created_at": "2026-12-11T10:27:24.946909-03:00",
       "is_read": false,
       "is_archived": false
     }
