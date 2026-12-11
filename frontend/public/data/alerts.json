@@ -1,6 +1,6 @@
 {
-  "unread_count": 13,
-  "total_active": 13,
+  "unread_count": 14,
+  "total_active": 14,
   "alerts": [
     {
       "id": 1,
@@ -13,7 +13,7 @@
       "coupon_code": "TDP9",
       "price": 4038.9,
       "store_name": "AliExpress Brasil (Parceiro Magalu)",
-      "created_at": "2026-12-11T17:23:14.985645-03:00",
+      "created_at": "2026-12-11T17:26:44.709350-03:00",
       "is_read": false,
       "is_archived": false
     },
@@ -28,7 +28,7 @@
       "coupon_code": "NOVO1",
       "price": 4478.9,
       "store_name": "AliExpress Brasil (Parceiro Magalu)",
-      "created_at": "2026-12-11T17:23:14.985645-03:00",
+      "created_at": "2026-12-11T17:26:44.709350-03:00",
       "is_read": false,
       "is_archived": false
     },
@@ -43,7 +43,7 @@
       "coupon_code": "FXMELIMAIS",
       "price": 286.0,
       "store_name": "Mercado Livre",
-      "created_at": "2026-12-11T17:23:14.985645-03:00",
+      "created_at": "2026-12-11T17:26:44.709350-03:00",
       "is_read": false,
       "is_archived": false
     },
@@ -58,7 +58,7 @@
       "coupon_code": "TDP9",
       "price": 4038.9,
       "store_name": "AliExpress Brasil (Parceiro Magalu)",
-      "created_at": "2026-12-11T17:23:14.985645-03:00",
+      "created_at": "2026-12-11T17:26:44.709350-03:00",
       "is_read": false,
       "is_archived": false
     },
@@ -73,7 +73,7 @@
       "coupon_code": "TDP8",
       "price": 4080.0,
       "store_name": "AliExpress Brasil (Parceiro Magalu)",
-      "created_at": "2026-12-11T17:23:14.985645-03:00",
+      "created_at": "2026-12-11T17:26:44.709350-03:00",
       "is_read": false,
       "is_archived": false
     },
@@ -88,7 +88,7 @@
       "coupon_code": "NOVO1",
       "price": 4478.9,
       "store_name": "AliExpress Brasil (Parceiro Magalu)",
-      "created_at": "2026-12-11T17:23:14.985645-03:00",
+      "created_at": "2026-12-11T17:26:44.709350-03:00",
       "is_read": false,
       "is_archived": false
     },
@@ -103,7 +103,7 @@
       "coupon_code": "FALEIQUEIAAUMENTAR",
       "price": 4559.05,
       "store_name": "KaBuM!",
-      "created_at": "2026-12-11T17:23:14.985645-03:00",
+      "created_at": "2026-12-11T17:26:44.709350-03:00",
       "is_read": false,
       "is_archived": false
     },
@@ -118,7 +118,7 @@
       "coupon_code": "FXMELIMAIS",
       "price": 286.0,
       "store_name": "Mercado Livre",
-      "created_at": "2026-12-11T17:23:14.985645-03:00",
+      "created_at": "2026-12-11T17:26:44.709350-03:00",
       "is_read": false,
       "is_archived": false
     },
@@ -133,7 +133,7 @@
       "coupon_code": "GAMEAWARDS20",
       "price": 292.35,
       "store_name": "Amazon Brasil",
-      "created_at": "2026-12-11T17:23:14.985645-03:00",
+      "created_at": "2026-12-11T17:26:44.709350-03:00",
       "is_read": false,
       "is_archived": false
     },
@@ -148,12 +148,27 @@
       "coupon_code": "GAMEAWARDS20",
       "price": 301.0,
       "store_name": "Amazon Brasil",
-      "created_at": "2026-12-11T17:23:14.985645-03:00",
+      "created_at": "2026-12-11T17:26:44.709350-03:00",
       "is_read": false,
       "is_archived": false
     },
     {
       "id": 11,
+      "type": "COUPON_AVAILABLE",
+      "severity": "HIGH",
+      "title": "🎟️ Cupom Black Friday GAMES150FF na Amazon Brasil — R$ 301.25",
+      "message": "Controle Sem Fio Playstation Dualsense – Gray Camouflage saindo por R$ 301.25 usando o cupom GAMES150FF.",
+      "url": "https://www.promobit.com.br/oferta/controle-sem-fio-playstation-dualsense-gray-camouflage-3313206",
+      "offer_url": "https://www.promobit.com.br/oferta/controle-sem-fio-playstation-dualsense-gray-camouflage-3313206",
+      "coupon_code": "GAMES150FF",
+      "price": 301.25,
+      "store_name": "Amazon Brasil",
+      "created_at": "2026-12-11T17:26:44.709350-03:00",
+      "is_read": false,
+      "is_archived": false
+    },
+    {
+      "id": 12,
       "type": "COUPON_AVAILABLE",
       "severity": "HIGH",
       "title": "🎟️ Cupom Black Friday FXMELIMAIS na Mercado Livre — R$ 332.00",
@@ -163,12 +178,12 @@
       "coupon_code": "FXMELIMAIS",
       "price": 332.0,
       "store_name": "Mercado Livre",
-      "created_at": "2026-12-11T17:23:14.985645-03:00",
+      "created_at": "2026-12-11T17:26:44.709350-03:00",
       "is_read": false,
       "is_archived": false
     },
     {
-      "id": 12,
+      "id": 13,
       "type": "COUPON_AVAILABLE",
       "severity": "HIGH",
       "title": "🎟️ Cupom Black Friday TDP3 na AliExpress Brasil (Parceiro Magalu) — R$ 333.00",
@@ -178,12 +193,12 @@
       "coupon_code": "TDP3",
       "price": 333.0,
       "store_name": "AliExpress Brasil (Parceiro Magalu)",
-      "created_at": "2026-12-11T17:23:14.985645-03:00",
+      "created_at": "2026-12-11T17:26:44.709350-03:00",
       "is_read": false,
       "is_archived": false
     },
     {
-      "id": 13,
+      "id": 14,
       "type": "COUPON_AVAILABLE",
       "severity": "HIGH",
       "title": "🎟️ Cupom Black Friday DUALMARA na KaBuM! — R$ 359.00",
@@ -193,7 +208,7 @@
       "coupon_code": "DUALMARA",
       "price": 359.0,
       "store_name": "KaBuM!",
-      "created_at": "2026-12-11T17:23:14.985645-03:00",
+      "created_at": "2026-12-11T17:26:44.709350-03:00",
       "is_read": false,
       "is_archived": false
     }
