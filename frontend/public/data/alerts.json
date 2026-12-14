@@ -13,7 +13,7 @@
       "coupon_code": null,
       "price": 4099.0,
       "store_name": "Carrefour",
-      "created_at": "2026-12-14T11:06:22.419604-03:00",
+      "created_at": "2026-12-14T11:09:57.009726-03:00",
       "is_read": false,
       "is_archived": false
     },
@@ -28,7 +28,7 @@
       "coupon_code": null,
       "price": 4185.0,
       "store_name": "Shopee (Loja Oficial)",
-      "created_at": "2026-12-14T11:06:22.419604-03:00",
+      "created_at": "2026-12-14T11:09:57.009726-03:00",
       "is_read": false,
       "is_archived": false
     },
@@ -43,7 +43,7 @@
       "coupon_code": null,
       "price": 307.8,
       "store_name": "Shopee (Loja Oficial)",
-      "created_at": "2026-12-14T11:06:22.419604-03:00",
+      "created_at": "2026-12-14T11:09:57.009726-03:00",
       "is_read": false,
       "is_archived": false
     },
@@ -58,7 +58,7 @@
       "coupon_code": "BORACOMPR4RAF",
       "price": 330.2,
       "store_name": "Shopee (Loja Oficial)",
-      "created_at": "2026-12-14T11:06:22.419604-03:00",
+      "created_at": "2026-12-14T11:09:57.009726-03:00",
       "is_read": false,
       "is_archived": false
     },
@@ -73,7 +73,7 @@
       "coupon_code": "BORACOMPR4RAF",
       "price": 339.0,
       "store_name": "Shopee (Loja Oficial)",
-      "created_at": "2026-12-14T11:06:22.419604-03:00",
+      "created_at": "2026-12-14T11:09:57.009726-03:00",
       "is_read": false,
       "is_archived": false
     },
@@ -88,7 +88,7 @@
       "coupon_code": "BORACOMPR4RAF",
       "price": 339.0,
       "store_name": "Shopee (Loja Oficial)",
-      "created_at": "2026-12-14T11:06:22.419604-03:00",
+      "created_at": "2026-12-14T11:09:57.009726-03:00",
       "is_read": false,
       "is_archived": false
     },
@@ -103,7 +103,7 @@
       "coupon_code": "ACESSORIOS10",
       "price": 382.6,
       "store_name": "Amazon Brasil",
-      "created_at": "2026-12-14T11:06:22.419604-03:00",
+      "created_at": "2026-12-14T11:09:57.009726-03:00",
       "is_read": false,
       "is_archived": false
     },
@@ -118,7 +118,7 @@
       "coupon_code": "ACESSORIOS10",
       "price": 404.1,
       "store_name": "Amazon Brasil",
-      "created_at": "2026-12-14T11:06:22.419604-03:00",
+      "created_at": "2026-12-14T11:09:57.009726-03:00",
       "is_read": false,
       "is_archived": false
     }
